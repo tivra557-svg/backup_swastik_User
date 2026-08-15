@@ -1,0 +1,13 @@
+{
+  "url": "https://stoneexch99.com/api/front/casino/tablist",
+  "method": "POST",
+  "status": 200,
+  "request_body": {},
+  "response": {
+    "success": false,
+    "msg": "No Record Found.",
+    "status": 400,
+    "data": null
+  },
+  "scraped_at": 1783718948
+}

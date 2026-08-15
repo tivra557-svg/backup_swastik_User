@@ -1,0 +1,5383 @@
+{
+  "url": "https://stoneexch99.com/api/front/get_tree_open_data",
+  "method": "POST",
+  "status": 200,
+  "request_body": {},
+  "response": {
+    "status": 200,
+    "msg": "Success",
+    "data": {
+      "t1": [
+        {
+          "etid": 40,
+          "name": "Politics",
+          "oid": 1,
+          "children": [
+            {
+              "cid": "9042632",
+              "name": "Assembly Election 2026",
+              "children": [
+                {
+                  "gmid": "891072363",
+                  "name": "Assembly Election 2026",
+                  "etid": 40,
+                  "iscc": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "etid": 4,
+          "name": "Cricket",
+          "oid": 2,
+          "children": [
+            {
+              "cid": "7526679",
+              "name": "Dim Cricket League (1 over)",
+              "children": [
+                {
+                  "gmid": "896145578",
+                  "name": "Delhi Capitals (e) - Chennai Super Kings (e)",
+                  "etid": 4,
+                  "iscc": 4
+                },
+                {
+                  "gmid": "510122263",
+                  "name": "Kolkata Knight Riders (e) - Lucknow Super Giants (e)",
+                  "etid": 4,
+                  "iscc": 4
+                },
+                {
+                  "gmid": "904357465",
+                  "name": "Lucknow Super Giants (e) - Sunrisers Hyderabad (e)",
+                  "etid": 4,
+                  "iscc": 4
+                },
+                {
+                  "gmid": "706963707",
+                  "name": "Mumbai Indians (e) - Kolkata Knight Riders (e)",
+                  "etid": 4,
+                  "iscc": 4
+                },
+                {
+                  "gmid": "892515280",
+                  "name": "Royal Challengers Bengaluru (e) - Punjab Kings (e)",
+                  "etid": 4,
+                  "iscc": 4
+                },
+                {
+                  "gmid": "573023225",
+                  "name": "Sunrisers Hyderabad (e) - Rajasthan Royals (e)",
+                  "etid": 4,
+                  "iscc": 4
+                }
+              ]
+            },
+            {
+              "cid": "8590658",
+              "name": "Virtual Cricket League",
+              "children": [
+                {
+                  "gmid": "889883449",
+                  "name": "Pakistan T10 v South Africa T10",
+                  "etid": 4,
+                  "iscc": 2
+                }
+              ]
+            },
+            {
+              "cid": "8710947",
+              "name": "One Day Internationals",
+              "children": [
+                {
+                  "gmid": "812342959",
+                  "name": "West Indies v New Zealand",
+                  "etid": 4,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "906244923",
+                  "name": "Zimbabwe v Bangladesh",
+                  "etid": 4,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "9135167",
+              "name": "Shpageeza Cricket League, 2026",
+              "children": [
+                {
+                  "gmid": "698578002",
+                  "name": "Mis-E-Ainak Knights v Boost Defenders",
+                  "etid": 4,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "528075176",
+                  "name": "Speen Ghar Tigers v Amo Sharks",
+                  "etid": 4,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "46201121",
+              "name": "T5 XI",
+              "children": [
+                {
+                  "gmid": "69308093",
+                  "name": "BT XI  v GAW XI ",
+                  "etid": 4,
+                  "iscc": 1
+                }
+              ]
+            },
+            {
+              "cid": "8827141",
+              "name": "Major League Cricket",
+              "children": [
+                {
+                  "gmid": "723755171",
+                  "name": "MI New York v Seattle Orcas",
+                  "etid": 4,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "740436248",
+                  "name": "San Francisco Unicorns v Los Angeles Knight Riders",
+                  "etid": 4,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "731958403",
+                  "name": "Texas Super Kings v Washington Freedom",
+                  "etid": 4,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5081526",
+              "name": "International Twenty20 Matches",
+              "children": [
+                {
+                  "gmid": "683759061",
+                  "name": "England v India",
+                  "etid": 4,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "56100513",
+              "name": "T10 XI",
+              "children": [
+                {
+                  "gmid": "47416712",
+                  "name": "Perth Scorchers XI v Melbourne Stars XI",
+                  "etid": 4,
+                  "iscc": 1
+                }
+              ]
+            },
+            {
+              "cid": "8923919",
+              "name": "South Africa U19 tour of England TEST",
+              "children": [
+                {
+                  "gmid": "874125490",
+                  "name": "England U19 v South Africa U19",
+                  "etid": 4,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5776754",
+              "name": "Womens Test Matches",
+              "children": [
+                {
+                  "gmid": "820884733",
+                  "name": "England W v India W",
+                  "etid": 4,
+                  "iscc": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "etid": 1,
+          "name": "Football",
+          "oid": 3,
+          "children": [
+            {
+              "cid": "5254934",
+              "name": "CHINA League Two",
+              "children": [
+                {
+                  "gmid": "669834728",
+                  "name": "Beijing Tech FC v Haimen Codion",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "674910423",
+                  "name": "Ganzhou Ruishi FC v Chengdu Rongcheng II",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "599573144",
+                  "name": "Guangdong Mingtu v Shenzhen 2028",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "655710566",
+                  "name": "Hubei Istar v Jiangxi Lushan",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "847052525",
+                  "name": "Lanzhou Longyuan Athletic v Taian Tiankuang",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "607525149",
+                  "name": "Shanghai Port B v Xian Chongde Ronghai",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "782110689",
+                  "name": "Wenzhou Professional v Guizhou Zhucheng Athletic",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6629619",
+              "name": "ARGENTINA  Primera B",
+              "children": [
+                {
+                  "gmid": "647057624",
+                  "name": "Argentino de Merlo v Argentino de Quilmes",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "899756256",
+                  "name": "Arsenal de Sarandi v Defensores Unidos",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "869666117",
+                  "name": "Brown de Adrogue v CA Ituzaingo",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "827592279",
+                  "name": "CSD Liniers de Ciudad Evita v Sportivo Italiano",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "680457860",
+                  "name": "Deportivo Laferrere v Deportivo Armenio",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "765424808",
+                  "name": "Excursionistas v Comunicaciones B Aires",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "860758560",
+                  "name": "Talleres (RE) v Flandria",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "655087583",
+                  "name": "Uai Urquiza v Deportivo Merlo",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "530533983",
+                  "name": "Villa Dalmine v CS Dock Sud",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "583386366",
+                  "name": "Villa San Carlos v San Martin de Burzaco",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8688979",
+              "name": "PARAGUAY Division Intermedia",
+              "children": [
+                {
+                  "gmid": "801338265",
+                  "name": "3 de Noviembre v Deportivo Santani",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "740505822",
+                  "name": "Club F de la Mora v Paraguari AC",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "585554988",
+                  "name": "General Caballero v Encarnacion",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "576739234",
+                  "name": "Resistencia SC v Sportivo Carapegua",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6265097",
+              "name": "WORLD Club Friendly",
+              "children": [
+                {
+                  "gmid": "821538533",
+                  "name": "AFC Rushden and Diamonds v Milton Keynes Irish FC",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "598474904",
+                  "name": "Cambuur Leeuwarden v Roda JC",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "895921150",
+                  "name": "FC Cincinnati v Burnley",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "891030936",
+                  "name": "FC Gleisdorf 09 v Favoritner AC",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "651527714",
+                  "name": "FC Wil v Luzern",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "684752749",
+                  "name": "Holywell Town v Mold Alexandra",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "662568115",
+                  "name": "Livingston v Hearts",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "832508544",
+                  "name": "Maidenhead v MK Dons",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "669405097",
+                  "name": "MFK Karvina v MSK Povazska Bystrica",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "645491505",
+                  "name": "NK Radomlje v Varazdin",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "881937528",
+                  "name": "Osters v Lyngby",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "551462924",
+                  "name": "Oxford City v Briton Ferry Llansawel",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "588350370",
+                  "name": "Plzen v Young Boys",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "596667486",
+                  "name": "SV Leobendorf v Floridsdorfer AC",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "532721170",
+                  "name": "Wiener Victoria v Sk Vorwarts Steyr",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "860408863",
+                  "name": "WSG Wattens v Polissya Zhytomyr",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8461200",
+              "name": "ESTONIA Esiliiga B",
+              "children": [
+                {
+                  "gmid": "756217990",
+                  "name": "Tabasalu JK v Tulevik Viljandi",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8287924",
+              "name": "ECUADOR Liga Pro",
+              "children": [
+                {
+                  "gmid": "494689684",
+                  "name": "CD Leones del Norte v Univ Catolica (Ecu)",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8116003",
+              "name": "SOUTH KOREA K3 League",
+              "children": [
+                {
+                  "gmid": "791588934",
+                  "name": "Daejeon Korail FC v Gyeongju KHNP",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "740969834",
+                  "name": "Dangjin FC v Pocheon FC",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "804290420",
+                  "name": "Mokpo City v Gangneung City",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "568573873",
+                  "name": "Siheung Citizen v Busan Transportation Corp",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "4829504",
+              "name": "CHINA League One",
+              "children": [
+                {
+                  "gmid": "585619205",
+                  "name": "Dalian Kun City FC v Nanjing City",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "668572560",
+                  "name": "Guangdong GZ-Power FC v Shijiazhuang Gongfu FC",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "894635808",
+                  "name": "Shaanxi Union FC v Meizhou Hakka",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "733806045",
+                  "name": "Wuxi Wugou v Guangxi Hengchen",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "792699608",
+                  "name": "Yanbian Longding v Suzhou Dongwu",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6627480",
+              "name": "IRELAND Division 1",
+              "children": [
+                {
+                  "gmid": "861238569",
+                  "name": "Athlone Town v Cobh Ramblers",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "564094515",
+                  "name": "Bray Wanderers v UCD",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "819786888",
+                  "name": "Cork City v Longford",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "762099693",
+                  "name": "Finn Harps v Treaty United",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "658845864",
+                  "name": "Wexford F.C v Kerry FC",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5986316",
+              "name": "FIFA WORLD CUP 2026",
+              "children": [
+                {
+                  "gmid": "895976973",
+                  "name": "FIFA WORLD CUP 2026- SPECIAL MARKET",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8698752",
+              "name": "LATVIA Latvian Cup",
+              "children": [
+                {
+                  "gmid": "754132819",
+                  "name": "FK Auda v Liepajas Metalurgs",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "522180399",
+                  "name": "FK Beitar Riga Mariners v BFC Daugavpils",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "708253521",
+                  "name": "FK Tukums 2000 v SK Super Nova",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "786515711",
+                  "name": "Leevon PPK v FK Riga",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7615366",
+              "name": "ARGENTINA Primera Nacional",
+              "children": [
+                {
+                  "gmid": "526770000",
+                  "name": "All Boys v Almirante Brown",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "853489089",
+                  "name": "Atletico Rafaela v CD Maipu",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "521359508",
+                  "name": "CA San Miguel v Ferro Carril Oeste",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "601345314",
+                  "name": "Deportivo Moron v Deportivo Madryn",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "902396777",
+                  "name": "Estudiantes de Caseros v Club Atletico Mitre",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "624752169",
+                  "name": "Los Andes v Ciudad de Bolivar",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "612070461",
+                  "name": "San Telmo v Chaco For Ever",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "832923068",
+                  "name": "Tristan Suarez v Nueva Chicago",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8130178",
+              "name": "AUSTRALIA Queensland Premier League 3",
+              "children": [
+                {
+                  "gmid": "552725378",
+                  "name": "AC Carina - Yeronga FC",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "483876436",
+                  "name": "Redcliffe Dolphins SC - North Pine",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8802514",
+              "name": "USA NWSL Women",
+              "children": [
+                {
+                  "gmid": "785600305",
+                  "name": "Boston Legacy FC (W) v Chicago Red Stars (W)",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "601135913",
+                  "name": "Orlando Pride SC (W) v Kansas City (W)",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "500056880",
+                  "name": "Racing Louisville FC (W) v Bay FC (W)",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "770199149",
+                  "name": "Utah Royals (W) v Gotham FC (W)",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7384477",
+              "name": "FIFA WORLD CUP - WINNER 2026",
+              "children": [
+                {
+                  "gmid": "555634355",
+                  "name": "FIFA WORLD CUP - WINNER 2026",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "4661160",
+              "name": "PERU Copa de la Liga",
+              "children": [
+                {
+                  "gmid": "694892389",
+                  "name": "Alianza Atletico v Pirata FC",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "856614689",
+                  "name": "Cienciano v Asociacion Deportiva Tarma",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "666937271",
+                  "name": "Sport Boys (Per) v Comerciantes FC",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6892530",
+              "name": "SOUTH KOREA WK League Women",
+              "children": [
+                {
+                  "gmid": "471705532",
+                  "name": "Seoul City Amazones (W) v Suwon FMC (W)",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5845413",
+              "name": "FINLAND Ykkosliiga",
+              "children": [
+                {
+                  "gmid": "539157957",
+                  "name": "Haka v EIF",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "631411075",
+                  "name": "Klubi-04 v JIPPO",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "508681003",
+                  "name": "SJK 2 v MP",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5385356",
+              "name": "USA USL League Two",
+              "children": [
+                {
+                  "gmid": "629508846",
+                  "name": "Midwest United - Union Fc Macomb",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6420033",
+              "name": "TESTING",
+              "children": [
+                {
+                  "gmid": "587843164",
+                  "name": "Test A v Test B",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8280593",
+              "name": "ICELAND Besta deild Women",
+              "children": [
+                {
+                  "gmid": "615218614",
+                  "name": "Valur Reykjavik (W) v Stjarnan (W)",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8468322",
+              "name": "ICELAND Division 1",
+              "children": [
+                {
+                  "gmid": "532536456",
+                  "name": "Aegir v HK Kopavogur",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "624073524",
+                  "name": "IR Reykjavik v Throttur",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "705657561",
+                  "name": "Leiknir R v Grotta",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6254322",
+              "name": "SOUTH KOREA K League 2",
+              "children": [
+                {
+                  "gmid": "724486355",
+                  "name": "Ansan Greeners FC v Suwon Bluewings",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "767203641",
+                  "name": "Daegu Fc v Seongnam FC",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "493317628",
+                  "name": "Hwaseong FC v Paju Citizen",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "873515074",
+                  "name": "Yongin FC v Cheongju FC",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6598764",
+              "name": "ESTONIA Esiliiga",
+              "children": [
+                {
+                  "gmid": "806576092",
+                  "name": "FC Tallinn v FC Elva",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "779428650",
+                  "name": "Levadia Tallinn II v Tallinna Kalev",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "783409310",
+                  "name": "Viimsi JK v Nomme Kalju II",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5755836",
+              "name": "AUSTRALIA Victoria Premier League 2",
+              "children": [
+                {
+                  "gmid": "645542977",
+                  "name": "Eastern Lions - Werribee City FC",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5698290",
+              "name": "IRELAND Premier Division",
+              "children": [
+                {
+                  "gmid": "683898606",
+                  "name": "Dundalk v Drogheda",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "595063647",
+                  "name": "Waterford v St Patricks",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6718770",
+              "name": "FINLAND  Veikkausliiga",
+              "children": [
+                {
+                  "gmid": "575763346",
+                  "name": "Gnistan v IFK Mariehamn",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "837473901",
+                  "name": "Lahti v HJK Helsinki",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "841550782",
+                  "name": "TPS v AC Oulu",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6019776",
+              "name": "BRAZIL Serie C",
+              "children": [
+                {
+                  "gmid": "595533471",
+                  "name": "SER Caxias do Sul v Floresta EC",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8299590",
+              "name": "ESTONIA Meistriliiga",
+              "children": [
+                {
+                  "gmid": "477746466",
+                  "name": "Nomme Utd v Kuressaare",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "718080643",
+                  "name": "Parnu JK Vaprus v Tammeka Tartu",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7947448",
+              "name": "FIFA WORLD CUP 2026 - QUARTER-FINALS",
+              "children": [
+                {
+                  "gmid": "686824728",
+                  "name": "Argentina v Switzerland",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "597621260",
+                  "name": "Norway v England",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6732254",
+              "name": "BRAZIL Serie B",
+              "children": [
+                {
+                  "gmid": "643902620",
+                  "name": "Juventude v Vila Nova",
+                  "etid": 1,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "791671949",
+                  "name": "Sport Recife v Botafogo SP",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6530436",
+              "name": "COLOMBIA Championship U19",
+              "children": [
+                {
+                  "gmid": "623318765",
+                  "name": "Leones U19 - Total Soccer U19",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6604757",
+              "name": "LITHUANIA TOPLYGA",
+              "children": [
+                {
+                  "gmid": "776367441",
+                  "name": "FK Kauno Zalgiris v Panevezys",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8680052",
+              "name": "URUGUAY Segunda Division",
+              "children": [
+                {
+                  "gmid": "779978540",
+                  "name": "River Plate (Uru) v Plaza Colonia",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6837056",
+              "name": "ARGENTINA Youth League",
+              "children": [
+                {
+                  "gmid": "658125826",
+                  "name": "CA San Miguel U20 - Defensores de Belgrano U20",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7160287",
+              "name": "EUROPE  EURO U19 - FINAL",
+              "children": [
+                {
+                  "gmid": "848307650",
+                  "name": "Spain U19 v Germany U19",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "4631044",
+              "name": "DOMINICA Premier League",
+              "children": [
+                {
+                  "gmid": "542976241",
+                  "name": "Dublanc - Middleham United",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8109847",
+              "name": "FIFA WORLD CUP 2026 - DAILY COMBO",
+              "children": [
+                {
+                  "gmid": "912975758",
+                  "name": "FIFA WORLD CUP 2026 - DAILY COMBO",
+                  "etid": 1,
+                  "iscc": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "etid": 2,
+          "name": "Tennis",
+          "oid": 4,
+          "children": [
+            {
+              "cid": "9083788",
+              "name": "CHALLENGER MEN - SINGLES BOGOTA  (COLOMBIA)",
+              "children": [
+                {
+                  "gmid": "734833494",
+                  "name": "Jua Varillas v Mat Pucinelli de Almeid",
+                  "etid": 2,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "814853237",
+                  "name": "Lu Andrade Da Silva v Ma Soto",
+                  "etid": 2,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "827515397",
+                  "name": "Mena v Claverie",
+                  "etid": 2,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "565347098",
+                  "name": "Ni Mejia v Casanova",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7156607",
+              "name": "ITF MEN - SINGLES M15 TOKYO 4 (JAPAN)",
+              "children": [
+                {
+                  "gmid": "542340699",
+                  "name": "Matthew Dellavedova - Omar Jasika",
+                  "etid": 2,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "762246901",
+                  "name": "Naoki Nakagawa - Koki Matsuda",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6102263",
+              "name": "CHALLENGER WOMEN - DOUBLES Newport (USA)",
+              "children": [
+                {
+                  "gmid": "718044554",
+                  "name": "Reese Brantmeier. / Carmen Corley. - Elizabeth Mandlik / Alana Smith",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8180908",
+              "name": "CHALLENGER MEN - SINGLES NEWPORT (USA)",
+              "children": [
+                {
+                  "gmid": "869550843",
+                  "name": "Ar Gea v Walton",
+                  "etid": 2,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "758403830",
+                  "name": "Dar Blanch v Fearnley",
+                  "etid": 2,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "554962381",
+                  "name": "Fearnley v Kozlov",
+                  "etid": 2,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "635318701",
+                  "name": "Galarneau v Dani Milavsky",
+                  "etid": 2,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "807553006",
+                  "name": "L Broady v Al Michelsen",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5450510",
+              "name": "CHALLENGER WOMEN - DOUBLES   Contrexeville (France",
+              "children": [
+                {
+                  "gmid": "614865375",
+                  "name": "Yvonne Cavalle-Reimers / Laura Pigossi - Alicia Herrero Linana / Alexandra Osborne",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "9158439",
+              "name": "WTA - SINGLES WIMBLEDON (UNITED KINGDOM) -  FINAL",
+              "children": [
+                {
+                  "gmid": "866275042",
+                  "name": "Muchova v L Noskova",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6058657",
+              "name": "ITF MEN - DOUBLES M15 RANCHO SANTA FE CA (USA)",
+              "children": [
+                {
+                  "gmid": "486007265",
+                  "name": "Alexander Chang / Stian Klaassen - Jack Anthrop / Noah Zamora",
+                  "etid": 2,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "663878525",
+                  "name": "Noah Johnston / James Weber - Michael Blando / Hugo Hashimoto",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7827405",
+              "name": "ITF MEN - DOUBLES M25 DALLAS TX (USA)",
+              "children": [
+                {
+                  "gmid": "625506416",
+                  "name": "Luca Pow / Mees Rottgering - Nathan Cox / Eugenio Gonzalez Fitzmaurice",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5788002",
+              "name": "WIMBLEDON WOMEN 2026",
+              "children": [
+                {
+                  "gmid": "662046216",
+                  "name": "WIMBLEDON WOMEN 2026 - WINNER",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5352698",
+              "name": "ATP - SINGLES WIMBLEDON (UK) - SEMI-FINALS",
+              "children": [
+                {
+                  "gmid": "816153531",
+                  "name": "Sinner v Djokovic",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "9143790",
+              "name": "CHALLENGER WOMEN  - SINGLES NEWPORT (USA)",
+              "children": [
+                {
+                  "gmid": "679500224",
+                  "name": "Minnen v Madiso Brengle",
+                  "etid": 2,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "907876153",
+                  "name": "Sawangkaew v Ma Stoiana",
+                  "etid": 2,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "882243676",
+                  "name": "Stefanini v T Maria",
+                  "etid": 2,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "657247785",
+                  "name": "Volynets v Mandlik",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5352698",
+              "name": "ATP - SINGLES WIMBLEDON (UNITED KINGDOM) - FINAL",
+              "children": [
+                {
+                  "gmid": "572520616",
+                  "name": "Sinner v A Zverev",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "9158439",
+              "name": "WTA - DOUBLES WIMBLEDON (UK) - SEMI-FINALS",
+              "children": [
+                {
+                  "gmid": "542455772",
+                  "name": "Aoyama/Liang v Dabrowski/Stefani",
+                  "etid": 2,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "648647448",
+                  "name": "Guo/Mladenovic v Jiang/Xu",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8036174",
+              "name": "CHALLENGER MEN - SINGLES LIEGE  (BELGIUM)",
+              "children": [
+                {
+                  "gmid": "679317561",
+                  "name": "Coppejans v Den Ouden",
+                  "etid": 2,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "815670149",
+                  "name": "Fl Broska v Balshaw",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5943313",
+              "name": "CHALLENGER MEN - SINGLES TRIESTE  (ITALY)",
+              "children": [
+                {
+                  "gmid": "550304879",
+                  "name": "Bernet v Bondioli",
+                  "etid": 2,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "819564324",
+                  "name": "Brancaccio v Ma Dodig",
+                  "etid": 2,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "755730518",
+                  "name": "Sanchez Izquierdo v Dellien",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "4688724",
+              "name": "CHALLENGER MEN - DOUBLES Iasi (Romania)",
+              "children": [
+                {
+                  "gmid": "653783278",
+                  "name": "Alexandru Jecan / Bogdan Pavel - Ivan Sabanov / Matej Sabanov",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7204457",
+              "name": "ITF MEN - SINGLES M15 RANCHO SANTA FE CA (USA)",
+              "children": [
+                {
+                  "gmid": "729766252",
+                  "name": "Spencer Johnson - Ronald Hohmann",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7362977",
+              "name": "WIMBLEDON MEN 2026",
+              "children": [
+                {
+                  "gmid": "589440572",
+                  "name": "WIMBLEDON MEN 2026 - WINNER",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6510423",
+              "name": "CHALLENGER MEN - SINGLES IASI  (ROMANIA)",
+              "children": [
+                {
+                  "gmid": "514204389",
+                  "name": "Royer v Daniel",
+                  "etid": 2,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "647967373",
+                  "name": "Ti Droguet v Gu Heide",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "9007613",
+              "name": "Testing",
+              "children": [
+                {
+                  "gmid": "466097106",
+                  "name": "Test 1 v Test 2",
+                  "etid": 2,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "839617389",
+                  "name": "Test A v Test B",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5526318",
+              "name": "ITF WOMEN - SINGLES W15 Rancho Santa Fe, CA (USA)",
+              "children": [
+                {
+                  "gmid": "640299004",
+                  "name": "Jo-Yee Chan - Kate Fakih",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7488480",
+              "name": "ITF MEN - DOUBLES M25 LAVAL  (CANADA)",
+              "children": [
+                {
+                  "gmid": "690717934",
+                  "name": "Benjamin Thomas George / Jared Horwood - Duncan Chan / Keegan Rice",
+                  "etid": 2,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "827458107",
+                  "name": "Mikael Arseneault / Nicolas Arseneault - Jay Dylan Hara Friend / Sasha Rozin",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5361856",
+              "name": "CHALLENGER WOMEN - SINGLES CONTREXEVILLE  (FRANCE)",
+              "children": [
+                {
+                  "gmid": "529058933",
+                  "name": "Leol Jeanjean v Ali Tubello",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8550566",
+              "name": "ITF MEN - SINGLES M25 LAVAL  (CANADA)",
+              "children": [
+                {
+                  "gmid": "722241332",
+                  "name": "Karl Poling - Kenta Miyoshi",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7186335",
+              "name": "ITF WOMEN - DOUBLES W15 Rancho Santa Fe, CA (USA)",
+              "children": [
+                {
+                  "gmid": "538381736",
+                  "name": "Jessica Bernales / Sophia Webster - Alyssa Ahn / Tianmei Wang",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6601771",
+              "name": "CHALLENGER MEN - DOUBLES Trieste (Italy)",
+              "children": [
+                {
+                  "gmid": "906931801",
+                  "name": "Admir Kalender / Nino Serdarusic - Federico Agustin Gomez / Mariano Kestelboim",
+                  "etid": 2,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "597550881",
+                  "name": "Jarno Jans / Mark Whitehouse - Andrew Paulson / Joran Vliegen",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5491290",
+              "name": "ITF MEN - SINGLES   M25 Kassel (Germany)",
+              "children": [
+                {
+                  "gmid": "514120069",
+                  "name": "Ioannis Xilas - Matthew William Donald",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5831875",
+              "name": "ITF WOMEN - DOUBLES  W75 The Hague (Netherlands)",
+              "children": [
+                {
+                  "gmid": "751146754",
+                  "name": "Monique Barry / Merel Hoedt - Britt Du Pree / Sarah Van Emst",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5665854",
+              "name": "CHALLENGER MEN - DOUBLES  Nottingham 4 (UK)",
+              "children": [
+                {
+                  "gmid": "921356321",
+                  "name": "Arda Azkara / S Mert Ozdemir - Daniel De Jonge / Niels Visker",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8023393",
+              "name": "CHALLENGER MEN  - SINGLES BRAUNSCHWEIG (GERMANY)",
+              "children": [
+                {
+                  "gmid": "553283277",
+                  "name": "Hug Gaston v M Moeller",
+                  "etid": 2,
+                  "iscc": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "etid": 8,
+          "name": "Table Tennis",
+          "oid": 7,
+          "children": [
+            {
+              "cid": "6989534",
+              "name": "CZECH Liga Pro",
+              "children": [
+                {
+                  "gmid": "626178402",
+                  "name": "Adam Svoboda - Kyryl Darin",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "830677970",
+                  "name": "Adam Svoboda - Radek Bartunek",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "857322495",
+                  "name": "Chlebecek, Marek - Jan Trefny",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "698995216",
+                  "name": "Chlebecek, Marek - Vladimir Cermak",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "832950146",
+                  "name": "David Horak - Adam Svoboda",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "704223121",
+                  "name": "David Horak - Kyryl Darin",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "566663035",
+                  "name": "Didi, Julius - Miroslav Tuma",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "734235250",
+                  "name": "Jakub Tazler - Marcel Pikous",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "632207066",
+                  "name": "Jan Hrabec - Vitezslav Bosak",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "487424777",
+                  "name": "Jan Trefny - Patrik Pycha",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "843034881",
+                  "name": "Jan Trefny - Petr Sebera",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "834627733",
+                  "name": "Jaromir Cernik - Milan Smesny",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "586240837",
+                  "name": "Jaroslav Martinek - Jaromir Cernik",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "518588659",
+                  "name": "Jaroslav Martinek - Milan Vrabec",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "483985463",
+                  "name": "Jaroslav Strnad 1964 - Josef Pelikan",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "679662299",
+                  "name": "Jaroslav Strnad 1964 - Vaclav Dolezal",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "490277960",
+                  "name": "Jiri Louda - Jakub Tazler",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "921758544",
+                  "name": "Jiri Louda - Marcel Pikous",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "599185451",
+                  "name": "Josef Pelikan - Matej Levicky",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "828904967",
+                  "name": "Josef Pelikan - Pavel Kulhanek",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "761309124",
+                  "name": "Kyryl Darin - Ondrej Kucirek",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "836516156",
+                  "name": "Kyryl Darin - Radek Bartunek",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "676103827",
+                  "name": "Libor Jemelka - Jan Hrabec",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "821010437",
+                  "name": "Libor Jemelka - Tomas Milkov",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "600280761",
+                  "name": "Lubor Sulava - Matej Levicky",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "826242000",
+                  "name": "Marcel Pikous - Michal Regner",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "715309641",
+                  "name": "Martin Ulrych - Didi, Julius",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "645863417",
+                  "name": "Matej Levicky - Jaroslav Strnad 1964",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "586209940",
+                  "name": "Matej Levicky - Pavel Kulhanek",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "899280329",
+                  "name": "Michal Regner - Jakub Tazler",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "712603577",
+                  "name": "Michal Regner - Jiri Louda",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "893965133",
+                  "name": "Michal Vavrecka - Radovan Polasek",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "583176147",
+                  "name": "Mihail Trinta - Didi, Julius",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "913788907",
+                  "name": "Mihail Trinta - Martin Ulrych",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "918080700",
+                  "name": "Milan Jasek - Radim Kvasnicka",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "615196398",
+                  "name": "Milan Smesny - Jaroslav Martinek",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "521770932",
+                  "name": "Milan Vrabec - Jaromir Cernik",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "862961087",
+                  "name": "Milan Vrabec - Milan Smesny",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "669521230",
+                  "name": "Miroslav Tuma - Martin Ulrych",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "515981043",
+                  "name": "Miroslav Tuma - Mihail Trinta",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "913881791",
+                  "name": "Ondrej Kucirek - Adam Svoboda",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "554789063",
+                  "name": "Ondrej Kucirek - David Horak",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "633421149",
+                  "name": "Ondrej Paril - Michal Vavrecka",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "760894984",
+                  "name": "Ondrej Paril - Radomir Revay",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "542962427",
+                  "name": "Patrik Pycha - Chlebecek, Marek",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "784567091",
+                  "name": "Patrik Pycha - Vladimir Cermak",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "803745750",
+                  "name": "Pavel Kulhanek - Jaroslav Strnad 1964",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "487953280",
+                  "name": "Pavel Kulhanek - Vaclav Dolezal",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "871264931",
+                  "name": "Petr Sebera - Chlebecek, Marek",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "597864815",
+                  "name": "Petr Sebera - Patrik Pycha",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "730241096",
+                  "name": "Radek Bartunek - David Horak",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "915689694",
+                  "name": "Radek Bartunek - Ondrej Kucirek",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "831207981",
+                  "name": "Radomir Revay - Michal Vavrecka",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "498967398",
+                  "name": "Radovan Polasek - Ondrej Paril",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "826817376",
+                  "name": "Radovan Polasek - Radomir Revay",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "901120549",
+                  "name": "Tomas Milkov - Jan Hrabec",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "556606983",
+                  "name": "Vaclav Dolezal - Josef Pelikan",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "900848613",
+                  "name": "Vitezslav Bosak - Libor Jemelka",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "659992625",
+                  "name": "Vitezslav Bosak - Tomas Milkov",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "547870794",
+                  "name": "Vladimir Cermak - Jan Trefny",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "539175955",
+                  "name": "Vladimir Cermak - Petr Sebera",
+                  "etid": 8,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8776802",
+              "name": "MEN Setka Cup (World)",
+              "children": [
+                {
+                  "gmid": "756437003",
+                  "name": "Aldayev Denis - Oleksandr Kolos",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "646042800",
+                  "name": "Aleksandr Gomilko - Oleksandr Melashenko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "469980286",
+                  "name": "Alexandr Bodac - Stefan Petrea",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "693788255",
+                  "name": "Anton Molochko - Nazar Danilyuk",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "574248118",
+                  "name": "Anton Molochko - Vadym Hryban",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "907542429",
+                  "name": "Anton Shypilov - Oleksii Metla",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "713726235",
+                  "name": "Anton Shypilov - Serhii Kalenyk",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "887848490",
+                  "name": "Dmitry Zenyuk - Andrii Zeniuk",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "863302763",
+                  "name": "Dmitry Zenyuk - Ruslan Haysenyuk",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "845936023",
+                  "name": "Dmytro Derevynskyi - Aleksandr Gomilko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "820186297",
+                  "name": "Dmytro Derevynskyi - Oleksandr Melashenko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "843350424",
+                  "name": "Dmytro Derevynskyi - Ponomarenko Tymur",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "747565696",
+                  "name": "Dmytro Derevynskyi - Valentyn Lobas",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "627823626",
+                  "name": "Fastov Andrii - Vasyl Laskavyi",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "800611577",
+                  "name": "Fastov Andrii - Vitalii Klymenko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "493198039",
+                  "name": "Jan Seeman - Martin Holub",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "828278432",
+                  "name": "Kostiantyn Klymenko - Vladislav Stukalov",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "649319212",
+                  "name": "Nazar Danilyuk - Bohdan Kohut",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "605652243",
+                  "name": "Nazar Danilyuk - Vadym Hryban",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "889018331",
+                  "name": "Oleg Ponomarenko - Mykhailo Khalenko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "502004063",
+                  "name": "Oleg Ponomarenko - Serhii Semenets",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "473438941",
+                  "name": "Oleh Stopin - Serhii Semenets",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "909319238",
+                  "name": "Oleh Stopin - Vladimir Varchenko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "692036013",
+                  "name": "Oleh Torianyk - Anatoly Kuzmenko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "469356897",
+                  "name": "Oleksandr Tuzhylin - Roman Reznychenko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "791965146",
+                  "name": "Oleksandr Tuzhylin - Yevhen Masko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "675468236",
+                  "name": "Oleksii Metla - Serhii Kalenyk",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "706568090",
+                  "name": "Orest Hura - Anton Shypilov",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "594663757",
+                  "name": "Orest Hura - Oleksii Metla",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "638563876",
+                  "name": "Orest Hura - Serhii Berezynskyi",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "848078494",
+                  "name": "Orest Hura - Serhii Kalenyk",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "746606306",
+                  "name": "Petro Kolesnik - Anatoly Kuzmenko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "821759141",
+                  "name": "Petro Kolesnik - Dmitriy Tsys",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "470159528",
+                  "name": "Ponomarenko Tymur - Aleksandr Gomilko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "829474525",
+                  "name": "Ponomarenko Tymur - Oleksandr Melashenko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "886425063",
+                  "name": "Ponomarenko Tymur - Valentyn Lobas",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "643423766",
+                  "name": "Premysl Rucky - Tomas Hanke",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "760710447",
+                  "name": "Roman Cherevko - Oleksandr Tuzhylin",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "534209574",
+                  "name": "Roman Cherevko - Roman Reznychenko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "520367168",
+                  "name": "Roman Cherevko - Valerii Melnik",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "828044418",
+                  "name": "Roman Cherevko - Yevhen Masko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "571384561",
+                  "name": "Roman Cherevko - Yevhen Pysmennyi",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "615606282",
+                  "name": "Roman Reznychenko - Yevhen Masko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "780009319",
+                  "name": "Ruslan Haysenyuk - Andrii Zeniuk",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "631837345",
+                  "name": "Ruslan Lazebny - Anton Shypilov",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "801419220",
+                  "name": "Ruslan Lazebny - Oleksii Metla",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "656132567",
+                  "name": "Ruslan Lazebny - Orest Hura",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "780610741",
+                  "name": "Ruslan Lazebny - Serhii Berezynskyi",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "656792721",
+                  "name": "Serhii Berezynskyi - Oleksii Metla",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "807124901",
+                  "name": "Serhii Berezynskyi - Serhii Kalenyk",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "641696976",
+                  "name": "Serhii Rak - Hoshko, Nikita",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "566511806",
+                  "name": "Serhii Rak - Ruslan Haysenyuk",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "803761419",
+                  "name": "Sideltsev Segii - Anatoly Kuzmenko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "619798354",
+                  "name": "Sideltsev Segii - Dmitriy Tsys",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "798756545",
+                  "name": "Sideltsev Segii - Oleh Torianyk",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "835646666",
+                  "name": "Stefan Petrea - Anton Marenco",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "519050207",
+                  "name": "Stepan Grygorenko - Andrii Troian",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "471440514",
+                  "name": "Tomas Hanke - Leon Kolman",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "604125802",
+                  "name": "Vadim Burucenco - Anton Marenco",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "498589764",
+                  "name": "Vadym Hryban - Bohdan Kohut",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "491042401",
+                  "name": "Valentyn Lobas - Aleksandr Gomilko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "511978502",
+                  "name": "Valentyn Lobas - Oleksandr Melashenko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "605827588",
+                  "name": "Valerii Melnik - Roman Reznychenko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "911370837",
+                  "name": "Valerii Melnik - Yevhen Masko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "757278772",
+                  "name": "Vitalii Klymenko - Aldayev Denis",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "656185259",
+                  "name": "Vitalii Mukhin - Mykhailo Khalenko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "635365338",
+                  "name": "Vitalii Mukhin - Serhii Semenets",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "552311412",
+                  "name": "Vitalii Mukhin - Vladimir Varchenko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "582870062",
+                  "name": "Vladimir Varchenko - Mykhailo Khalenko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "507875859",
+                  "name": "Yan Krol - Aleksandr Gomilko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "656819911",
+                  "name": "Yan Krol - Dmytro Derevynskyi",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "843275406",
+                  "name": "Yan Krol - Oleksandr Melashenko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "676410544",
+                  "name": "Yan Krol - Ponomarenko Tymur",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "648380673",
+                  "name": "Yan Krol - Valentyn Lobas",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "892735717",
+                  "name": "Yaroslav Kravets - Hoshko, Nikita",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "795254556",
+                  "name": "Yevhen Pysmennyi - Oleksandr Tuzhylin",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "809630309",
+                  "name": "Yevhen Pysmennyi - Roman Reznychenko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "577746340",
+                  "name": "Yevhen Pysmennyi - Valerii Melnik",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "691697709",
+                  "name": "Yevhen Pysmennyi - Yevhen Masko",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "852070831",
+                  "name": "Yurii Priadko - Oleksandr Kolos",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "745874090",
+                  "name": "Yurii Priadko - Vasyl Laskavyi",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "627395880",
+                  "name": "Yuriy Volkov - Yaroslav Kovshun",
+                  "etid": 8,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6700973",
+              "name": "TT Elite Series",
+              "children": [
+                {
+                  "gmid": "636701464",
+                  "name": "Baron, Mariusz - Sikon, Mateusz",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "721123326",
+                  "name": "Mateusz Rutkowski - Alan Wos",
+                  "etid": 8,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "557006516",
+                  "name": "Schaniel Krzysztof - Vincenec, Oliver",
+                  "etid": 8,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5318779",
+              "name": "Testing Game",
+              "children": [
+                {
+                  "gmid": "860989585",
+                  "name": "TEST A v TEST B",
+                  "etid": 8,
+                  "iscc": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "etid": 22,
+          "name": "Badminton",
+          "oid": 8,
+          "children": null
+        },
+        {
+          "etid": 68,
+          "name": "Esoccer",
+          "oid": 9,
+          "children": [
+            {
+              "cid": "8775292",
+              "name": "ESoccer GT Leagues (E)",
+              "children": [
+                {
+                  "gmid": "577197066",
+                  "name": "Argentina (crysis) - Canada (goat)",
+                  "etid": 68,
+                  "iscc": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "etid": 15,
+          "name": "Basketball",
+          "oid": 10,
+          "children": [
+            {
+              "cid": "8633701",
+              "name": "CHILE Liga SAESA",
+              "children": [
+                {
+                  "gmid": "484678680",
+                  "name": "Aba Ancud II - Espanol Osorno Saesa",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "797463679",
+                  "name": "CEB Puerto Montt SAESA - San Francisco de Asis Saesa",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "843514741",
+                  "name": "Temuco SAESA - CD Las Animas Saesa",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6574218",
+              "name": "URUGUAY Liga de Ascenso",
+              "children": [
+                {
+                  "gmid": "875062624",
+                  "name": "Albatros - Sayago",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "897707675",
+                  "name": "Colon - Trouville",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "665478274",
+                  "name": "Lagomar - Montevideo BBC",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "762045279",
+                  "name": "Larre Borges - Urupan",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "871150597",
+                  "name": "Marne - Olvivol Mundial",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6773637",
+              "name": "PUERTO RICO BSN - QUARTER-FINALS",
+              "children": [
+                {
+                  "gmid": "903885585",
+                  "name": "Criollas De Caguas - Santurce Cangrejeros",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "666850291",
+                  "name": "Gigantes De Carolina - Bayamon Vaqueros",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "854378415",
+                  "name": "San German Atleticos - Leones de Ponce",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "896834051",
+                  "name": "Santeras De Aguada - Capitanes de Arecibo",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7490375",
+              "name": "AUSTRALIA NBL1 Women",
+              "children": [
+                {
+                  "gmid": "759273661",
+                  "name": "Albury W - Canberra Nationals W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "590423908",
+                  "name": "Diamond Valley W - Frankston W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "606300276",
+                  "name": "Forestville Eagles W - North Adelaide Rockets W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "645157656",
+                  "name": "Geelong Venom W - Ringwood Hawks W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "853944268",
+                  "name": "Gold Coast Rollers W - North Gold Coast Seahawks W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "724561089",
+                  "name": "Goldfields Giants W - Perry Lakes Hawks W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "602851660",
+                  "name": "Hobart W - Waverley W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "698758805",
+                  "name": "Joondalup Wolves W - Rockingham Flames W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "618502141",
+                  "name": "Perth Redbacks W - East Perth Eagles W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "488616119",
+                  "name": "Rockhampton W - Sunshine Coast Phoenix W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "713232358",
+                  "name": "Sandringham Sabres W - Ballarat Miners W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "555579925",
+                  "name": "Southern Tigers W - Woodville Warriors W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "578252958",
+                  "name": "Sturt Sabres W - West Adelaide Bearcats W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "878785451",
+                  "name": "Sydney Comets W - Maitland Mustangs W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "667736047",
+                  "name": "Willetton Tigers W - Warwick Senators W",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6017567",
+              "name": "AUSTRALIA NBL1",
+              "children": [
+                {
+                  "gmid": "559504619",
+                  "name": "Albury Wodonga - Canberra Gunners",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "734819647",
+                  "name": "Bankstown Bruins - Hills Hornets",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "463262699",
+                  "name": "Beeliar Boodjar - Geraldton Buccaneers",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "851587048",
+                  "name": "Central Coast Crusaders - Newcastle Falcons",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "641619574",
+                  "name": "Central Districts Lions - Norwood Flames",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "740991106",
+                  "name": "Diamond Valley - Frankston",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "708787979",
+                  "name": "Eastern Mavericks - South Adelaide Panthers",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "716314438",
+                  "name": "Geelong - Ringwood",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "463416196",
+                  "name": "Goldfields Giants - Perry Lakes Hawks",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "503161292",
+                  "name": "Hobart - Waverley",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "613189981",
+                  "name": "Inner West Bulls - Norths Bears",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "861231700",
+                  "name": "Joondalup Wolves - Rockingham Flames",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "685766249",
+                  "name": "Northside Wizards - Brisbane Capitals",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "574658919",
+                  "name": "Perth Redbacks - East Perth Eagles",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "853326022",
+                  "name": "Rockhampton - Sunshine Coast Phoenix",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "809314185",
+                  "name": "Sandringham Sabres - Ballarat Miners",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "570954729",
+                  "name": "Southern Tigers - Woodville Warriors",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "817097013",
+                  "name": "Sturt Sabres - West Adelaide Bearcats",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "540254826",
+                  "name": "Sutherland Sharks - Illawarra Hawks Waratah",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "641247310",
+                  "name": "Sydney Comets - Maitland Mustangs",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "531481136",
+                  "name": "Townsville Heat - Logan",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "469855583",
+                  "name": "Willetton Tigers - Warwick Senators",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7190557",
+              "name": "URUGUAY  Liga Women",
+              "children": [
+                {
+                  "gmid": "465316723",
+                  "name": "Malvin W - Defensor Sporting W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "667923021",
+                  "name": "Urunday Universitario W - CA 25 De Agosto W",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7339267",
+              "name": "EUROPE EUROBASKET U20 B WOMEN - SEMI-FINALS",
+              "children": [
+                {
+                  "gmid": "463073246",
+                  "name": "Azerbaijan W U20 - Romania U20 W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "705553089",
+                  "name": "Bulgaria U20 W - Ireland U20 W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "588816792",
+                  "name": "Czech Republic U20 W - Netherlands U20 W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "732595644",
+                  "name": "Greece U20 W - Montenegro U20 W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "730018056",
+                  "name": "Portugal U20 W - Slovakia U20 W",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7167454",
+              "name": "USA NBA LAS VEGAS SUMMER LEAGUE",
+              "children": [
+                {
+                  "gmid": "585041317",
+                  "name": "Brooklyn Nets - Atlanta Hawks",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "782752725",
+                  "name": "Charlotte Hornets - New Orleans Pelicans",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "650458733",
+                  "name": "Denver Nuggets - Houston Rockets",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "874388357",
+                  "name": "Indiana Pacers - Cleveland Cavaliers",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "881816405",
+                  "name": "Memphis Grizzlies - Chicago Bulls",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "602133064",
+                  "name": "Miami Heat - Milwaukee Bucks",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "532881663",
+                  "name": "Minnesota Timberwolves - Denver Nuggets",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "636854217",
+                  "name": "New York Knicks - Brooklyn Nets",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "583728175",
+                  "name": "Oklahoma City Thunder - L.A. Lakers",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "904061586",
+                  "name": "Orlando Magic - Miami Heat",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "483433221",
+                  "name": "Philadelphia 76ers - Indiana Pacers",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "782711200",
+                  "name": "Phoenix Suns - Portland Trail Blazers",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "781418377",
+                  "name": "San Antonio Spurs - New York Knicks",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "594620195",
+                  "name": "Toronto Raptors - Boston Celtics",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6667446",
+              "name": "RWANDA National League",
+              "children": [
+                {
+                  "gmid": "600214300",
+                  "name": "Inspired Generation - Armee Patriotique Rwandaise",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7743258",
+              "name": "NICARAGUA Tomeo Carlos Ulloa",
+              "children": [
+                {
+                  "gmid": "905891390",
+                  "name": "Jinotega - Leones de Managua",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "831236299",
+                  "name": "Uam Jaguars - Indigenas Matagalpa",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5013181",
+              "name": "AUSTRALIA  Big V Women",
+              "children": [
+                {
+                  "gmid": "594595391",
+                  "name": "Mckinnon W - Bellarine Storm W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "697861411",
+                  "name": "Pakenham Warriors W - Sherbrooke W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "651153995",
+                  "name": "Warrnambool Mermaids W - Hume City W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "542820851",
+                  "name": "Western Port Steelers W - Bulleen Boomers Women",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7576729",
+              "name": "BRAZIL LBF Women-SEMI-FINAL",
+              "children": [
+                {
+                  "gmid": "882449064",
+                  "name": "Cerrado Basquete W - Sampaio Basquete W",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7891404",
+              "name": "BRAZIL Copa Sao Paulo",
+              "children": [
+                {
+                  "gmid": "601452693",
+                  "name": "Basquete Tatui - SC Corinthians Paulista",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8073534",
+              "name": "EUROPE EUROBASKET U20 B - FINAL",
+              "children": [
+                {
+                  "gmid": "796076120",
+                  "name": "Belgium U20 - Spain U20",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6112398",
+              "name": "AUSTRALIA  Big V league",
+              "children": [
+                {
+                  "gmid": "801068073",
+                  "name": "Camberwell Dragons - Melbourne University Basketball Club (MUBC)",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "494433878",
+                  "name": "McKinnon - Bellarine",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "596214047",
+                  "name": "RMIT University - Pakenham Warriors",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "733132811",
+                  "name": "Wyndham - Gippsland United",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "850736216",
+                  "name": "Wyndham - Hume City",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6325809",
+              "name": "CHILE LNB",
+              "children": [
+                {
+                  "gmid": "529548550",
+                  "name": "CD Colegio Los Leones De Quilpue - Puente Alto",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "482319421",
+                  "name": "Ceb Puerto Montt - CD Las Animas",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "665214605",
+                  "name": "Deportivo Valdivia - Naviera Ulloa",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "601487686",
+                  "name": "Espanol de Talca - Cd Universidade Catolica",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "524788275",
+                  "name": "Espanol Osorno - Ancud",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "9056823",
+              "name": "VIETNAM VBA",
+              "children": [
+                {
+                  "gmid": "620505007",
+                  "name": "Ha Noi Buffaloes - Ho Chi Minh City Wings",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "768987628",
+                  "name": "Saigon Heat - Da Nang Dragons",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8130624",
+              "name": "USA WNBA",
+              "children": [
+                {
+                  "gmid": "546372347",
+                  "name": "Atlanta Dream W - Portland Fire W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "574612425",
+                  "name": "Connecticut Sun W - Golden State Valkyries W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "538665720",
+                  "name": "Las Vegas Aces W - Phoenix Mercury W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "550595302",
+                  "name": "Los Angeles Sparks W - Chicago Sky W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "670872169",
+                  "name": "Minnesota Lynx W - New York Liberty W",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "773297149",
+                  "name": "Toronto Tempo W - Dallas Wings W",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8267241",
+              "name": "PHILIPPINES PBA Governors Cup",
+              "children": [
+                {
+                  "gmid": "695014074",
+                  "name": "Blackwater Elite - Rain Or Shine Elasto Painters",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "675094501",
+                  "name": "NLEX Road Warriors - Terra Firma Dyip",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "853971171",
+                  "name": "Phoenix Fuelmasters - Magnolia Hotshots",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "667725037",
+                  "name": "Titan Ultra Giant Risers - Converge Fiberxers",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5228942",
+              "name": "SOUTH KOREA College MBC Cup",
+              "children": [
+                {
+                  "gmid": "669830063",
+                  "name": "Konkuk University - Sung Kyun Kwan University",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6974599",
+              "name": "FIBA AMERICUP  Pre- Qualification",
+              "children": [
+                {
+                  "gmid": "686982358",
+                  "name": "Dominica - Guyana",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7412046",
+              "name": "COSTA  RICA LDB Superior",
+              "children": [
+                {
+                  "gmid": "630836232",
+                  "name": "Lh Semedes - Roswell",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8509291",
+              "name": "BELIZE Elite League",
+              "children": [
+                {
+                  "gmid": "793985775",
+                  "name": "Belize City Defenders - Orange Walk Running Rebels",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5170990",
+              "name": "NEW ZEALAND NBL",
+              "children": [
+                {
+                  "gmid": "671630537",
+                  "name": "Auckland Huskies - Otago Nuggets",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "463152084",
+                  "name": "Manawatu Jets - Hawkes Bay Hawks",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "522492659",
+                  "name": "Southland Sharks - Nelson Giants",
+                  "etid": 15,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "799525436",
+                  "name": "Wellington Saints - Canterbury Rams",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5160347",
+              "name": "SOUTH AFRICA BNL",
+              "children": [
+                {
+                  "gmid": "472748461",
+                  "name": "Northern Cape Zebras - North West Eagles",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7770190",
+              "name": "CHILE Liga Nacional Women",
+              "children": [
+                {
+                  "gmid": "507983119",
+                  "name": "Sportiva Italiana W - Colegio Los Leones W",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5512872",
+              "name": "KENYA Premier League",
+              "children": [
+                {
+                  "gmid": "471223015",
+                  "name": "Nairobi City Thunder - Strathmore Blades",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "5846438",
+              "name": "SOUTH AFRICA NBL Women",
+              "children": [
+                {
+                  "gmid": "794841233",
+                  "name": "North West Eagles W - Soweto Panthers W",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7758143",
+              "name": "Testing",
+              "children": [
+                {
+                  "gmid": "530770740",
+                  "name": "Test A v Test B",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8396910",
+              "name": "KENYA Premier League Women",
+              "children": [
+                {
+                  "gmid": "814819690",
+                  "name": "Lady Titans W - UON Dynamites W",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "9039227",
+              "name": "GUATEMALA LMM",
+              "children": [
+                {
+                  "gmid": "489310587",
+                  "name": "Coyotes - Forza",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "9167947",
+              "name": "LEBANON Division 1- SEMI FINALS",
+              "children": [
+                {
+                  "gmid": "903505390",
+                  "name": "Sagesse - Club Central Jounieh",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6776488",
+              "name": "BRAZIL  Campeonato Carioca U22",
+              "children": [
+                {
+                  "gmid": "667018461",
+                  "name": "Botafogo Fr Rj U22 - tijuca U22",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7179231",
+              "name": "DOMINICAN REPUBLIC LNB - FINAL",
+              "children": [
+                {
+                  "gmid": "679955806",
+                  "name": "Gigantes San Francisco de Macoris - Metros de Santiago",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7576729",
+              "name": "BRAZIL LBF Women",
+              "children": [
+                {
+                  "gmid": "841923148",
+                  "name": "Araraquara W - Vera Cruz Campinas W",
+                  "etid": 15,
+                  "iscc": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "etid": 18,
+          "name": "Volleyball",
+          "oid": 11,
+          "children": [
+            {
+              "cid": "6043497",
+              "name": "ARGENTINA  Division de Honor",
+              "children": [
+                {
+                  "gmid": "599118214",
+                  "name": "Ciudad De Campana - San Lorenzo",
+                  "etid": 18,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "633297114",
+                  "name": "Lomas De Zamora - Defensores de Banfield",
+                  "etid": 18,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "7073743",
+              "name": "BRAZIL Catarinense U19 Women",
+              "children": [
+                {
+                  "gmid": "921565531",
+                  "name": "Associacao Esporte Lazer Alto Vale-elav W U19 - Volei 5 / Baia Sul Mulher W U19",
+                  "etid": 18,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "861319992",
+                  "name": "Avofel W U19 - Municipo De Guaraciaba ADG W U19",
+                  "etid": 18,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "539593925",
+                  "name": "Bento Volei U19 W - Associacao Volei Joinville Avojoi W U19",
+                  "etid": 18,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6081474",
+              "name": "EUROPE EUROPEAN LEAGUE-FINAL",
+              "children": [
+                {
+                  "gmid": "649332855",
+                  "name": "Netherlands - Finland",
+                  "etid": 18,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "4988195",
+              "name": "BRAZIL  Paulista U21",
+              "children": [
+                {
+                  "gmid": "705631673",
+                  "name": "Volei Renata U21 - Praia Grande U21",
+                  "etid": 18,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6411895",
+              "name": "BRAZIL Paulista U19",
+              "children": [
+                {
+                  "gmid": "860795861",
+                  "name": "Sao Jose / AC U19 - Jandira U19",
+                  "etid": 18,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6231955",
+              "name": "BRAZIL Paulista U21 Women",
+              "children": [
+                {
+                  "gmid": "544227588",
+                  "name": "SESI U21 W - Paulistano Barueri W U21",
+                  "etid": 18,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8796595",
+              "name": "WORLD PANAMERICAN U21 Cup Women",
+              "children": [
+                {
+                  "gmid": "676530471",
+                  "name": "Costa Rica U21 W - Mexico U21 W",
+                  "etid": 18,
+                  "iscc": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "etid": 59,
+          "name": "Snooker",
+          "oid": 12,
+          "children": null
+        },
+        {
+          "etid": 19,
+          "name": "Ice Hockey",
+          "oid": 13,
+          "children": null
+        },
+        {
+          "etid": 11,
+          "name": "E Games",
+          "oid": 14,
+          "children": [
+            {
+              "cid": "5362364",
+              "name": "COUNTER -STRIKE 2 -XSE Pro League (CHINA)",
+              "children": [
+                {
+                  "gmid": "876630039",
+                  "name": "FaZe Clan - Betboom Team",
+                  "etid": 11,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "8103475",
+              "name": "DOTA 2 - WORLD CUP (WORLD)",
+              "children": [
+                {
+                  "gmid": "806665923",
+                  "name": "Aurora Gaming - Team Liquid",
+                  "etid": 11,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "555248943",
+                  "name": "Betboom Team - GamerLegion",
+                  "etid": 11,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "663137832",
+                  "name": "L1ga - Level Up esports",
+                  "etid": 11,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "743104111",
+                  "name": "Playtime - Nigma Galaxy",
+                  "etid": 11,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "910228639",
+                  "name": "Xtreme Gaming - Team Falcons",
+                  "etid": 11,
+                  "iscc": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "etid": 9,
+          "name": "Futsal",
+          "oid": 15,
+          "children": null
+        },
+        {
+          "etid": 39,
+          "name": "Handball",
+          "oid": 16,
+          "children": null
+        },
+        {
+          "etid": 66,
+          "name": "Kabaddi",
+          "oid": 17,
+          "children": null
+        },
+        {
+          "etid": 5,
+          "name": "Golf",
+          "oid": 19,
+          "children": null
+        },
+        {
+          "etid": 55,
+          "name": "Rugby League",
+          "oid": 20,
+          "children": null
+        },
+        {
+          "etid": 6,
+          "name": "Boxing",
+          "oid": 21,
+          "children": null
+        },
+        {
+          "etid": 7,
+          "name": "Beach Volleyball",
+          "oid": 22,
+          "children": null
+        },
+        {
+          "etid": 3,
+          "name": "Mixed Martial Arts",
+          "oid": 23,
+          "children": [
+            {
+              "cid": "6573091",
+              "name": "UFC Matches",
+              "children": [
+                {
+                  "gmid": "571751064",
+                  "name": "Alessandro Costa - Cody Durden",
+                  "etid": 3,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "810663740",
+                  "name": "Benoit Saint-Denis - Paddy Pimblett",
+                  "etid": 3,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "896582587",
+                  "name": "Cody Garbrandt - Adrian Yanez",
+                  "etid": 3,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "571662881",
+                  "name": "Cory Sandhagen - Mario Bautista",
+                  "etid": 3,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "804317005",
+                  "name": "Damian Pinas - Cesar Almeida",
+                  "etid": 3,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "834220943",
+                  "name": "Farid Basharat - John Garza",
+                  "etid": 3,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "722965788",
+                  "name": "Gable Steveson - Elisha Ellison",
+                  "etid": 3,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "829931531",
+                  "name": "King Green - Terrance Mckinney",
+                  "etid": 3,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "896641455",
+                  "name": "Loneer Kavanagh - Brandon Royval",
+                  "etid": 3,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "464861530",
+                  "name": "Luke Riley - Kai Kamaka III",
+                  "etid": 3,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "714524247",
+                  "name": "Robert Whittaker - Nikita Krylov",
+                  "etid": 3,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "753542611",
+                  "name": "Ryan Gandra - Zachary Reese",
+                  "etid": 3,
+                  "iscc": 0
+                },
+                {
+                  "gmid": "791529627",
+                  "name": "Tracy Cortez - Cong Wang",
+                  "etid": 3,
+                  "iscc": 0
+                }
+              ]
+            },
+            {
+              "cid": "6784149",
+              "name": "UFC Matches",
+              "children": [
+                {
+                  "gmid": "581339785",
+                  "name": "Conor McGregor v Max Holloway",
+                  "etid": 3,
+                  "iscc": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "etid": 16,
+          "name": "MotoGP",
+          "oid": 26,
+          "children": null
+        },
+        {
+          "etid": 17,
+          "name": "Chess",
+          "oid": 27,
+          "children": [
+            {
+              "cid": "5207722",
+              "name": "Madhya Pradesh League 2026",
+              "children": [
+                {
+                  "gmid": "481435009",
+                  "name": "Bhopal Leopards v Indore Pink Panthers",
+                  "etid": 17,
+                  "iscc": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "etid": 29,
+          "name": "Cycling",
+          "oid": 36,
+          "children": null
+        },
+        {
+          "etid": 32,
+          "name": "Motorbikes",
+          "oid": 39,
+          "children": null
+        },
+        {
+          "etid": 33,
+          "name": "Athletics",
+          "oid": 40,
+          "children": null
+        },
+        {
+          "etid": 35,
+          "name": "Basketball 3X3",
+          "oid": 42,
+          "children": null
+        },
+        {
+          "etid": 37,
+          "name": "Sumo",
+          "oid": 44,
+          "children": null
+        },
+        {
+          "etid": 38,
+          "name": "Virtual sports",
+          "oid": 45,
+          "children": null
+        },
+        {
+          "etid": 52,
+          "name": "Motor Sports",
+          "oid": 57,
+          "children": [
+            {
+              "cid": "5752096",
+              "name": "BELGIAN GRAND PRIX - 2026",
+              "children": [
+                {
+                  "gmid": "854438365",
+                  "name": "BELGIAN GRAND PRIX - RACE",
+                  "etid": 52,
+                  "iscc": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "etid": 53,
+          "name": "Baseball",
+          "oid": 58,
+          "children": null
+        },
+        {
+          "etid": 54,
+          "name": "Rugby Union",
+          "oid": 59,
+          "children": null
+        },
+        {
+          "etid": 57,
+          "name": "Darts",
+          "oid": 61,
+          "children": null
+        },
+        {
+          "etid": 58,
+          "name": "American Football",
+          "oid": 62,
+          "children": [
+            {
+              "cid": "8848823",
+              "name": "CANADA  CFL",
+              "children": [
+                {
+                  "gmid": "471928931",
+                  "name": "Winnipeg Blue Bombers - Toronto Argonauts",
+                  "etid": 58,
+                  "iscc": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "etid": 62,
+          "name": "Soccer",
+          "oid": 65,
+          "children": null
+        },
+        {
+          "etid": 64,
+          "name": "Esports",
+          "oid": 67,
+          "children": null
+        },
+        {
+          "etid": 67,
+          "name": "Boat Racing",
+          "oid": 68,
+          "children": null
+        },
+        {
+          "etid": 69,
+          "name": "Wrestling",
+          "oid": 90,
+          "children": [
+            {
+              "cid": "8524813",
+              "name": "WWE Virtual",
+              "children": [
+                {
+                  "gmid": "725339538",
+                  "name": "Cody Rhodes v Roman Reigns",
+                  "etid": 69,
+                  "iscc": 2
+                },
+                {
+                  "gmid": "592247402",
+                  "name": "Drew Mcintyre v Cody Rhodes",
+                  "etid": 69,
+                  "iscc": 2
+                },
+                {
+                  "gmid": "548492649",
+                  "name": "Roman Reigns v Stone Cold",
+                  "etid": 69,
+                  "iscc": 2
+                },
+                {
+                  "gmid": "761489140",
+                  "name": "Stone Cold v The Rock",
+                  "etid": 69,
+                  "iscc": 2
+                },
+                {
+                  "gmid": "615695924",
+                  "name": "Triple H 08 v Seth Rollins",
+                  "etid": 69,
+                  "iscc": 2
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "t2": [
+        {
+          "etid": 10,
+          "name": "Horse Racing",
+          "oid": 5,
+          "children": [
+            {
+              "gmid": "713895028",
+              "name": "Saratoga (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 03:10:00 AM"
+            },
+            {
+              "gmid": "869639586",
+              "name": "Prairie Meadows (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 03:30:00 AM"
+            },
+            {
+              "gmid": "480591925",
+              "name": "Saratoga (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 03:46:00 AM"
+            },
+            {
+              "gmid": "622669719",
+              "name": "Prairie Meadows (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 03:57:00 AM"
+            },
+            {
+              "gmid": "466390608",
+              "name": "Evangeline Downs (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 04:00:00 AM"
+            },
+            {
+              "gmid": "488443439",
+              "name": "Prairie Meadows (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 04:24:00 AM"
+            },
+            {
+              "gmid": "544518926",
+              "name": "Evangeline Downs (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 04:27:00 AM"
+            },
+            {
+              "gmid": "544900727",
+              "name": "Charles Town (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 04:30:00 AM"
+            },
+            {
+              "gmid": "634156422",
+              "name": "Prairie Meadows (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 04:51:00 AM"
+            },
+            {
+              "gmid": "584858549",
+              "name": "Evangeline Downs (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 04:54:00 AM"
+            },
+            {
+              "gmid": "651230106",
+              "name": "Charles Town (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 05:02:00 AM"
+            },
+            {
+              "gmid": "681192231",
+              "name": "Evangeline Downs (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 05:21:00 AM"
+            },
+            {
+              "gmid": "801154346",
+              "name": "Prairie Meadows (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 05:21:00 AM"
+            },
+            {
+              "gmid": "804447316",
+              "name": "Charles Town (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 05:32:00 AM"
+            },
+            {
+              "gmid": "682897208",
+              "name": "Evangeline Downs (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 05:48:00 AM"
+            },
+            {
+              "gmid": "480316432",
+              "name": "Prairie Meadows (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 05:52:00 AM"
+            },
+            {
+              "gmid": "783823330",
+              "name": "Charles Town (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 06:02:00 AM"
+            },
+            {
+              "gmid": "614651499",
+              "name": "Evangeline Downs (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 06:16:00 AM"
+            },
+            {
+              "gmid": "602206459",
+              "name": "Prairie Meadows (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 06:23:00 AM"
+            },
+            {
+              "gmid": "551803996",
+              "name": "Charles Town (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 06:32:00 AM"
+            },
+            {
+              "gmid": "541720598",
+              "name": "Evangeline Downs (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 06:43:00 AM"
+            },
+            {
+              "gmid": "825834127",
+              "name": "Prairie Meadows (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 06:54:00 AM"
+            },
+            {
+              "gmid": "660398174",
+              "name": "Charles Town (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 07:02:00 AM"
+            },
+            {
+              "gmid": "763328164",
+              "name": "Evangeline Downs (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 07:10:00 AM"
+            },
+            {
+              "gmid": "710767183",
+              "name": "Prairie Meadows (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 07:22:00 AM"
+            },
+            {
+              "gmid": "659612144",
+              "name": "Charles Town (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 07:32:00 AM"
+            },
+            {
+              "gmid": "550445055",
+              "name": "Evangeline Downs (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 07:37:00 AM"
+            },
+            {
+              "gmid": "714694410",
+              "name": "Prairie Meadows (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 07:49:00 AM"
+            },
+            {
+              "gmid": "847178536",
+              "name": "Charles Town (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 08:02:00 AM"
+            },
+            {
+              "gmid": "719884383",
+              "name": "Charles Town (US)",
+              "etid": 10,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 08:32:00 AM"
+            }
+          ]
+        },
+        {
+          "etid": 65,
+          "name": "Greyhound Racing",
+          "oid": 6,
+          "children": [
+            {
+              "gmid": "682980088",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 03:02:00 PM"
+            },
+            {
+              "gmid": "886270540",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 03:18:00 PM"
+            },
+            {
+              "gmid": "724983500",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 03:31:00 PM"
+            },
+            {
+              "gmid": "672899100",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 03:34:00 PM"
+            },
+            {
+              "gmid": "739637517",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 03:39:00 PM"
+            },
+            {
+              "gmid": "519884350",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 03:48:00 PM"
+            },
+            {
+              "gmid": "597112567",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 03:51:00 PM"
+            },
+            {
+              "gmid": "867212217",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 03:57:00 PM"
+            },
+            {
+              "gmid": "873068160",
+              "name": "Taree (AU)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 04:00:00 AM"
+            },
+            {
+              "gmid": "910286880",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 04:04:00 PM"
+            },
+            {
+              "gmid": "862421911",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 04:08:00 PM"
+            },
+            {
+              "gmid": "580728583",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 04:13:00 PM"
+            },
+            {
+              "gmid": "772127314",
+              "name": "Taree (AU)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 04:16:00 AM"
+            },
+            {
+              "gmid": "717202237",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 04:22:00 PM"
+            },
+            {
+              "gmid": "648504815",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 04:24:00 PM"
+            },
+            {
+              "gmid": "796116678",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 04:31:00 PM"
+            },
+            {
+              "gmid": "719355574",
+              "name": "Taree (AU)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 04:32:00 AM"
+            },
+            {
+              "gmid": "525253879",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 04:39:00 PM"
+            },
+            {
+              "gmid": "497912481",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 04:42:00 PM"
+            },
+            {
+              "gmid": "744088072",
+              "name": "Taree (AU)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 04:48:00 AM"
+            },
+            {
+              "gmid": "755575142",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 04:48:00 PM"
+            },
+            {
+              "gmid": "692553247",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 04:56:00 PM"
+            },
+            {
+              "gmid": "716903987",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 04:59:00 PM"
+            },
+            {
+              "gmid": "809198360",
+              "name": "Taree (AU)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 05:04:00 AM"
+            },
+            {
+              "gmid": "682870217",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 05:04:00 PM"
+            },
+            {
+              "gmid": "497228227",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 05:12:00 PM"
+            },
+            {
+              "gmid": "659854826",
+              "name": "Taree (AU)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 05:20:00 AM"
+            },
+            {
+              "gmid": "590788957",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 05:21:00 PM"
+            },
+            {
+              "gmid": "861821037",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 05:29:00 PM"
+            },
+            {
+              "gmid": "770882651",
+              "name": "Taree (AU)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 05:36:00 AM"
+            },
+            {
+              "gmid": "546166570",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 05:38:00 PM"
+            },
+            {
+              "gmid": "501001025",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 05:47:00 PM"
+            },
+            {
+              "gmid": "734571158",
+              "name": "Taree (AU)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 05:52:00 AM"
+            },
+            {
+              "gmid": "891722071",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 05:56:00 PM"
+            },
+            {
+              "gmid": "761225569",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 06:03:00 PM"
+            },
+            {
+              "gmid": "637265738",
+              "name": "Taree (AU)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 06:08:00 AM"
+            },
+            {
+              "gmid": "888872183",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 06:12:00 PM"
+            },
+            {
+              "gmid": "493449533",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 06:21:00 PM"
+            },
+            {
+              "gmid": "548033743",
+              "name": "Taree (AU)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 06:25:00 AM"
+            },
+            {
+              "gmid": "875734275",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 06:29:00 PM"
+            },
+            {
+              "gmid": "599495656",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 06:37:00 PM"
+            },
+            {
+              "gmid": "749831482",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 06:44:00 PM"
+            },
+            {
+              "gmid": "575566202",
+              "name": "Towcester (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 06:48:00 PM"
+            },
+            {
+              "gmid": "550167005",
+              "name": "Newcastle (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 06:58:00 PM"
+            },
+            {
+              "gmid": "721363776",
+              "name": "Towcester (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 07:08:00 PM"
+            },
+            {
+              "gmid": "554517568",
+              "name": "Newcastle (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 07:18:00 PM"
+            },
+            {
+              "gmid": "619085348",
+              "name": "Towcester (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 07:28:00 PM"
+            },
+            {
+              "gmid": "656904949",
+              "name": "Newcastle (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 07:38:00 PM"
+            },
+            {
+              "gmid": "490734390",
+              "name": "Towcester (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 07:48:00 PM"
+            },
+            {
+              "gmid": "493469751",
+              "name": "Newcastle (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 07:58:00 PM"
+            },
+            {
+              "gmid": "715932776",
+              "name": "Towcester (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 08:08:00 PM"
+            },
+            {
+              "gmid": "613740185",
+              "name": "Newcastle (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 08:18:00 PM"
+            },
+            {
+              "gmid": "683510924",
+              "name": "Towcester (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 08:28:00 PM"
+            },
+            {
+              "gmid": "681438323",
+              "name": "Newcastle (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 08:38:00 PM"
+            },
+            {
+              "gmid": "833193397",
+              "name": "Towcester (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 08:48:00 PM"
+            },
+            {
+              "gmid": "684031766",
+              "name": "Newcastle (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 08:58:00 PM"
+            },
+            {
+              "gmid": "657537402",
+              "name": "Towcester (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 09:08:00 PM"
+            },
+            {
+              "gmid": "578919281",
+              "name": "Newcastle (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 09:18:00 PM"
+            },
+            {
+              "gmid": "817563613",
+              "name": "Towcester (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 09:28:00 PM"
+            },
+            {
+              "gmid": "862506043",
+              "name": "Newcastle (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 09:38:00 PM"
+            },
+            {
+              "gmid": "913840877",
+              "name": "Towcester (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 09:48:00 PM"
+            },
+            {
+              "gmid": "910681402",
+              "name": "Newcastle (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 09:54:00 PM"
+            },
+            {
+              "gmid": "903738533",
+              "name": "Central Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 10:00:00 PM"
+            },
+            {
+              "gmid": "850883547",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 10:04:00 PM"
+            },
+            {
+              "gmid": "836481126",
+              "name": "Towcester (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 10:06:00 PM"
+            },
+            {
+              "gmid": "783067446",
+              "name": "Newcastle (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 10:13:00 PM"
+            },
+            {
+              "gmid": "583814220",
+              "name": "Star Pelaw (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 10:17:00 PM"
+            },
+            {
+              "gmid": "688921360",
+              "name": "Central Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 10:20:00 PM"
+            },
+            {
+              "gmid": "647306417",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 10:23:00 PM"
+            },
+            {
+              "gmid": "642988383",
+              "name": "Towcester (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 10:25:00 PM"
+            },
+            {
+              "gmid": "726192318",
+              "name": "Newcastle (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 10:31:00 PM"
+            },
+            {
+              "gmid": "761340808",
+              "name": "Star Pelaw (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 10:34:00 PM"
+            },
+            {
+              "gmid": "561157426",
+              "name": "Hove (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 10:36:00 PM"
+            },
+            {
+              "gmid": "810844718",
+              "name": "Central Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 10:40:00 PM"
+            },
+            {
+              "gmid": "851264905",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 10:41:00 PM"
+            },
+            {
+              "gmid": "883966391",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 10:44:00 PM"
+            },
+            {
+              "gmid": "914438519",
+              "name": "Dunstall Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 10:50:00 PM"
+            },
+            {
+              "gmid": "627703869",
+              "name": "Star Pelaw (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 10:51:00 PM"
+            },
+            {
+              "gmid": "470663632",
+              "name": "Hove (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 10:56:00 PM"
+            },
+            {
+              "gmid": "700651160",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 10:59:00 PM"
+            },
+            {
+              "gmid": "598901084",
+              "name": "Central Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:00:00 PM"
+            },
+            {
+              "gmid": "818630882",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:04:00 PM"
+            },
+            {
+              "gmid": "822941994",
+              "name": "Dunstall Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:08:00 PM"
+            },
+            {
+              "gmid": "611513355",
+              "name": "Star Pelaw (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:09:00 PM"
+            },
+            {
+              "gmid": "564659037",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:12:00 PM"
+            },
+            {
+              "gmid": "538025078",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:16:00 PM"
+            },
+            {
+              "gmid": "799730769",
+              "name": "Hove (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:16:00 PM"
+            },
+            {
+              "gmid": "577502398",
+              "name": "Central Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:20:00 PM"
+            },
+            {
+              "gmid": "748515095",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:24:00 PM"
+            },
+            {
+              "gmid": "578020039",
+              "name": "Star Pelaw (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:26:00 PM"
+            },
+            {
+              "gmid": "515399436",
+              "name": "Dunstall Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:28:00 PM"
+            },
+            {
+              "gmid": "913380277",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:32:00 PM"
+            },
+            {
+              "gmid": "462578859",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:34:00 PM"
+            },
+            {
+              "gmid": "481888327",
+              "name": "Hove (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:36:00 PM"
+            },
+            {
+              "gmid": "647369111",
+              "name": "Yarmouth (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:38:00 PM"
+            },
+            {
+              "gmid": "778637446",
+              "name": "Central Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:40:00 PM"
+            },
+            {
+              "gmid": "573603835",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:44:00 PM"
+            },
+            {
+              "gmid": "821845307",
+              "name": "Star Pelaw (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:44:00 PM"
+            },
+            {
+              "gmid": "736001721",
+              "name": "Dunstall Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:48:00 PM"
+            },
+            {
+              "gmid": "468457414",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:52:00 PM"
+            },
+            {
+              "gmid": "806440588",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:54:00 PM"
+            },
+            {
+              "gmid": "696000155",
+              "name": "Yarmouth (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:55:00 PM"
+            },
+            {
+              "gmid": "752365819",
+              "name": "Hove (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/11/2026 11:56:00 PM"
+            },
+            {
+              "gmid": "775193396",
+              "name": "Central Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:00:00 AM"
+            },
+            {
+              "gmid": "509995005",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:04:00 AM"
+            },
+            {
+              "gmid": "705740969",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:04:00 AM"
+            },
+            {
+              "gmid": "820919263",
+              "name": "Yarmouth (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:07:00 AM"
+            },
+            {
+              "gmid": "910615881",
+              "name": "Dunstall Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:08:00 AM"
+            },
+            {
+              "gmid": "715339255",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:12:00 AM"
+            },
+            {
+              "gmid": "610811223",
+              "name": "Star Pelaw (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:13:00 AM"
+            },
+            {
+              "gmid": "466478601",
+              "name": "Hove (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:16:00 AM"
+            },
+            {
+              "gmid": "674064686",
+              "name": "Central Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:20:00 AM"
+            },
+            {
+              "gmid": "856611111",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:22:00 AM"
+            },
+            {
+              "gmid": "901297407",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:24:00 AM"
+            },
+            {
+              "gmid": "505380914",
+              "name": "Yarmouth (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:26:00 AM"
+            },
+            {
+              "gmid": "522116489",
+              "name": "Dunstall Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:28:00 AM"
+            },
+            {
+              "gmid": "813197751",
+              "name": "Star Pelaw (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:31:00 AM"
+            },
+            {
+              "gmid": "634240999",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:32:00 AM"
+            },
+            {
+              "gmid": "561296008",
+              "name": "Hove (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:36:00 AM"
+            },
+            {
+              "gmid": "676545854",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:39:00 AM"
+            },
+            {
+              "gmid": "775112591",
+              "name": "Central Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:40:00 AM"
+            },
+            {
+              "gmid": "500091066",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:44:00 AM"
+            },
+            {
+              "gmid": "812496050",
+              "name": "Yarmouth (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:44:00 AM"
+            },
+            {
+              "gmid": "464007925",
+              "name": "Dunstall Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:48:00 AM"
+            },
+            {
+              "gmid": "577532834",
+              "name": "Star Pelaw (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:48:00 AM"
+            },
+            {
+              "gmid": "860778600",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:52:00 AM"
+            },
+            {
+              "gmid": "508400834",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:56:00 AM"
+            },
+            {
+              "gmid": "706395428",
+              "name": "Hove (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 01:56:00 AM"
+            },
+            {
+              "gmid": "695742959",
+              "name": "Central Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 02:00:00 AM"
+            },
+            {
+              "gmid": "502073828",
+              "name": "Star Pelaw (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 02:01:00 AM"
+            },
+            {
+              "gmid": "757705327",
+              "name": "Yarmouth (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 02:02:00 AM"
+            },
+            {
+              "gmid": "891828315",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 02:04:00 AM"
+            },
+            {
+              "gmid": "474329668",
+              "name": "Dunstall Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 02:08:00 AM"
+            },
+            {
+              "gmid": "487044190",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 02:12:00 AM"
+            },
+            {
+              "gmid": "898707465",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 02:12:00 AM"
+            },
+            {
+              "gmid": "504775687",
+              "name": "Hove (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 02:16:00 AM"
+            },
+            {
+              "gmid": "664049519",
+              "name": "Yarmouth (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 02:18:00 AM"
+            },
+            {
+              "gmid": "668815667",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 02:20:00 AM"
+            },
+            {
+              "gmid": "828033214",
+              "name": "Dunstall Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 02:24:00 AM"
+            },
+            {
+              "gmid": "625476596",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 02:32:00 AM"
+            },
+            {
+              "gmid": "765473234",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 02:50:00 AM"
+            },
+            {
+              "gmid": "839629922",
+              "name": "Central Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:00:00 AM"
+            },
+            {
+              "gmid": "826384564",
+              "name": "Star Pelaw (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:01:00 AM"
+            },
+            {
+              "gmid": "589244531",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:04:00 AM"
+            },
+            {
+              "gmid": "879739840",
+              "name": "Dunstall Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:08:00 AM"
+            },
+            {
+              "gmid": "484575441",
+              "name": "Yarmouth (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:11:00 AM"
+            },
+            {
+              "gmid": "581768510",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:12:00 AM"
+            },
+            {
+              "gmid": "889551871",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:12:00 AM"
+            },
+            {
+              "gmid": "873939394",
+              "name": "Hove (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:16:00 AM"
+            },
+            {
+              "gmid": "577724973",
+              "name": "Central Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:20:00 AM"
+            },
+            {
+              "gmid": "718733507",
+              "name": "Star Pelaw (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:21:00 AM"
+            },
+            {
+              "gmid": "664276254",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:24:00 AM"
+            },
+            {
+              "gmid": "509536825",
+              "name": "Dunstall Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:28:00 AM"
+            },
+            {
+              "gmid": "777944162",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:28:00 AM"
+            },
+            {
+              "gmid": "558226999",
+              "name": "Yarmouth (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:29:00 AM"
+            },
+            {
+              "gmid": "708288934",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:32:00 AM"
+            },
+            {
+              "gmid": "524462650",
+              "name": "Hove (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:36:00 AM"
+            },
+            {
+              "gmid": "514104846",
+              "name": "Star Pelaw (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:39:00 AM"
+            },
+            {
+              "gmid": "851466621",
+              "name": "Central Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:40:00 AM"
+            },
+            {
+              "gmid": "905450160",
+              "name": "Monmore (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:44:00 AM"
+            },
+            {
+              "gmid": "509892195",
+              "name": "Doncaster (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:46:00 AM"
+            },
+            {
+              "gmid": "736490684",
+              "name": "Yarmouth (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:47:00 AM"
+            },
+            {
+              "gmid": "910413965",
+              "name": "Dunstall Park (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:48:00 AM"
+            },
+            {
+              "gmid": "608792056",
+              "name": "Romford (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:52:00 AM"
+            },
+            {
+              "gmid": "789253755",
+              "name": "Star Pelaw (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:56:00 AM"
+            },
+            {
+              "gmid": "875605743",
+              "name": "Hove (GB)",
+              "etid": 65,
+              "iscc": 0,
+              "sdatetime": "07/12/2026 12:56:00 AM"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "scraped_at": 1783718942
+}

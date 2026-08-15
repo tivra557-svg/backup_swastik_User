@@ -1,0 +1,19 @@
+{
+  "base_url": "https://stoneexch99.com",
+  "username": "kamalo",
+  "mode": "dynamic_api_only",
+  "scraped_at": "2026-06-26 06:26:59",
+  "duration_seconds": 2299.4,
+  "stats": {
+    "api": 0,
+    "assets": 0,
+    "pages": 0,
+    "dynamic_api": 880
+  },
+  "routes_done": 661,
+  "failed": 2,
+  "errors": [
+    "api https://stoneexch99.com/open-casino-list/LC/4/20: alllist: Please login... (401)",
+    "api https://stoneexch99.com/sports/61: highlighthomePrivate: Please Login (401)"
+  ]
+}

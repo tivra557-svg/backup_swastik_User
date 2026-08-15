@@ -1,0 +1,10 @@
+{
+  "route": "https://stoneexch99.com/permission-forbidden",
+  "label": "userdata",
+  "url": "https://stoneexch99.com/api/front/userdata",
+  "method": "POST",
+  "scraped_at": "2026-06-25 23:53:25",
+  "response": {
+    "data": "U2FsdGVkX1+kaM0nC1M0+lkCgq/yIbwUeaMMEn9jhZ+kAYDHm3KgKVYV3YPp2r5IvCkGD6n0e525leKzHIotFc2CpWaVmgc7Kv+V7fwApNHIZkWsWn42BjU8XjI9OclEQ/xJiA7A8UdY5k/VBYJaCXmleTC73de1tnj82+nGHL7xIq3QlYV1pnpHx6ysfGk2wlfiKfbjGBMcy0ITdNkHGA=="
+  }
+}

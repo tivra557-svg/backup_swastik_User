@@ -1,0 +1,10 @@
+{
+  "url": "https://stoneexch99.com/api/front/gamedetailPrivate",
+  "method": "POST",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "request_body": "{\"data\":\"U2FsdGVkX1+mWRpLNkfYgh+wqBB7CowzbsSUpCD1QC2SVk03Fg8ntbDfjynZDJVl\"}",
+  "response": {
+    "data": "U2FsdGVkX18exlt2jJfwX2VAuN73qOem499fao4pxeAoFnPFxoZZrN4qfet+yjOjrYCEtBDv2nkbDGD/fCDRaQJwy+9NvcvwEQj0AH0zYS8e4b5mB1VouPI6VId+1uJDToL9d8dj3AN+hfjQMbRWN8/O1BHZc6taoNsLptdJhpyzvZHfoExufmUFHIRtFdqzbPI4qj1985i8uJQw+sK3tJxq2vrxhZX+4Y3OZ0XN78FvhCOghYKTCZ0epQ2yppF6sg+nWvJzG8pSZ+JberqPCz4a72QKCmGDqQ9GyOdaJwcPTwaDyMkQFZroS/W0ksXahsceJRQw4i5BxhYO7usQxCjq0Zov3J2PsO1BU6XR0yLsR7puOqFCiIx/n1V9Xgu3O9uEE+Y9LcI3oJNnY5l+zEtq/EbdpCVgsWHG8VoDYIrDAGVq45kWjMEJ2DMrTnqrTsrCIA2W6LBJttkLylHXli6C9Uzet8qoH8HT8t4By3c="
+  }
+}

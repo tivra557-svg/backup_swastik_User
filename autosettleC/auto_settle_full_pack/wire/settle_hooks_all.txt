@@ -1,0 +1,64 @@
+/var/www/winjet247/local_bets.py:18222:def maybe_settle_from_casino_api(
+/var/www/winjet247/local_bets.py:20936:        print("[sports-settle] worker started (PC store + live + flashscore)", flush=True)
+/var/www/winjet247/local_bets.py:20945:            # Every tick (flashscore self-throttles). Primary = PC :8866 / live WINNER.
+/var/www/winjet247/local_bets.py:20947:                from flashscore_settle import poll_flashscore_settlement_once
+/var/www/winjet247/local_bets.py:20949:                fn = poll_flashscore_settlement_once()
+/var/www/winjet247/local_bets.py:20951:                    print(f"[sports-settle] flashscore settled {fn}", flush=True)
+/var/www/winjet247/local_bets.py:20953:                print(f"[sports-settle] flashscore: {_fs_exc}", flush=True)
+/var/www/winjet247/local_bets.py:20955:            # Full-book auto_settle (L2 graders + dead-letter; APPLY via env)
+/var/www/winjet247/local_bets.py:20957:                from auto_settle.engine import poll_auto_settle_once
+/var/www/winjet247/local_bets.py:20959:                an = poll_auto_settle_once()
+/var/www/winjet247/local_bets.py:20961:                    print(f"[sports-settle] auto_settle settled {an}", flush=True)
+/var/www/winjet247/local_bets.py:20963:                print(f"[sports-settle] auto_settle: {_as_exc}", flush=True)
+/var/www/winjet247/local_bets.py:21013:                maybe_settle_from_casino_api(
+/var/www/winjet247/local_bets.py:21165:def maybe_settle_from_sports_api(
+/var/www/winjet247/crex_settle.py:29:AUDIT = ROOT / "data" / "crex_settle_audit"
+/var/www/winjet247/crex_settle.py:225:def _local_board_blocks_crex(bet: dict[str, Any]) -> bool:
+/var/www/winjet247/crex_settle.py:275:    # NEVER-AGAIN: if local board still open / toss live, do not even propose a Crex winner.
+/var/www/winjet247/crex_settle.py:277:        if _local_board_blocks_crex(bet):
+/var/www/winjet247/crex_settle.py:361:            # NEVER-AGAIN: trailing W / Women on event must appear on matched speech/result blob.
+/var/www/winjet247/crex_settle.py:477:            from flashscore_settle import _snapshot_market_is_open
+/var/www/winjet247/crex_settle.py:487:            if _local_board_blocks_crex(bet):
+/var/www/winjet247/crex_settle.py:524:                from flashscore_settle import apply_bet_settle
+/var/www/winjet247/crex_settle.py:554:def poll_crex_settlement_once() -> int:
+/var/www/winjet247/flashscore_settle.py:22:  python flashscore_settle.py              # dry-run pending (or sample)
+/var/www/winjet247/flashscore_settle.py:23:  python flashscore_settle.py --apply      # only if FLASHSCORE_SETTLE=1 also set
+/var/www/winjet247/flashscore_settle.py:37:from flashscore_scrape import scrape_sport
+/var/www/winjet247/flashscore_settle.py:40:OUT = ROOT / "output" / "flashscore"
+/var/www/winjet247/flashscore_settle.py:41:AUDIT = ROOT / "data" / "flashscore_settle_audit"
+/var/www/winjet247/flashscore_settle.py:42:MATCH_CACHE = ROOT / "data" / "flashscore_match_cache.json"
+/var/www/winjet247/flashscore_settle.py:161:def _flashscore_etids() -> set[int]:
+/var/www/winjet247/flashscore_settle.py:173:    return _flashscore_etids()
+/var/www/winjet247/flashscore_settle.py:176:def _flashscore_sports() -> list[str]:
+/var/www/winjet247/flashscore_settle.py:295:def _disk_sport_markets_open(bet: dict[str, Any]) -> bool:
+/var/www/winjet247/flashscore_settle.py:296:    """NEVER-AGAIN: on-disk sport_markets still OPEN/toss => treat as open even if live feed flaps."""
+/var/www/winjet247/flashscore_settle.py:341:    # NEVER-AGAIN: disk OPEN/toss wins over flaky live gone signals.
+/var/www/winjet247/flashscore_settle.py:342:    if _disk_sport_markets_open(bet):
+/var/www/winjet247/flashscore_settle.py:439:def match_flashscore(
+/var/www/winjet247/flashscore_settle.py:624:        return {"ok": False, "reason": "no_winner_on_flashscore"}
+/var/www/winjet247/flashscore_settle.py:767:        from auto_settle.scorecard_adapt import adapt_racket
+/var/www/winjet247/flashscore_settle.py:768:        from auto_settle.graders import racket as g_racket
+/var/www/winjet247/flashscore_settle.py:783:    sports = sports or _flashscore_sports()
+/var/www/winjet247/flashscore_settle.py:792:                    f"[flashscore-settle] scrape {sport} day={day}: {exc}",
+/var/www/winjet247/flashscore_settle.py:814:def load_pending_flashscore_bets() -> list[dict[str, Any]]:
+/var/www/winjet247/flashscore_settle.py:820:        print(f"[flashscore-settle] db import: {exc}", flush=True)
+/var/www/winjet247/flashscore_settle.py:823:    etids = sorted(_flashscore_etids())
+/var/www/winjet247/flashscore_settle.py:863:        print(f"[flashscore-settle] load pending: {exc}", flush=True)
+/var/www/winjet247/flashscore_settle.py:868:    return load_pending_flashscore_bets()
+/var/www/winjet247/flashscore_settle.py:993:                "_declared_via": "flashscore_score",
+/var/www/winjet247/flashscore_settle.py:1002:def declare_result_from_flashscore(
+/var/www/winjet247/flashscore_settle.py:1050:            f"[flashscore-settle] DECLARED gmid={gmid} etid={etid} "
+/var/www/winjet247/flashscore_settle.py:1070:                        f"[flashscore-settle] score-settle MO gmid={gmid} "
+/var/www/winjet247/flashscore_settle.py:1076:        print(f"[flashscore-settle] declare gmid={gmid}: {exc}", flush=True)
+/var/www/winjet247/flashscore_settle.py:1126:        hit = match_flashscore(home, away, finished)
+/var/www/winjet247/flashscore_settle.py:1129:        row["reason"] = "no_unique_flashscore_match"
+/var/www/winjet247/flashscore_settle.py:1136:    row["flashscore"] = {
+/var/www/winjet247/flashscore_settle.py:1191:        print(f"[flashscore-settle] apply import: {exc}", flush=True)
+/var/www/winjet247/flashscore_settle.py:1262:        print(f"[flashscore-settle] apply bet#{bet_id}: {exc}", flush=True)
+/var/www/winjet247/flashscore_settle.py:1273:        bets = load_pending_flashscore_bets()
+/var/www/winjet247/flashscore_settle.py:1313:            d = declare_result_from_flashscore(
+/var/www/winjet247/flashscore_settle.py:1351:            f"[flashscore-settle] declared={declared} applied={applied} "
+/var/www/winjet247/flashscore_settle.py:1362:def poll_flashscore_settlement_once() -> int:
+/var/www/winjet247/flashscore_settle.py:1370:    pending = load_pending_flashscore_bets()
+/var/www/winjet247/flashscore_settle.py:1381:            f"[flashscore-settle] dry-run would_settle={would} "
+/var/www/winjet247/flashscore_settle.py:1398:        from flashscore_settle_dryrun import SAMPLE_BETS

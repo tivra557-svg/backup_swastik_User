@@ -1,0 +1,13 @@
+{
+  "url": "https://stoneexch99.com/api/front/getdata",
+  "method": "POST",
+  "status": 200,
+  "request_body": {},
+  "response": {
+    "success": true,
+    "msg": "ok",
+    "status": 200,
+    "data": null
+  },
+  "scraped_at": 1783718943
+}

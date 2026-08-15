@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkfront=self.webpackChunkfront||[]).push([[1057],{41057:(e,a,r)=>{r.r(a),r.d(a,{default:()=>n});var t=r(96540),c=r(57211);function n(e){var a=e.cards;return a&&a.length&&t.createElement("div",{className:"casino-video-cards"},t.createElement("div",null,t.createElement("div",{className:"flip-card-container"},t.createElement(c.A,{card:a[0]}))))}}}]);

@@ -1,0 +1,74 @@
+/* winjet247 — logo size/position match icebook header (left-aligned, 65px) */
+.header-top .logo-header {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.header-top .logo-header > a,
+.header-top .logo-header a[href="/home"] {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  background: none !important;
+  background-image: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 0 !important;
+}
+
+.header-top .logo-header a::after,
+.header-top .logo-header > a::after {
+  content: none !important;
+  display: none !important;
+}
+
+.header-top .logo-header img,
+.header-top .logo img,
+header .logo-header img,
+header .logo img,
+.logo-header img,
+a.logo img,
+.navbar-brand img,
+img[src*="01_logo"],
+img[src*="/icons/images/01_logo"] {
+  max-height: 65px !important;
+  height: auto !important;
+  width: auto !important;
+  max-width: 280px !important;
+  object-fit: contain !important;
+  object-position: left center !important;
+  display: inline-block !important;
+  vertical-align: middle !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.login-wrapper img[src*="logo"],
+.main-login img[src*="logo"],
+.logo-login img,
+img.logo-login {
+  max-height: 72px !important;
+  height: auto !important;
+  width: auto !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+}
+
+body:has(.login-wrapper),
+body:has(.main-login),
+body.login,
+.login-page {
+  background: radial-gradient(ellipse at center, #296F91 0%, #0d2430 52%, #000000 100%) !important;
+  min-height: 100vh;
+}
+
+@media only screen and (max-width: 1199px) {
+  .header-top .logo-header img,
+  img[src*="01_logo"] {
+    max-height: 40px !important;
+    max-width: 160px !important;
+  }
+}

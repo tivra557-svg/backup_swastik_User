@@ -1,0 +1,10 @@
+{
+  "url": "https://stoneexch99.com/api/front/highlightproduct",
+  "method": "POST",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "request_body": "{\"data\":\"U2FsdGVkX18YZ6ErL33sAQIMT4ysOioc0sixK3hlTaY=\"}",
+  "response": {
+    "data": "U2FsdGVkX1+riA33fF7eaE14BIXazKU4hnkCddSm+Zypk61fenN7Isj2pBQoZfB8ckFEcKy+ePjwlhEUVMd83rzqcbYtKD3g1KxThtlm3kzOrYLOmf/0vJgYvmWGiC1KP+Wn8RnfKhrIPD4U7NW4T9vcOf+0hYXHbD/0pnGa/0ie/xTURtkKRhWM2hrgaMZP"
+  }
+}

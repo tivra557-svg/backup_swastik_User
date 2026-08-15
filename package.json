@@ -1,0 +1,22 @@
+{
+  "name": "winjet-mern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Winjet247 — same SPA + Express + PostgreSQL",
+  "type": "module",
+  "workspaces": [
+    "apps/api"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w apps/api",
+    "start": "npm run start -w apps/api",
+    "inventory": "node scripts/generate-inventory.js",
+    "seed:demo": "npm run seed:demo -w apps/api",
+    "smoke:soak": "node apps/api/_smoke_soak.js",
+    "compress:images": "python scripts/compress_images.py",
+    "compress:images:dry": "python scripts/compress_images.py --dry-run"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

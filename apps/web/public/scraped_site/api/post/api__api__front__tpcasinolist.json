@@ -1,0 +1,158 @@
+{
+  "url": "https://stoneexch99.com/api/front/tpcasinolist",
+  "method": "POST",
+  "status": 200,
+  "request_body": {},
+  "response": {
+    "success": true,
+    "msg": "Success",
+    "status": 200,
+    "data": [
+      {
+        "cname": "Ezugi",
+        "gtype": "ezugi"
+      },
+      {
+        "cname": "Super Spade",
+        "gtype": "ss"
+      },
+      {
+        "cname": "Slot 3 | Holi",
+        "gtype": "qt"
+      },
+      {
+        "cname": "Evolution",
+        "gtype": "evo"
+      },
+      {
+        "cname": "CockFight",
+        "gtype": "cockfight"
+      },
+      {
+        "cname": "Ludo Classic",
+        "gtype": "ludo"
+      },
+      {
+        "cname": "PopTheBall",
+        "gtype": "pop-the-ball"
+      },
+      {
+        "cname": "Binary",
+        "gtype": "binary"
+      },
+      {
+        "cname": "Slot 2",
+        "gtype": "tgs"
+      },
+      {
+        "cname": "Slot",
+        "gtype": "slot"
+      },
+      {
+        "cname": "LuckyStreak",
+        "gtype": "tgslive"
+      },
+      {
+        "cname": "Rummy",
+        "gtype": "rummy"
+      },
+      {
+        "cname": "Ludo Lands",
+        "gtype": "ludo-lands"
+      },
+      {
+        "cname": "vivo gaming",
+        "gtype": "vivo"
+      },
+      {
+        "cname": "snakes and ladders",
+        "gtype": "snakes-and-ladders"
+      },
+      {
+        "cname": "Creedroomz",
+        "gtype": "bc"
+      },
+      {
+        "cname": "Smart Soft",
+        "gtype": "smart"
+      },
+      {
+        "cname": "Astar Game",
+        "gtype": "astar"
+      },
+      {
+        "cname": "Dragoon soft",
+        "gtype": "ds"
+      },
+      {
+        "cname": "Tembo",
+        "gtype": "tembo"
+      },
+      {
+        "cname": "Spribe",
+        "gtype": "av"
+      },
+      {
+        "cname": "Pascal Game | Popok",
+        "gtype": "bcslot"
+      },
+      {
+        "cname": "Lottery",
+        "gtype": "lottery"
+      },
+      {
+        "cname": "Scratch",
+        "gtype": "scratch"
+      },
+      {
+        "cname": "Darwin",
+        "gtype": "darwin"
+      },
+      {
+        "cname": "Pocket Game",
+        "gtype": "pg"
+      },
+      {
+        "cname": "Bet Core",
+        "gtype": "bet"
+      },
+      {
+        "cname": "Jili",
+        "gtype": "jilli"
+      },
+      {
+        "cname": "Red Carat",
+        "gtype": "win"
+      },
+      {
+        "cname": "Gemini",
+        "gtype": "gemini1"
+      },
+      {
+        "cname": "Amigo",
+        "gtype": "amigo"
+      },
+      {
+        "cname": "EGT",
+        "gtype": "egt"
+      },
+      {
+        "cname": "Studio 21",
+        "gtype": "studio21"
+      },
+      {
+        "cname": "Beon Game",
+        "gtype": "beon"
+      },
+      {
+        "cname": "King Midas",
+        "gtype": "king"
+      },
+      {
+        "cname": "Aviator",
+        "gtype": "avnew"
+      }
+    ]
+  },
+  "scraped_at": 1783718949
+}

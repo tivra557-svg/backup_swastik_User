@@ -1,0 +1,10 @@
+{
+  "route": "https://stoneexch99.com/deposit-statement",
+  "label": "userdata",
+  "url": "https://stoneexch99.com/api/front/userdata",
+  "method": "POST",
+  "scraped_at": "2026-06-25 23:52:51",
+  "response": {
+    "data": "U2FsdGVkX193+yVN9kCd59d1E0h6lmfBM3aqNDQqfv/KAGajL03kaBz+5/xZ08rCIwt1nvcuDTvy284MEIPlYzMbfy0Oc8C8YWrQzIryMejVdiYX+WUFhHnhYnRAzs8q1cFeIO/HZJ+NTtW5ypAeSY60U6nNSr/MJeq/zBRsw8T+aphrC/Urgv2biWwqk5zTqzE7lNBYG4zRt8TgZ+XI+g=="
+  }
+}

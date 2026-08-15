@@ -1,0 +1,12 @@
+{
+  "url": "https://stoneexch99.com/api/front/get_highlight_open_data",
+  "method": "POST",
+  "status": 200,
+  "request_body": {},
+  "response": {
+    "status": 400,
+    "msg": "No Record Found.",
+    "data": null
+  },
+  "scraped_at": 1783718942
+}

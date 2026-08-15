@@ -1,0 +1,10 @@
+{
+  "url": "https://stoneexch99.com/api/front/get_latest_events",
+  "method": "POST",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "request_body": "{\"data\":\"U2FsdGVkX1+x2KbL0HfSlMvZwc4MZzzJ4VrpENy9Dgw=\"}",
+  "response": {
+    "data": "U2FsdGVkX1+JnhzrBaaYSxcQ0ms524JmwzWgNc+/lcfkQC2tfrDkuYEHluNthu27ybZG4jrVox3V3vUJpgitPjGGaqw+4DBfR9mP2S2OYxFBsbzyS2nbHnnSWmEHUTr5PBdIlQjK/aQ3c5OeCiHYaP716uyYg7EP2RN+Deq3Wij8XpbMpK28LZpGwLYsCIgxRY+47ZiVckQniKRmcT5AdiWnqNkfLrnhUY5FexOdj4JBcJ+LlAHdNQYLHEltjpzmb0XKhhN0gGyw75WdpYtc4mIsWGFg/7TwcJCTD0aTlgZv6ASLdvJrveDDTottz83pnSh7lAbCh3AxZiSyfpMMnIfFHGD5ezG6YNDUaCDGmNRPTGPK+cm8BBPPDw/w15CZWzZLTIxKoPnWgrVwdhpO8FLPRssTODkN11OB0dIqPvniGSXKFal/zOHFMm6b/6fuFNi9Whm6pX9Tdi1DeyrFN0mnA3EXhnOemrmy/QBsst6SZnGr88WhbOdOBWFwav7q3j9wfv0k+SKwB9Fp+WeM9fsEdSTFEEGxIRJhNv7is4/YUhTaKh7LZLZMmusFTs6BABHK0r08CvoRGKyMz5bW5Hs8STQBflhdwVrVJLVAww2HmYZsK2x06IO68eewqSUGiB7YBLeg04dt1KBSxWEs3w=="
+  }
+}

@@ -1,0 +1,39 @@
+/* winjet247 ICE BOOK theme overrides */
+html, body {
+  background: radial-gradient(ellipse at center, #1a4a5c 0%, #0a1a22 45%, #000000 100%) !important;
+}
+body.login-page,
+.login-wrapper,
+.login-bg,
+.login_bg,
+.main-login,
+.login-container {
+  background: radial-gradient(ellipse at center, #2B5F75 0%, #0d2430 50%, #000000 100%) !important;
+}
+header, .header, .top-header, .navbar-top, .user-header {
+  background-color: #000000 !important;
+}
+.navbar, .main-nav, .nav-menu, .menu-bar, .top-menu, .header-menu {
+  background-color: #2B5F75 !important;
+}
+.navbar a, .main-nav a, .menu-bar a, .nav-menu a {
+  color: #ffffff !important;
+}
+.sidebar .card-header, .left-sidebar .heading {
+  background-color: #222222 !important;
+  color: #fff !important;
+}
+footer, .footer, .login-footer {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+.btn-login, .login-btn, button.btn-dark, .btn-black {
+  background-color: #000000 !important;
+  border-color: #000000 !important;
+  color: #fff !important;
+}
+img[src*="01_logo"], img[src*="logo.png"], .logo img, a.logo img {
+  max-height: 42px;
+  width: auto;
+  object-fit: contain;
+}

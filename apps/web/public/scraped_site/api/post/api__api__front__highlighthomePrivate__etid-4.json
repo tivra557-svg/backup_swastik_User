@@ -1,0 +1,1303 @@
+{
+  "url": "https://stoneexch99.com/api/front/highlighthomePrivate",
+  "method": "POST",
+  "status": 200,
+  "request_body": {
+    "etid": 4
+  },
+  "response": {
+    "success": true,
+    "msg": "Success",
+    "status": 200,
+    "data": {
+      "t1": [
+        {
+          "gmid": 820884733,
+          "ename": "England W v India W",
+          "etid": 4,
+          "cid": 5776754,
+          "cname": "Womens Test Matches",
+          "iplay": false,
+          "stime": "7/10/2026 3:30:00 PM",
+          "tv": false,
+          "bm": true,
+          "f": true,
+          "f1": true,
+          "iscc": 0,
+          "mid": 7547772858252,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 0,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 506740,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "England W",
+              "odds": [
+                {
+                  "odds": 2.22,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3157.97
+                },
+                {
+                  "odds": 2.24,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1470.52
+                }
+              ]
+            },
+            {
+              "sid": 60121,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "India W",
+              "odds": [
+                {
+                  "odds": 2.88,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 869.72
+                },
+                {
+                  "odds": 2.9,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1438.09
+                }
+              ]
+            },
+            {
+              "sid": 704652,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 4.9,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 648.73
+                },
+                {
+                  "odds": 5,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1068.36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 740436248,
+          "ename": "San Francisco Unicorns v Los Angeles Knight Riders",
+          "etid": 4,
+          "cid": 8827141,
+          "cname": "Major League Cricket",
+          "iplay": false,
+          "stime": "7/11/2026 6:00:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": true,
+          "f1": true,
+          "iscc": 0,
+          "mid": 5793004779245,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 2,
+          "gscode": 1,
+          "m": 0,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 85720,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "San Francisco Unicorns",
+              "odds": [
+                {
+                  "odds": 1.71,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5
+                },
+                {
+                  "odds": 1.8,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 14.77
+                }
+              ]
+            },
+            {
+              "sid": 707741,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Los Angeles Knight Riders",
+              "odds": [
+                {
+                  "odds": 2.24,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 11.87
+                },
+                {
+                  "odds": 2.42,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.53
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 731958403,
+          "ename": "Texas Super Kings v Washington Freedom",
+          "etid": 4,
+          "cid": 8827141,
+          "cname": "Major League Cricket",
+          "iplay": false,
+          "stime": "7/12/2026 2:00:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": true,
+          "f1": true,
+          "iscc": 0,
+          "mid": 7114744024316,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 2,
+          "gscode": 1,
+          "m": 0,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 81460,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Texas Super Kings",
+              "odds": [
+                {
+                  "odds": 2.04,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10
+                },
+                {
+                  "odds": 2.22,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 4.1
+                }
+              ]
+            },
+            {
+              "sid": 835451,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Washington Freedom",
+              "odds": [
+                {
+                  "odds": 1.82,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5
+                },
+                {
+                  "odds": 1.97,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10.36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 812342959,
+          "ename": "West Indies v New Zealand",
+          "etid": 4,
+          "cid": 8710947,
+          "cname": "One Day Internationals",
+          "iplay": false,
+          "stime": "7/12/2026 12:00:00 AM",
+          "tv": false,
+          "bm": true,
+          "f": true,
+          "f1": true,
+          "iscc": 0,
+          "mid": 5740185366145,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 2,
+          "gscode": 1,
+          "m": 0,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 574970,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "West Indies",
+              "odds": [
+                {
+                  "odds": 2.38,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 34.71
+                },
+                {
+                  "odds": 2.4,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3
+                }
+              ]
+            },
+            {
+              "sid": 46591,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "New Zealand",
+              "odds": [
+                {
+                  "odds": 1.71,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 21.24
+                },
+                {
+                  "odds": 1.72,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 13.36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 683759061,
+          "ename": "England v India",
+          "etid": 4,
+          "cid": 5081526,
+          "cname": "International Twenty20 Matches",
+          "iplay": false,
+          "stime": "7/11/2026 7:00:00 PM",
+          "tv": false,
+          "bm": true,
+          "f": true,
+          "f1": true,
+          "iscc": 0,
+          "mid": 8322995185916,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 2,
+          "gscode": 1,
+          "m": 0,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 56840,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "England",
+              "odds": [
+                {
+                  "odds": 1.85,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1426.56
+                },
+                {
+                  "odds": 1.86,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 461.55
+                }
+              ]
+            },
+            {
+              "sid": 821921,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "India",
+              "odds": [
+                {
+                  "odds": 2.16,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 408.46
+                },
+                {
+                  "odds": 2.18,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1304.17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 723755171,
+          "ename": "MI New York v Seattle Orcas",
+          "etid": 4,
+          "cid": 8827141,
+          "cname": "Major League Cricket",
+          "iplay": true,
+          "stime": "7/11/2026 2:00:00 AM",
+          "tv": true,
+          "bm": true,
+          "f": true,
+          "f1": true,
+          "iscc": 0,
+          "mid": 4805717624165,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 2,
+          "gscode": 1,
+          "m": 0,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 744580,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "MI New York",
+              "odds": [
+                {
+                  "odds": 4.4,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 204.7
+                },
+                {
+                  "odds": 4.6,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 104.96
+                }
+              ]
+            },
+            {
+              "sid": 652871,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Seattle Orcas",
+              "odds": [
+                {
+                  "odds": 1.28,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 264.14
+                },
+                {
+                  "odds": 1.29,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 698.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 906244923,
+          "ename": "Zimbabwe v Bangladesh",
+          "etid": 4,
+          "cid": 8710947,
+          "cname": "One Day Internationals",
+          "iplay": false,
+          "stime": "7/11/2026 1:00:00 PM",
+          "tv": false,
+          "bm": true,
+          "f": true,
+          "f1": true,
+          "iscc": 0,
+          "mid": 7495212666729,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 2,
+          "gscode": 1,
+          "m": 0,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 880430,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Zimbabwe",
+              "odds": [
+                {
+                  "odds": 2.34,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 21.18
+                },
+                {
+                  "odds": 2.36,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 300.34
+                }
+              ]
+            },
+            {
+              "sid": 83871,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Bangladesh",
+              "odds": [
+                {
+                  "odds": 1.73,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5912.7
+                },
+                {
+                  "odds": 1.75,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1690.61
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "t2": [
+        {
+          "gmid": 892515280,
+          "ename": "Royal Challengers Bengaluru (e) - Punjab Kings (e)",
+          "etid": 4,
+          "cid": 7526679,
+          "cname": "Dim Cricket League (1 over)",
+          "iplay": false,
+          "stime": "7/11/2026 3:00:00 AM",
+          "tv": true,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 4,
+          "mid": 0,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 0,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 0,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 0,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 706963707,
+          "ename": "Mumbai Indians (e) - Kolkata Knight Riders (e)",
+          "etid": 4,
+          "cid": 7526679,
+          "cname": "Dim Cricket League (1 over)",
+          "iplay": false,
+          "stime": "7/11/2026 3:00:00 AM",
+          "tv": true,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 4,
+          "mid": 0,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 0,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 0,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 0,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 874125490,
+          "ename": "England U19 v South Africa U19",
+          "etid": 4,
+          "cid": 8923919,
+          "cname": "South Africa U19 tour of England TEST",
+          "iplay": true,
+          "stime": "7/10/2026 3:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": true,
+          "f1": true,
+          "iscc": 0,
+          "mid": 0,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 0,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 0,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 0,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 528075176,
+          "ename": "Speen Ghar Tigers v Amo Sharks",
+          "etid": 4,
+          "cid": 9135167,
+          "cname": "Shpageeza Cricket League, 2026",
+          "iplay": false,
+          "stime": "7/11/2026 10:00:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": true,
+          "f1": true,
+          "iscc": 0,
+          "mid": 0,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 0,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 0,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 0,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 573023225,
+          "ename": "Sunrisers Hyderabad (e) - Rajasthan Royals (e)",
+          "etid": 4,
+          "cid": 7526679,
+          "cname": "Dim Cricket League (1 over)",
+          "iplay": true,
+          "stime": "7/11/2026 2:57:00 AM",
+          "tv": true,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 4,
+          "mid": 0,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 0,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 0,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 0,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 47416712,
+          "ename": "Perth Scorchers XI v Melbourne Stars XI",
+          "etid": 4,
+          "cid": 56100513,
+          "cname": "T10 XI",
+          "iplay": true,
+          "stime": "7/11/2026 2:15:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": true,
+          "f1": false,
+          "iscc": 1,
+          "mid": 0,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 0,
+          "oid": 1680790,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 0,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 0,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 698578002,
+          "ename": "Mis-E-Ainak Knights v Boost Defenders",
+          "etid": 4,
+          "cid": 9135167,
+          "cname": "Shpageeza Cricket League, 2026",
+          "iplay": false,
+          "stime": "7/11/2026 2:45:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": true,
+          "f1": true,
+          "iscc": 0,
+          "mid": 0,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 0,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 0,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 0,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 69308093,
+          "ename": "BT XI  v GAW XI ",
+          "etid": 4,
+          "cid": 46201121,
+          "cname": "T5 XI",
+          "iplay": false,
+          "stime": "7/11/2026 3:25:00 AM",
+          "tv": false,
+          "bm": true,
+          "f": true,
+          "f1": false,
+          "iscc": 1,
+          "mid": 0,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 0,
+          "oid": 1680866,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 0,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 0,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 510122263,
+          "ename": "Kolkata Knight Riders (e) - Lucknow Super Giants (e)",
+          "etid": 4,
+          "cid": 7526679,
+          "cname": "Dim Cricket League (1 over)",
+          "iplay": true,
+          "stime": "7/11/2026 2:57:00 AM",
+          "tv": true,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 4,
+          "mid": 0,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 0,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 0,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 0,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 889883449,
+          "ename": "Pakistan T10 v South Africa T10",
+          "etid": 4,
+          "cid": 8590658,
+          "cname": "Virtual Cricket League",
+          "iplay": true,
+          "stime": "7/11/2026 2:45:00 AM",
+          "tv": true,
+          "bm": false,
+          "f": true,
+          "f1": false,
+          "iscc": 2,
+          "mid": 0,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 0,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 0,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 0,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "scraped_at": 1783718944
+}

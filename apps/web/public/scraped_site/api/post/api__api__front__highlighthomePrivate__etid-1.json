@@ -1,0 +1,6825 @@
+{
+  "url": "https://stoneexch99.com/api/front/highlighthomePrivate",
+  "method": "POST",
+  "status": 200,
+  "request_body": {
+    "etid": 1
+  },
+  "response": {
+    "success": true,
+    "msg": "Success",
+    "status": 200,
+    "data": {
+      "t1": [
+        {
+          "gmid": 832923068,
+          "ename": "Tristan Suarez v Nueva Chicago",
+          "etid": 1,
+          "cid": 7615366,
+          "cname": "ARGENTINA Primera Nacional",
+          "iplay": false,
+          "stime": "7/11/2026 11:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 5086148409555,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 53310,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Tristan Suarez",
+              "odds": [
+                {
+                  "odds": 2.08,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 274.67
+                },
+                {
+                  "odds": 2.32,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 12.67
+                }
+              ]
+            },
+            {
+              "sid": 556561,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Nueva Chicago",
+              "odds": [
+                {
+                  "odds": 4.7,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 61.55
+                },
+                {
+                  "odds": 5.6,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 54.06
+                }
+              ]
+            },
+            {
+              "sid": 707132,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 2.74,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 143.52
+                },
+                {
+                  "odds": 2.96,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 7.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 740505822,
+          "ename": "Club F de la Mora v Paraguari AC",
+          "etid": 1,
+          "cid": 8688979,
+          "cname": "PARAGUAY Division Intermedia",
+          "iplay": true,
+          "stime": "7/11/2026 2:30:00 AM",
+          "tv": false,
+          "bm": true,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 6918985015849,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 79110,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Club F de la Mora",
+              "odds": [
+                {
+                  "odds": 2.3,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.81
+                },
+                {
+                  "odds": 2.42,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.52
+                }
+              ]
+            },
+            {
+              "sid": 837291,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Paraguari AC",
+              "odds": [
+                {
+                  "odds": 4,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 158.8
+                },
+                {
+                  "odds": 4.6,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 4.85
+                }
+              ]
+            },
+            {
+              "sid": 530352,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 2.92,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.09
+                },
+                {
+                  "odds": 2.98,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5.57
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 902396777,
+          "ename": "Estudiantes de Caseros v Club Atletico Mitre",
+          "etid": 1,
+          "cid": 7615366,
+          "cname": "ARGENTINA Primera Nacional",
+          "iplay": false,
+          "stime": "7/11/2026 11:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7340184461928,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 818400,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Estudiantes de Caseros",
+              "odds": [
+                {
+                  "odds": 1.92,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 4.82
+                },
+                {
+                  "odds": 2.06,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 212.62
+                }
+              ]
+            },
+            {
+              "sid": 59071,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Club Atletico Mitre",
+              "odds": [
+                {
+                  "odds": 5.9,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5.31
+                },
+                {
+                  "odds": 7,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 20.55
+                }
+              ]
+            },
+            {
+              "sid": 881282,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 2.86,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 107.47
+                },
+                {
+                  "odds": 3,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 783409310,
+          "ename": "Viimsi JK v Nomme Kalju II",
+          "etid": 1,
+          "cid": 6598764,
+          "cname": "ESTONIA Esiliiga",
+          "iplay": false,
+          "stime": "7/11/2026 9:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7746467128172,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 79950,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Viimsi JK",
+              "odds": [
+                {
+                  "odds": 1.16,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.46
+                },
+                {
+                  "odds": 6,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 26.29
+                }
+              ]
+            },
+            {
+              "sid": 70681,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Nomme Kalju II",
+              "odds": [
+                {
+                  "odds": 1.23,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.38
+                },
+                {
+                  "odds": 100,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.6
+                }
+              ]
+            },
+            {
+              "sid": 83172,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 1.42,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.87
+                },
+                {
+                  "odds": 950,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 494689684,
+          "ename": "CD Leones del Norte v Univ Catolica (Ecu)",
+          "etid": 1,
+          "cid": 8287924,
+          "cname": "ECUADOR Liga Pro",
+          "iplay": false,
+          "stime": "7/11/2026 3:30:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 6560048756477,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 920080,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "CD Leones del Norte",
+              "odds": [
+                {
+                  "odds": 3.65,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 7
+                },
+                {
+                  "odds": 3.8,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 231.36
+                }
+              ]
+            },
+            {
+              "sid": 783721,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Univ Catolica (Ecu)",
+              "odds": [
+                {
+                  "odds": 2.22,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.07
+                },
+                {
+                  "odds": 2.26,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 11.61
+                }
+              ]
+            },
+            {
+              "sid": 796462,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.5,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 35.58
+                },
+                {
+                  "odds": 3.6,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 97.61
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 853489089,
+          "ename": "Atletico Rafaela v CD Maipu",
+          "etid": 1,
+          "cid": 7615366,
+          "cname": "ARGENTINA Primera Nacional",
+          "iplay": false,
+          "stime": "7/11/2026 11:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 6236120570512,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 56280,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Atletico Rafaela",
+              "odds": [
+                {
+                  "odds": 2.34,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 12.26
+                },
+                {
+                  "odds": 2.64,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 291.39
+                }
+              ]
+            },
+            {
+              "sid": 502411,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "CD MAIPU",
+              "odds": [
+                {
+                  "odds": 3.65,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 101.81
+                },
+                {
+                  "odds": 4.3,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 394.84
+                }
+              ]
+            },
+            {
+              "sid": 81492,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 2.84,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 135.43
+                },
+                {
+                  "odds": 3,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 6.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 792699608,
+          "ename": "Yanbian Longding v Suzhou Dongwu",
+          "etid": 1,
+          "cid": 4829504,
+          "cname": "CHINA League One",
+          "iplay": false,
+          "stime": "7/11/2026 3:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 5005211369783,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 76910,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Yanbian Longding",
+              "odds": [
+                {
+                  "odds": 1.75,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 45.54
+                },
+                {
+                  "odds": 1.76,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 106.12
+                }
+              ]
+            },
+            {
+              "sid": 74491,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Suzhou Dongwu",
+              "odds": [
+                {
+                  "odds": 6.2,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5.41
+                },
+                {
+                  "odds": 7,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10.21
+                }
+              ]
+            },
+            {
+              "sid": 49002,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.6,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.33
+                },
+                {
+                  "odds": 3.75,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 26.7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 740969834,
+          "ename": "Dangjin FC v Pocheon FC",
+          "etid": 1,
+          "cid": 8116003,
+          "cname": "SOUTH KOREA K3 League",
+          "iplay": false,
+          "stime": "7/11/2026 2:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7242177276412,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 73810,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Dangjin FC",
+              "odds": [
+                {
+                  "odds": 4.8,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 54.63
+                },
+                {
+                  "odds": 5.5,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 53.23
+                }
+              ]
+            },
+            {
+              "sid": 72561,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Pocheon FC",
+              "odds": [
+                {
+                  "odds": 1.81,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2
+                },
+                {
+                  "odds": 1.88,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 165.46
+                }
+              ]
+            },
+            {
+              "sid": 77922,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.7,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5
+                },
+                {
+                  "odds": 4.1,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 88.7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 483876436,
+          "ename": "Redcliffe Dolphins SC - North Pine",
+          "etid": 1,
+          "cid": 8130178,
+          "cname": "AUSTRALIA Queensland Premier League 3",
+          "iplay": false,
+          "stime": "7/11/2026 10:01:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 8210475332641,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 3,
+          "gscode": 0,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 46211,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "Redcliffe Dolphins SC ",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 46212,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "North Pine",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 46213,
+              "sno": 2,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "Draw",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 848307650,
+          "ename": "Spain U19 v Germany U19",
+          "etid": 1,
+          "cid": 7160287,
+          "cname": "EUROPE  EURO U19 - FINAL",
+          "iplay": false,
+          "stime": "7/11/2026 11:30:00 PM",
+          "tv": true,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7123818738785,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 484790,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Spain U19",
+              "odds": [
+                {
+                  "odds": 1.38,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 13.99
+                },
+                {
+                  "odds": 1.4,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 45.49
+                }
+              ]
+            },
+            {
+              "sid": 856741,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Germany U19",
+              "odds": [
+                {
+                  "odds": 10.5,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5.82
+                },
+                {
+                  "odds": 11.5,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 8.85
+                }
+              ]
+            },
+            {
+              "sid": 89202,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 5.3,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 9.92
+                },
+                {
+                  "odds": 5.6,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 477746466,
+          "ename": "Nomme Utd v Kuressaare",
+          "etid": 1,
+          "cid": 8299590,
+          "cname": "ESTONIA Meistriliiga",
+          "iplay": false,
+          "stime": "7/11/2026 7:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 8095192925049,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 487000,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Nomme Utd",
+              "odds": [
+                {
+                  "odds": 1.94,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 58.59
+                },
+                {
+                  "odds": 2,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 6.76
+                }
+              ]
+            },
+            {
+              "sid": 66191,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Kuressaare",
+              "odds": [
+                {
+                  "odds": 3.8,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5.44
+                },
+                {
+                  "odds": 4.2,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 62.37
+                }
+              ]
+            },
+            {
+              "sid": 78982,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 4,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 8.27
+                },
+                {
+                  "odds": 4.3,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 493317628,
+          "ename": "Hwaseong FC v Paju Citizen",
+          "etid": 1,
+          "cid": 6254322,
+          "cname": "SOUTH KOREA K League 2",
+          "iplay": false,
+          "stime": "7/11/2026 4:00:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 8584990846261,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 472210,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Hwaseong FC",
+              "odds": [
+                {
+                  "odds": 1.93,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 64.55
+                },
+                {
+                  "odds": 2.04,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 11.05
+                }
+              ]
+            },
+            {
+              "sid": 51251,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Paju Citizen",
+              "odds": [
+                {
+                  "odds": 4.4,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 18.35
+                },
+                {
+                  "odds": 4.8,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.4
+                }
+              ]
+            },
+            {
+              "sid": 80432,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.5,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 100.75
+                },
+                {
+                  "odds": 3.7,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 4.4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 791588934,
+          "ename": "Daejeon Korail FC v Gyeongju KHNP",
+          "etid": 1,
+          "cid": 8116003,
+          "cname": "SOUTH KOREA K3 League",
+          "iplay": false,
+          "stime": "7/11/2026 3:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 5466888081822,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 849870,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Daejeon Korail FC",
+              "odds": [
+                {
+                  "odds": 2.08,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 30.15
+                },
+                {
+                  "odds": 2.16,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.13
+                }
+              ]
+            },
+            {
+              "sid": 54861,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Gyeongju KHNP",
+              "odds": [
+                {
+                  "odds": 3.85,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 6.49
+                },
+                {
+                  "odds": 3.95,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.48
+                }
+              ]
+            },
+            {
+              "sid": 656872,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.6,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.94
+                },
+                {
+                  "odds": 3.85,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 4.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 585619205,
+          "ename": "Dalian Kun City FC v Nanjing City",
+          "etid": 1,
+          "cid": 4829504,
+          "cname": "CHINA League One",
+          "iplay": false,
+          "stime": "7/11/2026 4:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7344512660341,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 735130,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Dalian Kun City FC",
+              "odds": [
+                {
+                  "odds": 2.18,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 104.03
+                },
+                {
+                  "odds": 2.4,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 70.94
+                }
+              ]
+            },
+            {
+              "sid": 918761,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Nanjing City",
+              "odds": [
+                {
+                  "odds": 3.45,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 54.65
+                },
+                {
+                  "odds": 3.9,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 40.35
+                }
+              ]
+            },
+            {
+              "sid": 49082,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.25,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 48.77
+                },
+                {
+                  "odds": 3.65,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 4.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 526770000,
+          "ename": "All Boys v Almirante Brown",
+          "etid": 1,
+          "cid": 7615366,
+          "cname": "ARGENTINA Primera Nacional",
+          "iplay": false,
+          "stime": "7/11/2026 11:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7981653308594,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 866420,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "All Boys",
+              "odds": [
+                {
+                  "odds": 2.36,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.88
+                },
+                {
+                  "odds": 2.52,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 53.76
+                }
+              ]
+            },
+            {
+              "sid": 713451,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Almirante Brown",
+              "odds": [
+                {
+                  "odds": 4.3,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 122.13
+                },
+                {
+                  "odds": 4.7,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1
+                }
+              ]
+            },
+            {
+              "sid": 667952,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 2.62,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 50.54
+                },
+                {
+                  "odds": 2.74,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 894635808,
+          "ename": "Shaanxi Union FC v Meizhou Hakka",
+          "etid": 1,
+          "cid": 4829504,
+          "cname": "CHINA League One",
+          "iplay": false,
+          "stime": "7/11/2026 4:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 8183945042179,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 47510,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Shaanxi Union FC",
+              "odds": [
+                {
+                  "odds": 1.51,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 553.59
+                },
+                {
+                  "odds": 1.63,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 4.29
+                }
+              ]
+            },
+            {
+              "sid": 60581,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Meizhou Hakka",
+              "odds": [
+                {
+                  "odds": 6.2,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2
+                },
+                {
+                  "odds": 7.2,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.1
+                }
+              ]
+            },
+            {
+              "sid": 65512,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 4.3,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 60.38
+                },
+                {
+                  "odds": 5.1,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 93.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 779428650,
+          "ename": "Levadia Tallinn II v Tallinna Kalev",
+          "etid": 1,
+          "cid": 6598764,
+          "cname": "ESTONIA Esiliiga",
+          "iplay": false,
+          "stime": "7/11/2026 9:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7174929367528,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 899980,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Levadia Tallinn II",
+              "odds": [
+                {
+                  "odds": 1.1,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.34
+                },
+                {
+                  "odds": 100,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.41
+                }
+              ]
+            },
+            {
+              "sid": 811541,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Tallinna Kalev",
+              "odds": [
+                {
+                  "odds": 1.1,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.34
+                },
+                {
+                  "odds": 100,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.41
+                }
+              ]
+            },
+            {
+              "sid": 709952,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 1.19,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.09
+                },
+                {
+                  "odds": 950,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 837473901,
+          "ename": "Lahti v HJK Helsinki",
+          "etid": 1,
+          "cid": 6718770,
+          "cname": "FINLAND  Veikkausliiga",
+          "iplay": false,
+          "stime": "7/11/2026 5:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 4896380299251,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 590200,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Lahti",
+              "odds": [
+                {
+                  "odds": 3.2,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 31.33
+                },
+                {
+                  "odds": 3.35,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 28.19
+                }
+              ]
+            },
+            {
+              "sid": 705861,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "HJK Helsinki",
+              "odds": [
+                {
+                  "odds": 2.24,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 23.84
+                },
+                {
+                  "odds": 2.3,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 8.9
+                }
+              ]
+            },
+            {
+              "sid": 709972,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.9,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 86.71
+                },
+                {
+                  "odds": 3.95,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 25.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 607525149,
+          "ename": "Shanghai Port B v Xian Chongde Ronghai",
+          "etid": 1,
+          "cid": 5254934,
+          "cname": "CHINA League Two",
+          "iplay": false,
+          "stime": "7/11/2026 2:00:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 6135043040868,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 72540,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Shanghai Port B",
+              "odds": [
+                {
+                  "odds": 1.95,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.9
+                },
+                {
+                  "odds": 2.14,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.26
+                }
+              ]
+            },
+            {
+              "sid": 66131,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Xian Chongde Ronghai",
+              "odds": [
+                {
+                  "odds": 4,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 11.93
+                },
+                {
+                  "odds": 4.8,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.83
+                }
+              ]
+            },
+            {
+              "sid": 80862,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.5,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2
+                },
+                {
+                  "odds": 3.75,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 19.78
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 668572560,
+          "ename": "Guangdong GZ-Power FC v Shijiazhuang Gongfu FC",
+          "etid": 1,
+          "cid": 4829504,
+          "cname": "CHINA League One",
+          "iplay": false,
+          "stime": "7/11/2026 5:00:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 8963585880077,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 882490,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Guangdong GZ-Power FC",
+              "odds": [
+                {
+                  "odds": 1.34,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 183.17
+                },
+                {
+                  "odds": 1.39,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 4.72
+                }
+              ]
+            },
+            {
+              "sid": 655311,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Shijiazhuang Gongfu FC",
+              "odds": [
+                {
+                  "odds": 11,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 12.21
+                },
+                {
+                  "odds": 12.5,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 11.88
+                }
+              ]
+            },
+            {
+              "sid": 83422,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 5.2,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.42
+                },
+                {
+                  "odds": 5.7,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 655710566,
+          "ename": "Hubei Istar v Jiangxi Lushan",
+          "etid": 1,
+          "cid": 5254934,
+          "cname": "CHINA League Two",
+          "iplay": false,
+          "stime": "7/11/2026 5:00:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7353536290606,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 848110,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Hubei Istar",
+              "odds": [
+                {
+                  "odds": 2.9,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.72
+                },
+                {
+                  "odds": 3.2,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.5
+                }
+              ]
+            },
+            {
+              "sid": 72231,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Jiangxi Lushan",
+              "odds": [
+                {
+                  "odds": 2.46,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.8
+                },
+                {
+                  "odds": 2.76,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.7
+                }
+              ]
+            },
+            {
+              "sid": 62612,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.2,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.3
+                },
+                {
+                  "odds": 3.65,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 552725378,
+          "ename": "AC Carina - Yeronga FC",
+          "etid": 1,
+          "cid": 8130178,
+          "cname": "AUSTRALIA Queensland Premier League 3",
+          "iplay": false,
+          "stime": "7/11/2026 10:01:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7449222757769,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 3,
+          "gscode": 0,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 86781,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "AC Carina ",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 86782,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "Yeronga FC",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 86783,
+              "sno": 2,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "Draw",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 500056880,
+          "ename": "Racing Louisville FC (W) v Bay FC (W)",
+          "etid": 1,
+          "cid": 8802514,
+          "cname": "USA NWSL Women",
+          "iplay": false,
+          "stime": "7/11/2026 5:30:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 5231389705308,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 77230,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Racing Louisville FC (W)",
+              "odds": [
+                {
+                  "odds": 2.44,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 8.18
+                },
+                {
+                  "odds": 2.58,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.73
+                }
+              ]
+            },
+            {
+              "sid": 84841,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Bay FC (W)",
+              "odds": [
+                {
+                  "odds": 2.8,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3
+                },
+                {
+                  "odds": 2.94,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1
+                }
+              ]
+            },
+            {
+              "sid": 465162,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.85,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2
+                },
+                {
+                  "odds": 3.95,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 522180399,
+          "ename": "FK Beitar Riga Mariners v BFC Daugavpils",
+          "etid": 1,
+          "cid": 8698752,
+          "cname": "LATVIA Latvian Cup",
+          "iplay": false,
+          "stime": "7/11/2026 8:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 6736085641208,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 895300,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "FK Beitar Riga Mariners",
+              "odds": [
+                {
+                  "odds": 2.1,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 36.39
+                },
+                {
+                  "odds": 100,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.14
+                }
+              ]
+            },
+            {
+              "sid": 613801,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "BFC Daugavpils",
+              "odds": [
+                {
+                  "odds": 1.51,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 7.11
+                },
+                {
+                  "odds": 100,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.14
+                }
+              ]
+            },
+            {
+              "sid": 53052,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 1.09,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.59
+                },
+                {
+                  "odds": 950,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 847052525,
+          "ename": "Lanzhou Longyuan Athletic v Taian Tiankuang",
+          "etid": 1,
+          "cid": 5254934,
+          "cname": "CHINA League Two",
+          "iplay": false,
+          "stime": "7/11/2026 5:00:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 8906188677733,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 859190,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Lanzhou Longyuan Athletic",
+              "odds": [
+                {
+                  "odds": 2.94,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 15.18
+                },
+                {
+                  "odds": 3.55,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 19.9
+                }
+              ]
+            },
+            {
+              "sid": 91251,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Taian Tiankuang",
+              "odds": [
+                {
+                  "odds": 2.64,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 12.07
+                },
+                {
+                  "odds": 3.2,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 18.11
+                }
+              ]
+            },
+            {
+              "sid": 808262,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 2.54,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 12.99
+                },
+                {
+                  "odds": 3.2,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 19.78
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 776367441,
+          "ename": "FK Kauno Zalgiris v Panevezys",
+          "etid": 1,
+          "cid": 6604757,
+          "cname": "LITHUANIA TOPLYGA",
+          "iplay": false,
+          "stime": "7/11/2026 9:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 8682191226322,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 548780,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "FK Kauno Zalgiris",
+              "odds": [
+                {
+                  "odds": 1.42,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 14.15
+                },
+                {
+                  "odds": 1.43,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 181.91
+                }
+              ]
+            },
+            {
+              "sid": 90811,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Panevezys",
+              "odds": [
+                {
+                  "odds": 8.8,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 31.01
+                },
+                {
+                  "odds": 9.2,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 9.16
+                }
+              ]
+            },
+            {
+              "sid": 486152,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 5.2,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 35.56
+                },
+                {
+                  "odds": 5.3,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.79
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 754132819,
+          "ename": "FK Auda v Liepajas Metalurgs",
+          "etid": 1,
+          "cid": 8698752,
+          "cname": "LATVIA Latvian Cup",
+          "iplay": false,
+          "stime": "7/11/2026 8:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 6235428488964,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 725410,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "FK Auda",
+              "odds": [
+                {
+                  "odds": 1.5,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 80.1
+                },
+                {
+                  "odds": 1.99,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 4.31
+                }
+              ]
+            },
+            {
+              "sid": 86521,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Liepajas Metalurgs",
+              "odds": [
+                {
+                  "odds": 3.3,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 26.62
+                },
+                {
+                  "odds": 100,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.14
+                }
+              ]
+            },
+            {
+              "sid": 87992,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 2.18,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.61
+                },
+                {
+                  "odds": 30,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.76
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 724486355,
+          "ename": "Ansan Greeners FC v Suwon Bluewings",
+          "etid": 1,
+          "cid": 6254322,
+          "cname": "SOUTH KOREA K League 2",
+          "iplay": false,
+          "stime": "7/11/2026 4:00:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7900382916069,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 731470,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Ansan Greeners FC",
+              "odds": [
+                {
+                  "odds": 9.2,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 4.45
+                },
+                {
+                  "odds": 10.5,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 29.85
+                }
+              ]
+            },
+            {
+              "sid": 759321,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Suwon Bluewings",
+              "odds": [
+                {
+                  "odds": 1.38,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 277.35
+                },
+                {
+                  "odds": 1.44,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 29
+                }
+              ]
+            },
+            {
+              "sid": 649242,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 4.9,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 4.1
+                },
+                {
+                  "odds": 5.5,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5.25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 521359508,
+          "ename": "CA San Miguel v Ferro Carril Oeste",
+          "etid": 1,
+          "cid": 7615366,
+          "cname": "ARGENTINA Primera Nacional",
+          "iplay": false,
+          "stime": "7/11/2026 11:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 6845722702218,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 76280,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "CA San Miguel",
+              "odds": [
+                {
+                  "odds": 2.78,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.57
+                },
+                {
+                  "odds": 3.05,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.31
+                }
+              ]
+            },
+            {
+              "sid": 644451,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Ferro Carril Oeste",
+              "odds": [
+                {
+                  "odds": 3.1,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 190.68
+                },
+                {
+                  "odds": 3.55,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 108.1
+                }
+              ]
+            },
+            {
+              "sid": 768382,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 2.64,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 270.46
+                },
+                {
+                  "odds": 2.92,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 105.42
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 767203641,
+          "ename": "Daegu Fc v Seongnam FC",
+          "etid": 1,
+          "cid": 6254322,
+          "cname": "SOUTH KOREA K League 2",
+          "iplay": false,
+          "stime": "7/11/2026 4:00:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7558223077868,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 83340,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Daegu FC",
+              "odds": [
+                {
+                  "odds": 1.95,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.07
+                },
+                {
+                  "odds": 1.97,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.83
+                }
+              ]
+            },
+            {
+              "sid": 54551,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Seongnam FC",
+              "odds": [
+                {
+                  "odds": 4.3,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.49
+                },
+                {
+                  "odds": 4.8,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 128.91
+                }
+              ]
+            },
+            {
+              "sid": 50232,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.6,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1
+                },
+                {
+                  "odds": 3.65,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 791671949,
+          "ename": "Sport Recife v Botafogo SP",
+          "etid": 1,
+          "cid": 6732254,
+          "cname": "BRAZIL Serie B",
+          "iplay": false,
+          "stime": "7/11/2026 4:30:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 6892312224894,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 53050,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Sport Recife",
+              "odds": [
+                {
+                  "odds": 2.04,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 579.65
+                },
+                {
+                  "odds": 2.06,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 30.44
+                }
+              ]
+            },
+            {
+              "sid": 80481,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Botafogo SP",
+              "odds": [
+                {
+                  "odds": 4.7,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 104.39
+                },
+                {
+                  "odds": 4.8,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 103.35
+                }
+              ]
+            },
+            {
+              "sid": 767132,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.3,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 45.04
+                },
+                {
+                  "odds": 3.35,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 122.85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 733806045,
+          "ename": "Wuxi Wugou v Guangxi Hengchen",
+          "etid": 1,
+          "cid": 4829504,
+          "cname": "CHINA League One",
+          "iplay": false,
+          "stime": "7/11/2026 4:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 6998324001884,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 676650,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Wuxi Wugou",
+              "odds": [
+                {
+                  "odds": 3.7,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 4.05
+                },
+                {
+                  "odds": 3.95,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 12.93
+                }
+              ]
+            },
+            {
+              "sid": 685531,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Guangxi Hengchen",
+              "odds": [
+                {
+                  "odds": 2.2,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 12
+                },
+                {
+                  "odds": 2.34,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.41
+                }
+              ]
+            },
+            {
+              "sid": 86142,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.25,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5.83
+                },
+                {
+                  "odds": 3.5,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 16.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 508681003,
+          "ename": "SJK 2 v MP",
+          "etid": 1,
+          "cid": 5845413,
+          "cname": "FINLAND Ykkosliiga",
+          "iplay": false,
+          "stime": "7/11/2026 6:30:00 PM",
+          "tv": true,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7025015698237,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 85920,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "SJK 2",
+              "odds": [
+                {
+                  "odds": 2.92,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 65.63
+                },
+                {
+                  "odds": 3.3,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 75.14
+                }
+              ]
+            },
+            {
+              "sid": 55311,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "MP",
+              "odds": [
+                {
+                  "odds": 2.46,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 273.95
+                },
+                {
+                  "odds": 2.78,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 70.75
+                }
+              ]
+            },
+            {
+              "sid": 72552,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.25,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 75.01
+                },
+                {
+                  "odds": 3.65,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 76.4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 804290420,
+          "ename": "Mokpo City v Gangneung City",
+          "etid": 1,
+          "cid": 8116003,
+          "cname": "SOUTH KOREA K3 League",
+          "iplay": false,
+          "stime": "7/11/2026 3:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 6674236232224,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 524150,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Mokpo City",
+              "odds": [
+                {
+                  "odds": 2.92,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 208.67
+                },
+                {
+                  "odds": 3.45,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 137.84
+                }
+              ]
+            },
+            {
+              "sid": 843861,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Gangneung City",
+              "odds": [
+                {
+                  "odds": 2.46,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 137.63
+                },
+                {
+                  "odds": 2.82,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 305.32
+                }
+              ]
+            },
+            {
+              "sid": 53792,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.05,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 115.38
+                },
+                {
+                  "odds": 3.5,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 39.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 601135913,
+          "ename": "Orlando Pride SC (W) v Kansas City (W)",
+          "etid": 1,
+          "cid": 8802514,
+          "cname": "USA NWSL Women",
+          "iplay": false,
+          "stime": "7/11/2026 5:30:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7383421141818,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 474330,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Orlando Pride SC (W)",
+              "odds": [
+                {
+                  "odds": 3.05,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 4.2
+                },
+                {
+                  "odds": 3.3,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 6.96
+                }
+              ]
+            },
+            {
+              "sid": 773511,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Kansas City (W)",
+              "odds": [
+                {
+                  "odds": 2.26,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 8
+                },
+                {
+                  "odds": 2.38,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 6.09
+                }
+              ]
+            },
+            {
+              "sid": 916092,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.75,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.5
+                },
+                {
+                  "odds": 4.1,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 13.57
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 756217990,
+          "ename": "Tabasalu JK v Tulevik Viljandi",
+          "etid": 1,
+          "cid": 8461200,
+          "cname": "ESTONIA Esiliiga B",
+          "iplay": false,
+          "stime": "7/11/2026 9:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7988196386624,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 67530,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Tabasalu JK",
+              "odds": [
+                {
+                  "odds": 1.09,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.59
+                },
+                {
+                  "odds": 110,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.03
+                }
+              ]
+            },
+            {
+              "sid": 52181,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Tulevik Viljandi",
+              "odds": [
+                {
+                  "odds": 1.09,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.59
+                },
+                {
+                  "odds": 110,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.03
+                }
+              ]
+            },
+            {
+              "sid": 694922,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 1.09,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.59
+                },
+                {
+                  "odds": 950,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 624752169,
+          "ename": "Los Andes v Ciudad de Bolivar",
+          "etid": 1,
+          "cid": 7615366,
+          "cname": "ARGENTINA Primera Nacional",
+          "iplay": false,
+          "stime": "7/11/2026 11:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 5745706050837,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 50530,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Los Andes",
+              "odds": [
+                {
+                  "odds": 1.99,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 11.71
+                },
+                {
+                  "odds": 2.1,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 98.44
+                }
+              ]
+            },
+            {
+              "sid": 77731,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Ciudad de Bolivar",
+              "odds": [
+                {
+                  "odds": 5.7,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 4.65
+                },
+                {
+                  "odds": 6.4,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.6
+                }
+              ]
+            },
+            {
+              "sid": 50702,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 2.82,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 54.92
+                },
+                {
+                  "odds": 2.92,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 4.84
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 895921150,
+          "ename": "FC Cincinnati v Burnley",
+          "etid": 1,
+          "cid": 6265097,
+          "cname": "WORLD Club Friendly",
+          "iplay": false,
+          "stime": "7/11/2026 5:00:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 8146559772526,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 485840,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "FC Cincinnati",
+              "odds": [
+                {
+                  "odds": 3.65,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 76.08
+                },
+                {
+                  "odds": 3.7,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 104.79
+                }
+              ]
+            },
+            {
+              "sid": 63231,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Burnley",
+              "odds": [
+                {
+                  "odds": 2.04,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 9
+                },
+                {
+                  "odds": 2.08,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 42.79
+                }
+              ]
+            },
+            {
+              "sid": 50262,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 4.1,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 6.57
+                },
+                {
+                  "odds": 4.2,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5.16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 631411075,
+          "ename": "Klubi-04 v JIPPO",
+          "etid": 1,
+          "cid": 5845413,
+          "cname": "FINLAND Ykkosliiga",
+          "iplay": false,
+          "stime": "7/11/2026 9:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7133941965166,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 91870,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Klubi-04",
+              "odds": [
+                {
+                  "odds": 4.8,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 35.51
+                },
+                {
+                  "odds": 5.5,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 20.85
+                }
+              ]
+            },
+            {
+              "sid": 71441,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "JIPPO",
+              "odds": [
+                {
+                  "odds": 1.79,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 74.86
+                },
+                {
+                  "odds": 1.9,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 72.43
+                }
+              ]
+            },
+            {
+              "sid": 707702,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.5,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 68.98
+                },
+                {
+                  "odds": 4,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 28.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 694892389,
+          "ename": "Alianza Atletico v Pirata FC",
+          "etid": 1,
+          "cid": 4661160,
+          "cname": "PERU Copa de la Liga",
+          "iplay": true,
+          "stime": "7/11/2026 2:00:00 AM",
+          "tv": true,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 9111239326324,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 681540,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Alianza Atletico",
+              "odds": [
+                {
+                  "odds": 1.68,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 48.84
+                },
+                {
+                  "odds": 1.7,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 95.36
+                }
+              ]
+            },
+            {
+              "sid": 74661,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Pirata FC",
+              "odds": [
+                {
+                  "odds": 9.4,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 7.01
+                },
+                {
+                  "odds": 10.5,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5.39
+                }
+              ]
+            },
+            {
+              "sid": 85022,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.15,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 33.08
+                },
+                {
+                  "odds": 3.3,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 41.88
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 612070461,
+          "ename": "San Telmo v Chaco For Ever",
+          "etid": 1,
+          "cid": 7615366,
+          "cname": "ARGENTINA Primera Nacional",
+          "iplay": false,
+          "stime": "7/11/2026 11:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7046662085719,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 582020,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "San Telmo",
+              "odds": [
+                {
+                  "odds": 2.14,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 15.53
+                },
+                {
+                  "odds": 2.3,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 199.75
+                }
+              ]
+            },
+            {
+              "sid": 53991,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Chaco For Ever",
+              "odds": [
+                {
+                  "odds": 4.4,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 6.81
+                },
+                {
+                  "odds": 5,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 9.77
+                }
+              ]
+            },
+            {
+              "sid": 905332,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 2.88,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 225.88
+                },
+                {
+                  "odds": 3,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 7.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 770199149,
+          "ename": "Utah Royals (W) v Gotham FC (W)",
+          "etid": 1,
+          "cid": 8802514,
+          "cname": "USA NWSL Women",
+          "iplay": false,
+          "stime": "7/11/2026 7:30:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 5921262630997,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 62920,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Utah Royals (W)",
+              "odds": [
+                {
+                  "odds": 3.3,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.19
+                },
+                {
+                  "odds": 3.55,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5
+                }
+              ]
+            },
+            {
+              "sid": 636791,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "NJ/NY Gotham FC (W)",
+              "odds": [
+                {
+                  "odds": 2.34,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 11.36
+                },
+                {
+                  "odds": 2.48,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.58
+                }
+              ]
+            },
+            {
+              "sid": 773632,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.3,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2
+                },
+                {
+                  "odds": 3.4,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 568573873,
+          "ename": "Siheung Citizen v Busan Transportation Corp",
+          "etid": 1,
+          "cid": 8116003,
+          "cname": "SOUTH KOREA K3 League",
+          "iplay": false,
+          "stime": "7/11/2026 1:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 6853754277486,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 602830,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Siheung Citizen",
+              "odds": [
+                {
+                  "odds": 1.87,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.65
+                },
+                {
+                  "odds": 2,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.82
+                }
+              ]
+            },
+            {
+              "sid": 475791,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Busan Transportation Corp",
+              "odds": [
+                {
+                  "odds": 4.6,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 4.4
+                },
+                {
+                  "odds": 5.2,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.35
+                }
+              ]
+            },
+            {
+              "sid": 50482,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.5,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2
+                },
+                {
+                  "odds": 3.75,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 669834728,
+          "ename": "Beijing Tech FC v Haimen Codion",
+          "etid": 1,
+          "cid": 5254934,
+          "cname": "CHINA League Two",
+          "iplay": false,
+          "stime": "7/11/2026 4:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 5515140570585,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 70580,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Beijing Tech FC",
+              "odds": [
+                {
+                  "odds": 5.5,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 4.59
+                },
+                {
+                  "odds": 6.4,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.03
+                }
+              ]
+            },
+            {
+              "sid": 679421,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Haimen Codion",
+              "odds": [
+                {
+                  "odds": 1.66,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 30.28
+                },
+                {
+                  "odds": 1.79,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1
+                }
+              ]
+            },
+            {
+              "sid": 491882,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.6,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 7.49
+                },
+                {
+                  "odds": 4.3,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 19.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 782110689,
+          "ename": "Wenzhou Professional v Guizhou Zhucheng Athletic",
+          "etid": 1,
+          "cid": 5254934,
+          "cname": "CHINA League Two",
+          "iplay": false,
+          "stime": "7/11/2026 5:00:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7014231696682,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 75030,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Wenzhou Professional",
+              "odds": [
+                {
+                  "odds": 6.2,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.77
+                },
+                {
+                  "odds": 8.4,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 22.67
+                }
+              ]
+            },
+            {
+              "sid": 56081,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Guizhou Zhucheng Athletic",
+              "odds": [
+                {
+                  "odds": 1.72,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.31
+                },
+                {
+                  "odds": 1.9,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 19.75
+                }
+              ]
+            },
+            {
+              "sid": 57002,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.1,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.28
+                },
+                {
+                  "odds": 3.75,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 19.78
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 597621260,
+          "ename": "Norway v England",
+          "etid": 1,
+          "cid": 7947448,
+          "cname": "FIFA WORLD CUP 2026 - QUARTER-FINALS",
+          "iplay": false,
+          "stime": "7/12/2026 2:30:00 AM",
+          "tv": false,
+          "bm": true,
+          "f": true,
+          "f1": false,
+          "iscc": 0,
+          "mid": 6139713077879,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 66670,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Norway",
+              "odds": [
+                {
+                  "odds": 4.3,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 11486.85
+                },
+                {
+                  "odds": 4.4,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 157.34
+                }
+              ]
+            },
+            {
+              "sid": 546811,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "England",
+              "odds": [
+                {
+                  "odds": 1.93,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 22527.43
+                },
+                {
+                  "odds": 1.95,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 11402.77
+                }
+              ]
+            },
+            {
+              "sid": 68082,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.85,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 36034.12
+                },
+                {
+                  "odds": 3.9,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5622.08
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 801338265,
+          "ename": "3 de Noviembre v Deportivo Santani",
+          "etid": 1,
+          "cid": 8688979,
+          "cname": "PARAGUAY Division Intermedia",
+          "iplay": false,
+          "stime": "7/11/2026 6:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7747605593090,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 69150,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "3 de Noviembre",
+              "odds": [
+                {
+                  "odds": 1.09,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.59
+                },
+                {
+                  "odds": 110,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.44
+                }
+              ]
+            },
+            {
+              "sid": 56371,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Deportivo Santani",
+              "odds": [
+                {
+                  "odds": 1.09,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.59
+                },
+                {
+                  "odds": 110,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.91
+                }
+              ]
+            },
+            {
+              "sid": 636282,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 1.09,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.59
+                },
+                {
+                  "odds": 950,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 708253521,
+          "ename": "FK Tukums 2000 v SK Super Nova",
+          "etid": 1,
+          "cid": 8698752,
+          "cname": "LATVIA Latvian Cup",
+          "iplay": false,
+          "stime": "7/11/2026 8:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 8975345569182,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 63720,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "FK Tukums 2000",
+              "odds": [
+                {
+                  "odds": 2.22,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.46
+                },
+                {
+                  "odds": 100,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.04
+                }
+              ]
+            },
+            {
+              "sid": 583171,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "SK Super Nova",
+              "odds": [
+                {
+                  "odds": 1.9,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 43.67
+                },
+                {
+                  "odds": 100,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.04
+                }
+              ]
+            },
+            {
+              "sid": 915542,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 1.09,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.59
+                },
+                {
+                  "odds": 950,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 666937271,
+          "ename": "Sport Boys (Per) v Comerciantes FC",
+          "etid": 1,
+          "cid": 4661160,
+          "cname": "PERU Copa de la Liga",
+          "iplay": false,
+          "stime": "7/11/2026 6:30:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 6805931112698,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 70300,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Sport Boys (Per)",
+              "odds": [
+                {
+                  "odds": 1.73,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 7
+                },
+                {
+                  "odds": 1.78,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 19
+                }
+              ]
+            },
+            {
+              "sid": 64281,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Comerciantes FC",
+              "odds": [
+                {
+                  "odds": 5.8,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2
+                },
+                {
+                  "odds": 6.6,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 6.13
+                }
+              ]
+            },
+            {
+              "sid": 60972,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.6,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.6
+                },
+                {
+                  "odds": 3.85,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 674910423,
+          "ename": "Ganzhou Ruishi FC v Chengdu Rongcheng II",
+          "etid": 1,
+          "cid": 5254934,
+          "cname": "CHINA League Two",
+          "iplay": false,
+          "stime": "7/11/2026 5:00:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 9047253482003,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 592100,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Ganzhou Ruishi FC",
+              "odds": [
+                {
+                  "odds": 2.12,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.37
+                },
+                {
+                  "odds": 2.34,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 22.75
+                }
+              ]
+            },
+            {
+              "sid": 86641,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Chengdu Rongcheng II",
+              "odds": [
+                {
+                  "odds": 3.85,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 6.97
+                },
+                {
+                  "odds": 4.6,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 40.52
+                }
+              ]
+            },
+            {
+              "sid": 679612,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.05,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 14.94
+                },
+                {
+                  "odds": 3.45,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5.25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 686824728,
+          "ename": "Argentina v Switzerland",
+          "etid": 1,
+          "cid": 7947448,
+          "cname": "FIFA WORLD CUP 2026 - QUARTER-FINALS",
+          "iplay": false,
+          "stime": "7/12/2026 6:30:00 AM",
+          "tv": false,
+          "bm": true,
+          "f": true,
+          "f1": false,
+          "iscc": 0,
+          "mid": 6284696894737,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 917300,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Argentina",
+              "odds": [
+                {
+                  "odds": 1.74,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 4566.99
+                },
+                {
+                  "odds": 1.75,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3872.89
+                }
+              ]
+            },
+            {
+              "sid": 71001,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Switzerland",
+              "odds": [
+                {
+                  "odds": 6.2,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2057.64
+                },
+                {
+                  "odds": 6.4,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 986.96
+                }
+              ]
+            },
+            {
+              "sid": 847612,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.7,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10444.8
+                },
+                {
+                  "odds": 3.75,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 9246.73
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 779978540,
+          "ename": "River Plate (Uru) v Plaza Colonia",
+          "etid": 1,
+          "cid": 8680052,
+          "cname": "URUGUAY Segunda Division",
+          "iplay": false,
+          "stime": "7/11/2026 10:00:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7822875659186,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 71040,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "River Plate (Uru)",
+              "odds": [
+                {
+                  "odds": 2.88,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 74.73
+                },
+                {
+                  "odds": 3.75,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.23
+                }
+              ]
+            },
+            {
+              "sid": 54281,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Plaza Colonia",
+              "odds": [
+                {
+                  "odds": 2.34,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 74.51
+                },
+                {
+                  "odds": 2.8,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 73.02
+                }
+              ]
+            },
+            {
+              "sid": 79262,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 2.8,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 85.64
+                },
+                {
+                  "odds": 4.5,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 38.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 718080643,
+          "ename": "Parnu JK Vaprus v Tammeka Tartu",
+          "etid": 1,
+          "cid": 8299590,
+          "cname": "ESTONIA Meistriliiga",
+          "iplay": false,
+          "stime": "7/11/2026 5:00:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 6277707092568,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 877880,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Parnu JK Vaprus",
+              "odds": [
+                {
+                  "odds": 2.64,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 12.07
+                },
+                {
+                  "odds": 3.1,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 19.75
+                }
+              ]
+            },
+            {
+              "sid": 61381,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Tammeka Tartu",
+              "odds": [
+                {
+                  "odds": 2.38,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 14.46
+                },
+                {
+                  "odds": 2.78,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 19.75
+                }
+              ]
+            },
+            {
+              "sid": 81812,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.5,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 8
+                },
+                {
+                  "odds": 4.3,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 19.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 599573144,
+          "ename": "Guangdong Mingtu v Shenzhen 2028",
+          "etid": 1,
+          "cid": 5254934,
+          "cname": "CHINA League Two",
+          "iplay": false,
+          "stime": "7/11/2026 5:00:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 6510619378093,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 751840,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Guangdong Mingtu",
+              "odds": [
+                {
+                  "odds": 3.8,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2
+                },
+                {
+                  "odds": 4.3,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.31
+                }
+              ]
+            },
+            {
+              "sid": 74681,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Shenzhen 2028",
+              "odds": [
+                {
+                  "odds": 2.18,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 17.7
+                },
+                {
+                  "odds": 2.48,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 20.98
+                }
+              ]
+            },
+            {
+              "sid": 50592,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 2.92,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10.19
+                },
+                {
+                  "odds": 3.4,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 33.53
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 873515074,
+          "ename": "Yongin FC v Cheongju FC",
+          "etid": 1,
+          "cid": 6254322,
+          "cname": "SOUTH KOREA K League 2",
+          "iplay": false,
+          "stime": "7/11/2026 4:00:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 4689402938771,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 767060,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Yongin FC",
+              "odds": [
+                {
+                  "odds": 2.38,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.85
+                },
+                {
+                  "odds": 2.52,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.52
+                }
+              ]
+            },
+            {
+              "sid": 847241,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Cheongju FC",
+              "odds": [
+                {
+                  "odds": 3.25,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.5
+                },
+                {
+                  "odds": 3.4,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1
+                }
+              ]
+            },
+            {
+              "sid": 52092,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.3,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5.02
+                },
+                {
+                  "odds": 3.55,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 4.68
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 601345314,
+          "ename": "Deportivo Moron v Deportivo Madryn",
+          "etid": 1,
+          "cid": 7615366,
+          "cname": "ARGENTINA Primera Nacional",
+          "iplay": false,
+          "stime": "7/11/2026 11:30:00 PM",
+          "tv": true,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 6020341610877,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 522430,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Deportivo Moron",
+              "odds": [
+                {
+                  "odds": 1.99,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 15.23
+                },
+                {
+                  "odds": 2.16,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 511.27
+                }
+              ]
+            },
+            {
+              "sid": 68981,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Deportivo Madryn",
+              "odds": [
+                {
+                  "odds": 5.2,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5.18
+                },
+                {
+                  "odds": 6.2,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 17.8
+                }
+              ]
+            },
+            {
+              "sid": 557962,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 2.86,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 134.18
+                },
+                {
+                  "odds": 3,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 7.6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 841550782,
+          "ename": "TPS v AC Oulu",
+          "etid": 1,
+          "cid": 6718770,
+          "cname": "FINLAND  Veikkausliiga",
+          "iplay": false,
+          "stime": "7/11/2026 7:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7407852609517,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 67980,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "TPS",
+              "odds": [
+                {
+                  "odds": 2.86,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.59
+                },
+                {
+                  "odds": 2.94,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 18.73
+                }
+              ]
+            },
+            {
+              "sid": 84421,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "AC Oulu",
+              "odds": [
+                {
+                  "odds": 2.64,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 18.71
+                },
+                {
+                  "odds": 2.7,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 4.26
+                }
+              ]
+            },
+            {
+              "sid": 75902,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.55,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.37
+                },
+                {
+                  "odds": 3.65,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 44.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 539157957,
+          "ename": "Haka v EIF",
+          "etid": 1,
+          "cid": 5845413,
+          "cname": "FINLAND Ykkosliiga",
+          "iplay": false,
+          "stime": "7/11/2026 6:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7354060895997,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 47920,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Haka",
+              "odds": [
+                {
+                  "odds": 1.58,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.07
+                },
+                {
+                  "odds": 1.62,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 143.05
+                }
+              ]
+            },
+            {
+              "sid": 786361,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "EIF",
+              "odds": [
+                {
+                  "odds": 6,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5.01
+                },
+                {
+                  "odds": 6.8,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 20.81
+                }
+              ]
+            },
+            {
+              "sid": 776662,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 4.5,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 40.08
+                },
+                {
+                  "odds": 4.8,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5.81
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 585554988,
+          "ename": "General Caballero v Encarnacion",
+          "etid": 1,
+          "cid": 8688979,
+          "cname": "PARAGUAY Division Intermedia",
+          "iplay": false,
+          "stime": "7/11/2026 11:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 8129638742658,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 527070,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "General Caballero",
+              "odds": [
+                {
+                  "odds": 1.09,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.59
+                },
+                {
+                  "odds": 1000,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0.99
+                }
+              ]
+            },
+            {
+              "sid": 731951,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Encarnacion",
+              "odds": [
+                {
+                  "odds": 1.09,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.59
+                },
+                {
+                  "odds": 1000,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0.99
+                }
+              ]
+            },
+            {
+              "sid": 689952,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 1.09,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.59
+                },
+                {
+                  "odds": 950,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 643902620,
+          "ename": "Juventude v Vila Nova",
+          "etid": 1,
+          "cid": 6732254,
+          "cname": "BRAZIL Serie B",
+          "iplay": false,
+          "stime": "7/11/2026 3:30:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 8759712259252,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 876410,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Juventude",
+              "odds": [
+                {
+                  "odds": 1.93,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 403.77
+                },
+                {
+                  "odds": 1.94,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 610.52
+                }
+              ]
+            },
+            {
+              "sid": 80641,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Vila Nova",
+              "odds": [
+                {
+                  "odds": 5.2,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 264.94
+                },
+                {
+                  "odds": 5.3,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 171.78
+                }
+              ]
+            },
+            {
+              "sid": 60242,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.35,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 497.24
+                },
+                {
+                  "odds": 3.4,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 229.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 785600305,
+          "ename": "Boston Legacy FC (W) v Chicago Red Stars (W)",
+          "etid": 1,
+          "cid": 8802514,
+          "cname": "USA NWSL Women",
+          "iplay": false,
+          "stime": "7/11/2026 5:30:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 5430242218970,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 653550,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Boston Legacy FC (W)",
+              "odds": [
+                {
+                  "odds": 1.54,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 7.85
+                },
+                {
+                  "odds": 1.59,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 26.4
+                }
+              ]
+            },
+            {
+              "sid": 638311,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Chicago Red Stars (W)",
+              "odds": [
+                {
+                  "odds": 6.4,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 14.75
+                },
+                {
+                  "odds": 6.6,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 49.48
+                }
+              ]
+            },
+            {
+              "sid": 464492,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 4.6,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 7.3
+                },
+                {
+                  "odds": 5.1,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 645542977,
+          "ename": "Eastern Lions - Werribee City FC",
+          "etid": 1,
+          "cid": 5755836,
+          "cname": "AUSTRALIA Victoria Premier League 2",
+          "iplay": false,
+          "stime": "7/11/2026 10:01:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 6020209051193,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 3,
+          "gscode": 0,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 651021,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "Eastern Lions ",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 651022,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "Werribee City FC",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 651023,
+              "sno": 2,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "Draw",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 595533471,
+          "ename": "SER Caxias do Sul v Floresta EC",
+          "etid": 1,
+          "cid": 6019776,
+          "cname": "BRAZIL Serie C",
+          "iplay": false,
+          "stime": "7/11/2026 7:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 6935441384788,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 71520,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "SER Caxias do Sul",
+              "odds": [
+                {
+                  "odds": 1.77,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 100.94
+                },
+                {
+                  "odds": 1.87,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 14.22
+                }
+              ]
+            },
+            {
+              "sid": 60751,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Floresta EC",
+              "odds": [
+                {
+                  "odds": 5.6,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5.27
+                },
+                {
+                  "odds": 6.2,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 5.89
+                }
+              ]
+            },
+            {
+              "sid": 885242,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 3.35,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 14.5
+                },
+                {
+                  "odds": 3.7,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 30.97
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 806576092,
+          "ename": "FC Tallinn v FC Elva",
+          "etid": 1,
+          "cid": 6598764,
+          "cname": "ESTONIA Esiliiga",
+          "iplay": false,
+          "stime": "7/11/2026 9:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 9204835532060,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 80440,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "FC Tallinn",
+              "odds": [
+                {
+                  "odds": 1.12,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.07
+                },
+                {
+                  "odds": 100,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.48
+                }
+              ]
+            },
+            {
+              "sid": 89031,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "FC Elva",
+              "odds": [
+                {
+                  "odds": 1.12,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.07
+                },
+                {
+                  "odds": 100,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.48
+                }
+              ]
+            },
+            {
+              "sid": 543552,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 1.22,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.04
+                },
+                {
+                  "odds": 950,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 3.17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 575763346,
+          "ename": "Gnistan v IFK Mariehamn",
+          "etid": 1,
+          "cid": 6718770,
+          "cname": "FINLAND  Veikkausliiga",
+          "iplay": false,
+          "stime": "7/11/2026 7:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7961119801870,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 3,
+          "gscode": 1,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 55400,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Gnistan",
+              "odds": [
+                {
+                  "odds": 1.36,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.59
+                },
+                {
+                  "odds": 1.38,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 253.44
+                }
+              ]
+            },
+            {
+              "sid": 775861,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "IFK Mariehamn",
+              "odds": [
+                {
+                  "odds": 9.6,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 48.96
+                },
+                {
+                  "odds": 11,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 83.88
+                }
+              ]
+            },
+            {
+              "sid": 87982,
+              "sno": 2,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "The Draw",
+              "odds": [
+                {
+                  "odds": 5.8,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2.59
+                },
+                {
+                  "odds": 6,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 4.59
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "t2": [
+        {
+          "gmid": 587843164,
+          "ename": "Test A v Test B",
+          "etid": 1,
+          "cid": 6420033,
+          "cname": "TESTING",
+          "iplay": false,
+          "stime": "7/20/2026 11:59:00 PM",
+          "tv": false,
+          "bm": true,
+          "f": true,
+          "f1": false,
+          "iscc": 0,
+          "mid": 0,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 0,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 0,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 895976973,
+          "ename": "FIFA WORLD CUP 2026- SPECIAL MARKET",
+          "etid": 1,
+          "cid": 5986316,
+          "cname": "FIFA WORLD CUP 2026",
+          "iplay": true,
+          "stime": "7/11/2026 12:40:00 AM",
+          "tv": false,
+          "bm": true,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 0,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 0,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 0,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 912975758,
+          "ename": "FIFA WORLD CUP 2026 - DAILY COMBO",
+          "etid": 1,
+          "cid": 8109847,
+          "cname": "FIFA WORLD CUP 2026 - DAILY COMBO",
+          "iplay": true,
+          "stime": "7/11/2026 12:45:00 AM",
+          "tv": false,
+          "bm": true,
+          "f": true,
+          "f1": false,
+          "iscc": 0,
+          "mid": 0,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 0,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 0,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 555634355,
+          "ename": "FIFA WORLD CUP - WINNER 2026",
+          "etid": 1,
+          "cid": 7384477,
+          "cname": "FIFA WORLD CUP - WINNER 2026",
+          "iplay": true,
+          "stime": "7/11/2026 12:35:00 AM",
+          "tv": false,
+          "bm": true,
+          "f": true,
+          "f1": false,
+          "iscc": 0,
+          "mid": 0,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 0,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 0,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 588350370,
+          "ename": "Plzen v Young Boys",
+          "etid": 1,
+          "cid": 6265097,
+          "cname": "WORLD Club Friendly",
+          "iplay": false,
+          "stime": "7/11/2026 10:01:00 AM",
+          "tv": false,
+          "bm": true,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 0,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 1,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 0,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 0,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "scraped_at": 1783718945
+}

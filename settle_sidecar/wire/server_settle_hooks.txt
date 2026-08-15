@@ -1,0 +1,12 @@
+1503:def _maybe_settle_casino_body(
+1512:        from local_bets import maybe_settle_from_casino_api
+1524:        maybe_settle_from_casino_api(full, inner, settle_req)
+1585:        _maybe_settle_casino_body(full, body)
+5432:                                from local_bets import maybe_settle_from_sports_api
+5441:                                maybe_settle_from_sports_api(full, inner, settle_req)
+5443:                                print(f"[sports-settle] odds-api {full}: {exc}", flush=True)
+5566:                            from local_bets import maybe_settle_from_sports_api
+5575:                            maybe_settle_from_sports_api(full, inner, settle_req)
+5577:                            print(f"[sports-settle] {full}: {exc}", flush=True)
+5581:                            from local_bets import maybe_settle_from_casino_api
+5590:                            maybe_settle_from_casino_api(full, inner, settle_req)

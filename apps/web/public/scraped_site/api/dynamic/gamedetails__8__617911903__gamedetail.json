@@ -1,0 +1,10 @@
+{
+  "route": "https://stoneexch99.com/gamedetails/8/617911903",
+  "label": "gamedetail",
+  "url": "https://stoneexch99.com/api/front/gamedetailPrivate",
+  "method": "POST",
+  "scraped_at": "2026-06-26 06:12:49",
+  "response": {
+    "data": "U2FsdGVkX1+xc54EwPOHC7W89gdCKlhCQQ91CxzxK4wiIz81LL8cgZ1zl0qXzZSf7K51KyqiC4xlbobBdOxHjJwWp0/CgSNDtC7cXe8kvHIk9dFuGo12dHfnD56nKM2L"
+  }
+}

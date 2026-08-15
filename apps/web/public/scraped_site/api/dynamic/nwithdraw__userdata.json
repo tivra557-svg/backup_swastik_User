@@ -1,0 +1,10 @@
+{
+  "route": "https://stoneexch99.com/nwithdraw",
+  "label": "userdata",
+  "url": "https://stoneexch99.com/api/front/userdata",
+  "method": "POST",
+  "scraped_at": "2026-06-25 23:53:20",
+  "response": {
+    "data": "U2FsdGVkX1/2YUYb+x4wtQbl6vA3XdyXq8oWwJgAaXCdCbr/XMXyqYjV65LuGrevwY6VZL1mWV/OvIQkiHUuEv03Z93UD8eG4RucZeCV3k1MkTeKkwh9aajKdZt2M1xXM458k2qAyEnLkJbaB0D3k+fGIZNxwC+xOU70JEEIbrEZKZXivGul+bUMJ5kJaOKQk82DUyIKCASXEsjuBYNnEw=="
+  }
+}

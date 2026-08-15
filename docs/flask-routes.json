@@ -1,0 +1,266 @@
+[
+  {
+    "path": "/api/front/brand",
+    "opts": ", methods=[\"GET\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/static/brand/<slug>/<path:filename>",
+    "opts": ""
+  },
+  {
+    "path": "/mock/ipify",
+    "opts": ""
+  },
+  {
+    "path": "/api/front/support-whatsapp",
+    "opts": ", methods=[\"GET\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/api/front/support-chat/thread",
+    "opts": ", methods=[\"GET\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/api/front/support-chat/messages",
+    "opts": ", methods=[\"GET\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/api/front/support-chat/send",
+    "opts": ", methods=[\"POST\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/api/front/support-chat/read",
+    "opts": ", methods=[\"POST\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/firebase-messaging-sw.js",
+    "opts": ""
+  },
+  {
+    "path": "/sw.js",
+    "opts": ""
+  },
+  {
+    "path": "/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+    "opts": ""
+  },
+  {
+    "path": "/cdn-cgi/scripts/<path:_rest>",
+    "opts": ""
+  },
+  {
+    "path": "/scraped-asset/<path:rel>",
+    "opts": ""
+  },
+  {
+    "path": "/static/videoplayer/<path:subpath>",
+    "opts": ""
+  },
+  {
+    "path": "/js/<path:subpath>",
+    "opts": ""
+  },
+  {
+    "path": "/api/casino-tv/egress-ip",
+    "opts": ", methods=[\"GET\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/api/casino-tv/launch",
+    "opts": ", methods=[\"POST\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/api/front/casino/video-stream",
+    "opts": ", methods=[\"GET\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/xfeed-rts/<path:subpath>",
+    "opts": ", methods=[\"GET\", \"POST\", \"OPTIONS\", \"PUT\", \"DELETE\"]"
+  },
+  {
+    "path": "/xfeed-proxy/<path:subpath>",
+    "opts": ", methods=[\"GET\", \"POST\", \"OPTIONS\", \"PUT\", \"DELETE\"]"
+  },
+  {
+    "path": "/sport-stream/<etid>/<gmid>",
+    "opts": ""
+  },
+  {
+    "path": "/sport-stream/<etid>/<int:gmid>",
+    "opts": ""
+  },
+  {
+    "path": "/sport-stream/<etid>/<gmid>/<path:extra>",
+    "opts": ""
+  },
+  {
+    "path": "/sport-stream/<etid>/<int:gmid>/<path:extra>",
+    "opts": ""
+  },
+  {
+    "path": "/sport-tv/<etid>/<gmid>",
+    "opts": ""
+  },
+  {
+    "path": "/sport-tv/<etid>/<int:gmid>",
+    "opts": ""
+  },
+  {
+    "path": "/cricketv/<etid>/<gmid>",
+    "opts": ""
+  },
+  {
+    "path": "/cricketv/<etid>/<int:gmid>",
+    "opts": ""
+  },
+  {
+    "path": "/nano-proxy/<path:subpath>",
+    "opts": ", methods=[\"GET\", \"POST\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/nano-ws/stream",
+    "opts": ", methods=[\"GET\"]"
+  },
+  {
+    "path": "/newmediaplayer/<path:subpath>",
+    "opts": ""
+  },
+  {
+    "path": "/mediaplayer/<path:subpath>",
+    "opts": ""
+  },
+  {
+    "path": "/static/front/<path:subpath>",
+    "opts": ""
+  },
+  {
+    "path": "/static/theme/<path:subpath>",
+    "opts": ""
+  },
+  {
+    "path": "/static/casino_icons/<path:subpath>",
+    "opts": ""
+  },
+  {
+    "path": "/static/casino-icons/<path:subpath>",
+    "opts": ""
+  },
+  {
+    "path": "/static/casino_icons<file>",
+    "opts": ""
+  },
+  {
+    "path": "/static/casino-icons<file>",
+    "opts": ""
+  },
+  {
+    "path": "/static/casino_icons<file>/<path:rest>",
+    "opts": ""
+  },
+  {
+    "path": "/static/casino-icons<file>/<path:rest>",
+    "opts": ""
+  },
+  {
+    "path": "/icons/<path:subpath>",
+    "opts": ""
+  },
+  {
+    "path": "/race_icons/<path:subpath>",
+    "opts": ""
+  },
+  {
+    "path": "/common/<path:subpath>",
+    "opts": ""
+  },
+  {
+    "path": "/img/<path:subpath>",
+    "opts": ""
+  },
+  {
+    "path": "/api/front/checkserver",
+    "opts": ", methods=[\"POST\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/api/front/demo-login",
+    "opts": ", methods=[\"POST\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/api/front/login",
+    "opts": ", methods=[\"POST\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/api/front/userdata",
+    "opts": ", methods=[\"POST\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/api/front/buttonlist",
+    "opts": ", methods=[\"POST\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/api/front/buttonlistcs",
+    "opts": ", methods=[\"POST\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/api/front/buttonupdate",
+    "opts": ", methods=[\"POST\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/api/front/buttonupdatecs",
+    "opts": ", methods=[\"POST\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/api/front/casino/check",
+    "opts": ", methods=[\"POST\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/api/front/casino/checkvip",
+    "opts": ", methods=[\"POST\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/api/front/logout",
+    "opts": ", methods=[\"POST\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/api/front/signout",
+    "opts": ", methods=[\"POST\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/api/front/passwordupdate",
+    "opts": ", methods=[\"POST\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/api/front/activity",
+    "opts": ", methods=[\"POST\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/api/front/ipdetail",
+    "opts": ", methods=[\"POST\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/api/front/<path:subpath>",
+    "opts": ", methods=[\"POST\", \"GET\", \"OPTIONS\"]"
+  },
+  {
+    "path": "/favicon.ico",
+    "opts": ""
+  },
+  {
+    "path": "/login",
+    "opts": ""
+  },
+  {
+    "path": "/support",
+    "opts": ", methods=[\"GET\"]"
+  },
+  {
+    "path": "/support/",
+    "opts": ", methods=[\"GET\"]"
+  },
+  {
+    "path": "/",
+    "opts": ", defaults={\"path\": \"\"}"
+  },
+  {
+    "path": "/<path:path>",
+    "opts": ""
+  }
+]

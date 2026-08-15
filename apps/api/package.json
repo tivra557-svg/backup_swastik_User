@@ -1,0 +1,28 @@
+{
+  "name": "@winjet/api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node start.mjs",
+    "seed:demo": "node src/scripts/seedDemo.js",
+    "db:migrate": "node -e \"import('./src/db/pool.js').then(m=>m.migrate().then(()=>m.pool.end()))\""
+  },
+  "dependencies": {
+    "compression": "^1.8.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "embedded-postgres": "^18.4.0-beta.17",
+    "express": "^4.21.2",
+    "morgan": "^1.10.0",
+    "pg": "^8.13.1",
+    "uuid": "^11.0.5",
+    "ws": "^8.21.3"
+  },
+  "optionalDependencies": {
+    "@embedded-postgres/darwin-arm64": "^18.4.0-beta.17",
+    "@embedded-postgres/linux-x64": "^18.4.0-beta.17"
+  }
+}

@@ -1,0 +1,397 @@
+/**
+ * Live casino TV — fresh launchother token, iframe sizing, resize poke (NanoPlayer 4903 fix).
+ */
+(function () {
+  "use strict";
+  if (window.__CASINO_TV_FIX__) return;
+  window.__CASINO_TV_FIX__ = true;
+
+  var API_KEY = "cae7b808-8b1e-4f47-87a5-1a4b6a08030e";
+  var LIVE_CASINO = /^\/casino\/([a-z0-9]+)/i;
+  var IFRAME_SEL =
+    ".casino-video iframe, .casino-video-box iframe, .video-box-container iframe";
+  var refreshTimer = null;
+  var refreshing = false;
+  var refreshQueued = false;
+  var lastToken = "";
+  var lastUrl = "";
+  var scanTimer = null;
+  var scanning = false;
+  var resizePokeTimer = null;
+
+  function casinoGtype() {
+    var m = String(location.pathname || "").match(LIVE_CASINO);
+    return m ? m[1] : "";
+  }
+
+  function onLiveCasinoPage() {
+    return LIVE_CASINO.test(location.pathname || "");
+  }
+
+  function isPlayerSrc(src) {
+    return (
+      src.indexOf("/newmediaplayer/") !== -1 ||
+      src.indexOf("/mediaplayer/") !== -1
+    );
+  }
+
+  function validIp(ip) {
+    return (
+      ip &&
+      ip !== "null" &&
+      ip !== "undefined" &&
+      /^\d+\.\d+\.\d+\.\d+$/.test(String(ip))
+    );
+  }
+
+  function getAuthToken() {
+    try {
+      var t = localStorage.getItem("token");
+      if (t) return t;
+      var raw = localStorage.getItem("persist:root");
+      if (!raw) return "";
+      var user = JSON.parse(JSON.parse(raw).user || "{}");
+      return user.token || "";
+    } catch (e) {
+      return "";
+    }
+  }
+
+  function isDemoSession() {
+    try {
+      var tok = String(getAuthToken() || "");
+      if (tok.indexOf("dst_") === 0 || tok === "local-demo-token") return true;
+      var raw = localStorage.getItem("persist:root");
+      if (!raw) return false;
+      var user = JSON.parse(JSON.parse(raw).user || "{}");
+      var data = user.data || {};
+      var uname = String(data.uname || "").trim().toLowerCase();
+      if (data.isDemoUser || (data.balanceData && data.balanceData.isDemoUser)) return true;
+      if (uname === "demo" || uname.indexOf("demo_") === 0) return true;
+      if (String(user.token || "").indexOf("dst_") === 0) return true;
+    } catch (e) {}
+    return false;
+  }
+
+  function blankCasinoTv() {
+    playerIframes().forEach(function (iframe) {
+      try {
+        iframe.__stoneexchTvUrl = "";
+        iframe.setAttribute("src", "about:blank");
+      } catch (e) {}
+    });
+  }
+
+  function decryptApi(text) {
+    try {
+      var outer = JSON.parse(text || "{}");
+      var inner = outer.data;
+      if (typeof inner === "string" && window.CryptoJS) {
+        inner = JSON.parse(
+          CryptoJS.AES.decrypt(inner, API_KEY).toString(CryptoJS.enc.Utf8)
+        );
+      }
+      if (inner && inner.status != null) return inner;
+      return outer;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function playerIframes() {
+    return Array.prototype.slice.call(document.querySelectorAll(IFRAME_SEL));
+  }
+
+  function pokeResize(iframe) {
+    try {
+      if (iframe && iframe.contentWindow) {
+        iframe.contentWindow.dispatchEvent(new Event("resize"));
+      }
+    } catch (e) {}
+  }
+
+  function pokeAllPlayers() {
+    playerIframes().forEach(pokeResize);
+  }
+
+  function pokePlayer(iframe) {
+    if (!iframe) return;
+    function run() {
+      pokeResize(iframe);
+      [120, 400, 900, 1800].forEach(function (ms) {
+        setTimeout(function () {
+          pokeResize(iframe);
+        }, ms);
+      });
+    }
+    if (iframe.dataset.tvLoadHooked) {
+      run();
+      return;
+    }
+    iframe.dataset.tvLoadHooked = "1";
+    iframe.addEventListener("load", run);
+  }
+
+  function ensureClientIp(cb) {
+    if (validIp(window.IP_ADDRESS)) {
+      if (cb) cb(window.IP_ADDRESS);
+      return;
+    }
+    try {
+      var cached =
+        sessionStorage.getItem("clientAddr") ||
+        localStorage.getItem("clientAddr");
+      if (validIp(cached)) {
+        window.IP_ADDRESS = cached;
+        if (cb) cb(cached);
+        return;
+      }
+    } catch (e) {}
+    fetch("/mock/ipify?format=json")
+      .then(function (r) {
+        return r.json();
+      })
+      .then(function (j) {
+        if (!j || !j.ip) {
+          if (cb) cb(null);
+          return;
+        }
+        window.IP_ADDRESS = j.ip;
+        try {
+          sessionStorage.setItem("clientAddr", j.ip);
+          localStorage.setItem("clientAddr", j.ip);
+        } catch (e) {}
+        window.dispatchEvent(
+          new CustomEvent("stoneexch:client-ip", { detail: j.ip })
+        );
+        if (cb) cb(j.ip);
+      })
+      .catch(function () {
+        if (cb) cb(null);
+      });
+  }
+
+  function buildTvUrl(gtype, token, ip) {
+    var url = "/newmediaplayer/" + gtype + "/" + token;
+    if (validIp(ip)) url += "?ip=" + ip;
+    return url;
+  }
+
+  function applyTvUrl(iframe, url, force) {
+    if (!iframe || !url) return;
+    iframe.__stoneexchTvUrl = url;
+    var cur = iframe.getAttribute("src") || "";
+    if (!force && cur === url) {
+      pokePlayer(iframe);
+      return;
+    }
+    iframe.setAttribute("src", "about:blank");
+    setTimeout(function () {
+      iframe.setAttribute("src", url);
+      pokePlayer(iframe);
+    }, 50);
+  }
+
+  function scheduleRefresh(delay, force) {
+    clearTimeout(refreshTimer);
+    refreshTimer = setTimeout(function () {
+      refreshTvToken(!!force);
+    }, delay == null ? 80 : delay);
+  }
+
+  function refreshTvToken(force) {
+    if (!onLiveCasinoPage()) return;
+    if (isDemoSession()) {
+      blankCasinoTv();
+      return;
+    }
+    // Staff decision overwrite flash — keep TV blank/paused (no API video).
+    if (window.__STONEEXCH_CASINO_TV_BLANK__) {
+      blankCasinoTv();
+      return;
+    }
+    var gtype = casinoGtype();
+    if (!gtype || gtype.charAt(0) === "v") return;
+    if (refreshing) {
+      refreshQueued = true;
+      return;
+    }
+    refreshing = true;
+
+    ensureClientIp(function (ip) {
+      var xhr = new XMLHttpRequest();
+      xhr.open("POST", "/api/front/casino/launchother", true);
+      xhr.setRequestHeader("Content-Type", "application/json");
+      var tok = getAuthToken();
+      if (tok) xhr.setRequestHeader("Authorization", "Bearer " + tok);
+
+      xhr.onload = function () {
+        refreshing = false;
+        if (xhr.status !== 200) {
+          if (refreshQueued) {
+            refreshQueued = false;
+            scheduleRefresh(500, true);
+          }
+          return;
+        }
+        var body = decryptApi(xhr.responseText);
+        var token =
+          body && body.data && body.data.token ? body.data.token : null;
+        if (!token) return;
+
+        var useIp = validIp(ip)
+          ? ip
+          : validIp(window.IP_ADDRESS)
+            ? window.IP_ADDRESS
+            : "";
+        var url = buildTvUrl(gtype, token, useIp);
+        var mustForce = force || token !== lastToken;
+        lastToken = token;
+        lastUrl = url;
+
+        playerIframes().forEach(function (iframe) {
+          applyTvUrl(iframe, url, mustForce);
+        });
+
+        if (refreshQueued) {
+          refreshQueued = false;
+          scheduleRefresh(200, true);
+        }
+      };
+
+      xhr.onerror = function () {
+        refreshing = false;
+      };
+
+      var payload = { id: "tv" };
+      if (tok) payload.token = tok;
+      xhr.send(JSON.stringify(payload));
+    });
+  }
+
+  function hookIframe(iframe) {
+    if (!iframe || iframe.dataset.tvHooked) return;
+    iframe.dataset.tvHooked = "1";
+    iframe.setAttribute("allow", "autoplay; fullscreen; encrypted-media");
+    iframe.setAttribute("allowfullscreen", "true");
+
+    var mo = new MutationObserver(function () {
+      var src = iframe.getAttribute("src") || "";
+      if (!isPlayerSrc(src)) return;
+      var want = iframe.__stoneexchTvUrl;
+      if (want && src !== want && src !== "about:blank") {
+        applyTvUrl(iframe, want, true);
+        return;
+      }
+      if (!want && src !== "about:blank") {
+        iframe.setAttribute("src", "about:blank");
+        scheduleRefresh(0, true);
+      }
+    });
+    mo.observe(iframe, { attributes: true, attributeFilter: ["src"] });
+  }
+
+  function scanNow() {
+    if (scanning) return;
+    if (isDemoSession()) {
+      blankCasinoTv();
+      return;
+    }
+    if (window.__STONEEXCH_CASINO_TV_BLANK__) {
+      blankCasinoTv();
+      return;
+    }
+    scanning = true;
+    ensureClientIp(function (ip) {
+      try {
+        playerIframes().forEach(function (iframe) {
+          hookIframe(iframe);
+          if (lastUrl) {
+            applyTvUrl(iframe, lastUrl, false);
+          } else if (isPlayerSrc(iframe.getAttribute("src") || "")) {
+            iframe.setAttribute("src", "about:blank");
+            scheduleRefresh(0, true);
+          } else if (ip) {
+            var src = iframe.getAttribute("src") || "";
+            if (
+              isPlayerSrc(src) &&
+              (src.indexOf("ip=null") !== -1 || src.indexOf("ip=undefined") !== -1)
+            ) {
+              scheduleRefresh(0, true);
+            }
+          }
+        });
+      } finally {
+        scanning = false;
+      }
+    });
+  }
+
+  function scan() {
+    if (scanTimer) return;
+    scanTimer = setTimeout(function () {
+      scanTimer = null;
+      scanNow();
+    }, 120);
+  }
+
+  // TV container styling removed — keep original scraped website's CSS as-is.
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", scan);
+  } else {
+    scan();
+  }
+
+  window.addEventListener("stoneexch:casino-tv-blank", function (ev) {
+    var blank = ev && ev.detail && ev.detail.blank;
+    if (blank) {
+      blankCasinoTv();
+      return;
+    }
+    if (!onLiveCasinoPage() || isDemoSession()) return;
+    scheduleRefresh(80, true);
+  });
+
+  window.addEventListener("stoneexch:client-ip", function () {
+    scheduleRefresh(100, true);
+  });
+
+  window.addEventListener("resize", function () {
+    if (!onLiveCasinoPage()) return;
+    if (resizePokeTimer) return;
+    resizePokeTimer = setTimeout(function () {
+      resizePokeTimer = null;
+      pokeAllPlayers();
+      scheduleRefresh(300, false);
+    }, 150);
+  });
+
+  window.addEventListener("pageshow", function () {
+    if (!onLiveCasinoPage()) return;
+    scheduleRefresh(100, true);
+  });
+
+  if (onLiveCasinoPage()) {
+    scheduleRefresh(0, true);
+    setTimeout(function () {
+      scheduleRefresh(0, true);
+    }, 1200);
+    setTimeout(function () {
+      scheduleRefresh(0, true);
+    }, 3500);
+    setInterval(function () {
+      refreshTvToken(true);
+    }, 45000);
+  }
+
+  new MutationObserver(scan).observe(document.documentElement, {
+    childList: true,
+    subtree: true,
+  });
+
+  window.__stoneexchRescanCasinoTv = function () {
+    scanNow();
+    scheduleRefresh(0, true);
+  };
+})();

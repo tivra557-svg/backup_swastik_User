@@ -1,0 +1,10 @@
+{
+  "route": "https://stoneexch99.com/account-statement",
+  "label": "userdata",
+  "url": "https://stoneexch99.com/api/front/userdata",
+  "method": "POST",
+  "scraped_at": "2026-06-25 23:52:15",
+  "response": {
+    "data": "U2FsdGVkX1+jtKOoHX7T91UHPfcieToLXCZH23ASk1C++21xQZpK6M8XCX3XbO5boI52ReBvWrlaHpHFBCaWyo+2/VtxaJwQchfRjrBjkYF3h8VNApxRYMkOzbm7Xtt5dUqTAlM5figRmxVmOFJWKzkMM6deOyPWgG9SbzkfHxd4+bmdbdDQnjI+HYtQur9LcReb5unYd8h94E51KjOdow=="
+  }
+}

@@ -1,0 +1,8 @@
+20947:                 from flashscore_settle import poll_flashscore_settlement_once
+20949:                 fn = poll_flashscore_settlement_once()
+20955:             # Full-book auto_settle (L2 graders + dead-letter; APPLY via env)
+20957:                 from auto_settle.engine import poll_auto_settle_once
+20959:                 an = poll_auto_settle_once()
+20961:                     print(f"[sports-settle] auto_settle settled {an}", flush=True)
+20963:                 print(f"[sports-settle] auto_settle: {_as_exc}", flush=True)
+21165: def maybe_settle_from_sports_api(

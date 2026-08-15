@@ -1,0 +1,1500 @@
+{
+  "url": "https://stoneexch99.com/api/front/highlighthomePrivate",
+  "method": "POST",
+  "status": 200,
+  "request_body": {
+    "etid": 2
+  },
+  "response": {
+    "success": true,
+    "msg": "Success",
+    "status": 200,
+    "data": {
+      "t1": [
+        {
+          "gmid": 718044554,
+          "ename": "Reese Brantmeier. / Carmen Corley. - Elizabeth Mandlik / Alana Smith",
+          "etid": 2,
+          "cid": 6102263,
+          "cname": "CHALLENGER WOMEN - DOUBLES Newport (USA)",
+          "iplay": true,
+          "stime": "7/11/2026 4:00:00 AM",
+          "tv": true,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 4892842413526,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 2,
+          "gscode": 1,
+          "m": 2,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 62771,
+              "sno": 1,
+              "gstatus": "OPEN",
+              "gscode": 1,
+              "nat": "Reese Brantmeier. / Carmen Corley. ",
+              "odds": [
+                {
+                  "odds": 2.08,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                },
+                {
+                  "odds": 0,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 62772,
+              "sno": 3,
+              "gstatus": "OPEN",
+              "gscode": 1,
+              "nat": "Elizabeth Mandlik / Alana Smith",
+              "odds": [
+                {
+                  "odds": 1.74,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                },
+                {
+                  "odds": 0,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 625506416,
+          "ename": "Luca Pow / Mees Rottgering - Nathan Cox / Eugenio Gonzalez Fitzmaurice",
+          "etid": 2,
+          "cid": 7827405,
+          "cname": "ITF MEN - DOUBLES M25 DALLAS TX (USA)",
+          "iplay": true,
+          "stime": "7/11/2026 2:30:00 AM",
+          "tv": true,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7568136068988,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 2,
+          "gscode": 1,
+          "m": 2,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 79951,
+              "sno": 1,
+              "gstatus": "OPEN",
+              "gscode": 1,
+              "nat": "Luca Pow / Mees Rottgering ",
+              "odds": [
+                {
+                  "odds": 1.62,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                },
+                {
+                  "odds": 1.67,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                }
+              ]
+            },
+            {
+              "sid": 79952,
+              "sno": 3,
+              "gstatus": "OPEN",
+              "gscode": 1,
+              "nat": "Nathan Cox / Eugenio Gonzalez Fitzmaurice",
+              "odds": [
+                {
+                  "odds": 2.47,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                },
+                {
+                  "odds": 2.63,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 542340699,
+          "ename": "Matthew Dellavedova - Omar Jasika",
+          "etid": 2,
+          "cid": 7156607,
+          "cname": "ITF MEN - SINGLES M15 TOKYO 4 (JAPAN)",
+          "iplay": false,
+          "stime": "7/11/2026 7:30:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 6210396833882,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 2,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 710501,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "Matthew Dellavedova ",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 710502,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "Omar Jasika",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 690717934,
+          "ename": "Benjamin Thomas George / Jared Horwood - Duncan Chan / Keegan Rice",
+          "etid": 2,
+          "cid": 7488480,
+          "cname": "ITF MEN - DOUBLES M25 LAVAL  (CANADA)",
+          "iplay": true,
+          "stime": "7/11/2026 2:30:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7228239485911,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 2,
+          "gscode": 1,
+          "m": 2,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 47731,
+              "sno": 1,
+              "gstatus": "OPEN",
+              "gscode": 1,
+              "nat": "Benjamin Thomas George / Jared Horwood ",
+              "odds": [
+                {
+                  "odds": 4.43,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                },
+                {
+                  "odds": 5.02,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                }
+              ]
+            },
+            {
+              "sid": 47732,
+              "sno": 3,
+              "gstatus": "OPEN",
+              "gscode": 1,
+              "nat": "Duncan Chan / Keegan Rice",
+              "odds": [
+                {
+                  "odds": 1.25,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                },
+                {
+                  "odds": 1.29,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 762246901,
+          "ename": "Naoki Nakagawa - Koki Matsuda",
+          "etid": 2,
+          "cid": 7156607,
+          "cname": "ITF MEN - SINGLES M15 TOKYO 4 (JAPAN)",
+          "iplay": false,
+          "stime": "7/11/2026 8:30:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 5098755084007,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 2,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 59061,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "Naoki Nakagawa ",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 59062,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "Koki Matsuda",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 538381736,
+          "ename": "Jessica Bernales / Sophia Webster - Alyssa Ahn / Tianmei Wang",
+          "etid": 2,
+          "cid": 7186335,
+          "cname": "ITF WOMEN - DOUBLES W15 Rancho Santa Fe, CA (USA)",
+          "iplay": true,
+          "stime": "7/11/2026 4:00:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7874810722534,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 2,
+          "gscode": 1,
+          "m": 2,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 61751,
+              "sno": 1,
+              "gstatus": "OPEN",
+              "gscode": 1,
+              "nat": "Jessica Bernales / Sophia Webster ",
+              "odds": [
+                {
+                  "odds": 1.06,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                },
+                {
+                  "odds": 1.09,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                }
+              ]
+            },
+            {
+              "sid": 61752,
+              "sno": 3,
+              "gstatus": "OPEN",
+              "gscode": 1,
+              "nat": "Alyssa Ahn / Tianmei Wang",
+              "odds": [
+                {
+                  "odds": 12.09,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                },
+                {
+                  "odds": 17.69,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 663878525,
+          "ename": "Noah Johnston / James Weber - Michael Blando / Hugo Hashimoto",
+          "etid": 2,
+          "cid": 6058657,
+          "cname": "ITF MEN - DOUBLES M15 RANCHO SANTA FE CA (USA)",
+          "iplay": false,
+          "stime": "7/11/2026 4:00:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 5664759143890,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 2,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 777891,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "Noah Johnston / James Weber ",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 777892,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "Michael Blando / Hugo Hashimoto",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 827458107,
+          "ename": "Mikael Arseneault / Nicolas Arseneault - Jay Dylan Hara Friend / Sasha Rozin",
+          "etid": 2,
+          "cid": 7488480,
+          "cname": "ITF MEN - DOUBLES M25 LAVAL  (CANADA)",
+          "iplay": false,
+          "stime": "7/11/2026 4:00:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 8398738227160,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 2,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 469371,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "Mikael Arseneault / Nicolas Arseneault ",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 469372,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "Jay Dylan Hara Friend / Sasha Rozin",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 572520616,
+          "ename": "Sinner v A Zverev",
+          "etid": 2,
+          "cid": 5352698,
+          "cname": "ATP - SINGLES WIMBLEDON (UNITED KINGDOM) - FINAL",
+          "iplay": false,
+          "stime": "7/11/2026 2:30:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7413486765930,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 2,
+          "gscode": 1,
+          "m": 2,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 60500,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Jannik Sinner",
+              "odds": [
+                {
+                  "odds": 1.24,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 8575.07
+                },
+                {
+                  "odds": 1.25,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 93.93
+                }
+              ]
+            },
+            {
+              "sid": 78181,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Alexander Zverev",
+              "odds": [
+                {
+                  "odds": 5,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 23.48
+                },
+                {
+                  "odds": 5.1,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1285.44
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 758403830,
+          "ename": "Dar Blanch v Fearnley",
+          "etid": 2,
+          "cid": 8180908,
+          "cname": "CHALLENGER MEN - SINGLES NEWPORT (USA)",
+          "iplay": false,
+          "stime": "7/11/2026 2:15:00 AM",
+          "tv": false,
+          "bm": true,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7083453391951,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 2,
+          "gscode": 1,
+          "m": 2,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 84240,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Darwin Blanch",
+              "odds": [
+                {
+                  "odds": 2.72,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1.64
+                },
+                {
+                  "odds": 2.76,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 27.48
+                }
+              ]
+            },
+            {
+              "sid": 59351,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Jacob Fearnley",
+              "odds": [
+                {
+                  "odds": 1.57,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 48.31
+                },
+                {
+                  "odds": 1.59,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 25.78
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 729766252,
+          "ename": "Spencer Johnson - Ronald Hohmann",
+          "etid": 2,
+          "cid": 7204457,
+          "cname": "ITF MEN - SINGLES M15 RANCHO SANTA FE CA (USA)",
+          "iplay": true,
+          "stime": "7/11/2026 2:30:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7924135347110,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 2,
+          "gscode": 1,
+          "m": 2,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 62141,
+              "sno": 1,
+              "gstatus": "OPEN",
+              "gscode": 1,
+              "nat": "Spencer Johnson ",
+              "odds": [
+                {
+                  "odds": 1.05,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                },
+                {
+                  "odds": 1.09,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                }
+              ]
+            },
+            {
+              "sid": 62142,
+              "sno": 3,
+              "gstatus": "OPEN",
+              "gscode": 1,
+              "nat": "Ronald Hohmann",
+              "odds": [
+                {
+                  "odds": 12.09,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                },
+                {
+                  "odds": 0,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 722241332,
+          "ename": "Karl Poling - Kenta Miyoshi",
+          "etid": 2,
+          "cid": 8550566,
+          "cname": "ITF MEN - SINGLES M25 LAVAL  (CANADA)",
+          "iplay": false,
+          "stime": "7/11/2026 3:30:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 6169165771028,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 2,
+          "gscode": 1,
+          "m": 2,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 474881,
+              "sno": 1,
+              "gstatus": "OPEN",
+              "gscode": 1,
+              "nat": "Karl Poling ",
+              "odds": [
+                {
+                  "odds": 2.87,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                },
+                {
+                  "odds": 3.1,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                }
+              ]
+            },
+            {
+              "sid": 474882,
+              "sno": 3,
+              "gstatus": "OPEN",
+              "gscode": 1,
+              "nat": "Kenta Miyoshi",
+              "odds": [
+                {
+                  "odds": 1.48,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                },
+                {
+                  "odds": 1.53,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 640299004,
+          "ename": "Jo-Yee Chan - Kate Fakih",
+          "etid": 2,
+          "cid": 5526318,
+          "cname": "ITF WOMEN - SINGLES W15 Rancho Santa Fe, CA (USA)",
+          "iplay": true,
+          "stime": "7/11/2026 2:30:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 8571439006128,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 2,
+          "gscode": 1,
+          "m": 2,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 627601,
+              "sno": 1,
+              "gstatus": "OPEN",
+              "gscode": 1,
+              "nat": "Jo-Yee Chan ",
+              "odds": [
+                {
+                  "odds": 10.98,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                },
+                {
+                  "odds": 15.31,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                }
+              ]
+            },
+            {
+              "sid": 627602,
+              "sno": 3,
+              "gstatus": "OPEN",
+              "gscode": 1,
+              "nat": "Kate Fakih",
+              "odds": [
+                {
+                  "odds": 1.07,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                },
+                {
+                  "odds": 1.1,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 10000000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 866275042,
+          "ename": "Muchova v L Noskova",
+          "etid": 2,
+          "cid": 9158439,
+          "cname": "WTA - SINGLES WIMBLEDON (UNITED KINGDOM) -  FINAL",
+          "iplay": false,
+          "stime": "7/11/2026 8:30:00 PM",
+          "tv": false,
+          "bm": true,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 4935489705174,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 2,
+          "gscode": 1,
+          "m": 2,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 463450,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Karolina Muchova",
+              "odds": [
+                {
+                  "odds": 1.83,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 33.78
+                },
+                {
+                  "odds": 1.84,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 711.26
+                }
+              ]
+            },
+            {
+              "sid": 780321,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Linda Noskova",
+              "odds": [
+                {
+                  "odds": 2.18,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 1626.34
+                },
+                {
+                  "odds": 2.22,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 489.57
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 635318701,
+          "ename": "Galarneau v Dani Milavsky",
+          "etid": 2,
+          "cid": 8180908,
+          "cname": "CHALLENGER MEN - SINGLES NEWPORT (USA)",
+          "iplay": true,
+          "stime": "7/11/2026 2:00:00 AM",
+          "tv": true,
+          "bm": true,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 7235383206764,
+          "mname": "MATCH_ODDS",
+          "status": "OPEN",
+          "rc": 2,
+          "gscode": 1,
+          "m": 2,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 500400,
+              "sno": 1,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Alexis Galarneau",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 1.01,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 2779.63
+                }
+              ]
+            },
+            {
+              "sid": 85961,
+              "sno": 3,
+              "gstatus": "ACTIVE",
+              "gscode": 1,
+              "nat": "Daniel Milavsky",
+              "odds": [
+                {
+                  "odds": 100,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 28.07
+                },
+                {
+                  "odds": 160,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 6.25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 486007265,
+          "ename": "Alexander Chang / Stian Klaassen - Jack Anthrop / Noah Zamora",
+          "etid": 2,
+          "cid": 6058657,
+          "cname": "ITF MEN - DOUBLES M15 RANCHO SANTA FE CA (USA)",
+          "iplay": false,
+          "stime": "7/11/2026 4:00:00 AM",
+          "tv": false,
+          "bm": false,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 6934566160394,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 2,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 868551,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "Alexander Chang / Stian Klaassen ",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 868552,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "Jack Anthrop / Noah Zamora",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "back1",
+                  "otype": "back",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "lay1",
+                  "otype": "lay",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "t2": [
+        {
+          "gmid": 839617389,
+          "ename": "Test A v Test B",
+          "etid": 2,
+          "cid": 9007613,
+          "cname": "Testing",
+          "iplay": false,
+          "stime": "7/12/2026 12:00:00 PM",
+          "tv": false,
+          "bm": false,
+          "f": true,
+          "f1": false,
+          "iscc": 0,
+          "mid": 0,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 2,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 0,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 0,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 589440572,
+          "ename": "WIMBLEDON MEN 2026 - WINNER",
+          "etid": 2,
+          "cid": 7362977,
+          "cname": "WIMBLEDON MEN 2026",
+          "iplay": true,
+          "stime": "7/12/2026 8:30:00 PM",
+          "tv": false,
+          "bm": true,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 0,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 2,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 0,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 0,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 662046216,
+          "ename": "WIMBLEDON WOMEN 2026 - WINNER",
+          "etid": 2,
+          "cid": 5788002,
+          "cname": "WIMBLEDON WOMEN 2026",
+          "iplay": true,
+          "stime": "7/11/2026 8:30:00 PM",
+          "tv": false,
+          "bm": true,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 0,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 2,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 0,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 0,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gmid": 466097106,
+          "ename": "Test 1 v Test 2",
+          "etid": 2,
+          "cid": 9007613,
+          "cname": "Testing",
+          "iplay": false,
+          "stime": "6/30/2030 12:00:00 AM",
+          "tv": false,
+          "bm": true,
+          "f": false,
+          "f1": false,
+          "iscc": 0,
+          "mid": 0,
+          "mname": "MATCH_ODDS",
+          "status": "SUSPENDED",
+          "rc": 2,
+          "gscode": 0,
+          "m": 2,
+          "oid": 1,
+          "gtype": "match",
+          "section": [
+            {
+              "sid": 0,
+              "sno": 1,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            },
+            {
+              "sid": 0,
+              "sno": 3,
+              "gstatus": "SUSPENDED",
+              "gscode": 0,
+              "nat": "",
+              "odds": [
+                {
+                  "odds": 0,
+                  "oname": "BACK1",
+                  "otype": "BACK",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                },
+                {
+                  "odds": 0,
+                  "oname": "LAY1",
+                  "otype": "LAY",
+                  "sid": 0,
+                  "tno": 0,
+                  "size": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "scraped_at": 1783718946
+}

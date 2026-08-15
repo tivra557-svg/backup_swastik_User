@@ -1,0 +1,10 @@
+{
+  "route": "https://stoneexch99.com/all-sports/9",
+  "label": "highlight-9",
+  "url": "https://stoneexch99.com/api/front/highlighthomePrivate",
+  "method": "POST",
+  "scraped_at": "2026-06-26 06:21:42",
+  "response": {
+    "data": "U2FsdGVkX1+IYoA2HghIM6jshKIePFuBSU0KUH/q7R/eRC2HpewYurF5kqpdfw0Bcw4T85bB+uz0Vlo+YY5F54swiyx86zNz9r11UTIHxkc="
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "route": "https://stoneexch99.com/fantasy-list",
+  "label": "userdata",
+  "url": "https://stoneexch99.com/api/front/userdata",
+  "method": "POST",
+  "scraped_at": "2026-06-25 23:52:55",
+  "response": {
+    "data": "U2FsdGVkX1+VkbQkzNz12D2Lvi1/wPLydEhSGIz1asmt04xbe4YVPP99A+6ad6sushySwSnaBy8jXDpAuUagJRuJsLeRT/umFKj11k0akRr+RyVr7479UnZwEt6aqHQ0gFTCJlyB+6RDPa8rcRDZZMnLj8nykEb1gKoHIT0zMjm9xfYOVpgdi9lnsL7FW02X14uIjR4XUR6GtVLzhH3Xzw=="
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "route": "https://stoneexch99.com/game-details/1/832660136",
+  "label": "gamedetail",
+  "url": "https://stoneexch99.com/api/front/gamedetailPrivate",
+  "method": "POST",
+  "scraped_at": "2026-06-26 05:53:11",
+  "response": {
+    "data": "U2FsdGVkX19mlM+B5A4XPXvReyJPzUpMx89tn2/QgyYYKWJTFkKJplZ0qbPZFjJ++T8z8GuyHAtmZA3pID37+KKZdRe3lfLOZ0BxInfSd8R37LRpxim4Jnn00xQufL4+6NnCytwKch9dGa1VspX1uoB/AC5t9tzL8uDFfTcYaCshtHjgR/vieno6bZnoN/E88ls7xriKjTY494logJabDCWoVPCKgAiDeDDvFM+FSiIbxLAGd+nZt7THukqG/Wp43I9F18AlO55+jCm+7H9+H8mGdrJjIBUoplSHuP3O/rmWD1HvYWFBZlu+7S3RLJJsYdTz1IHleb8xRg69D8Eh4RzIPeVN4XGhwEZxMJlrNUjhejrEPRqEmsONCYS+s9bUIbLLFCAVseRqA8wQPMoWHIiZWSFOEe4+HthmyEoPhINgi60temKwUgJkI5ZEgRrWIe4BJmeE9YWkbJ/JJRTOfw=="
+  }
+}

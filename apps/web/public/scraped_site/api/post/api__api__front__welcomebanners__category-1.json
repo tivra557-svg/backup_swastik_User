@@ -1,0 +1,21 @@
+{
+  "url": "https://stoneexch99.com/api/front/welcomebanners",
+  "method": "POST",
+  "status": 200,
+  "request_body": {
+    "category": 1
+  },
+  "response": {
+    "success": true,
+    "msg": "Success",
+    "status": 200,
+    "data": {
+      "welcome_banner": {
+        "img_desktop": "wel-1784802626346.png",
+        "img_mobile": "wel-1784802617045.png",
+        "bdesc": ""
+      }
+    }
+  },
+  "scraped_at": 1785126988
+}

@@ -1,0 +1,10 @@
+{
+  "url": "https://stoneexch99.com/api/front/casino/alllist",
+  "method": "POST",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "request_body": "{\"data\":\"U2FsdGVkX18Vq045h4hfGo1RJy1KHOJpsVRgkzs6ueI=\"}",
+  "response": {
+    "data": "U2FsdGVkX19FUbDxGPMVHqsMrkw2SeAJe1iATq7LMrngP9rvELAgGEs/5AHvW/4KNiw3azZfvKZif9XKnkGTs+4BHKWxqP6yVuGvjMekTmSs0ufyRtvPIfxtQcUwAakBPxypBWK+dir9wlxgfJFKsGKUZG6f3oic5BbYkbvhVi5cWQALjJNSvilblgraarF1emZLXsvubVFykfoskRmjVEnBewScX7GWeYfU64O4Du8KmYkN+4GCp/Rl/fTQqgYmECAa3tx9uBn0/SUr7BSh+OgITAqEQ16qfdOHra2nR51/nPr7F3ZMDroeW43R0wZgEsQw1kFYrooSliv47tbnS6smrxJ0+IDCsQiZqqvLEdzZz18+J0c7lKZBgvesJtutsmkuJX0ZImyuPn1h4uPVWQsZ606E4wm2dw5PaQUtpvmAPM7PQ9XIqmtqyOVp4eUoibQKP80XVNJZqRT3/nNe/XnLkRBAmJqYr6yLoEVVgQPJMA19GeIhMyzCG2H8Q+snK/gfS8Ft5IqHrt2veVVt+PZPGzTMru8htkw1EtsSIlB/e92HgljTPthSJQR7I+LN5grJ3o3kWj6eG1uXNqLm9OwLfeOkH0n+GoGtQm1m+OG45+fe0VK8XW+JIQeli4bQiRExt0ztT2U1lC+iVkiWWbV6Fr7ZQ4gIWt+wU6lvbgmcXuoGDd0EYkH6Pn7RZNWkUQizAa0e86Rw0Vzmjp47VM6OlswYEPgAVpSJ4eeIyvPxWd83vH2ak4O3w5JWyd9SJiKVdRi6VwZymU+l9W/qyXqYi7Dea3feVa+fwMHKRjP4ijnbxF6cvNTKVklmRVu+RmMtaPP/NjZVfMS2tEv0prz54cwV9G4k2EKETMg0SOOeuBz/IvQv6GvWVN/lXi+vmIDCnbQxNhSsBsUfi+oZbr4RoZAHpq8nyIWKg6ecMC1aUiB2Nk8BXN/znqfViScpNspsSqj68vSCTuokR22CLF5GaMbauONmUOomyJFBbIIombZUtg5qBK3gxOJxSfwg"
+  }
+}

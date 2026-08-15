@@ -1,0 +1,10 @@
+{
+  "url": "https://stoneexch99.com/api/front/cricketvdata2",
+  "method": "POST",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "request_body": "{\"data\":\"U2FsdGVkX186+8UgJDeZsKL75KfnuGwepYUoYXXrGzSJpKxlRMp5q1NiPz3GDMXIF9HQmaxBn7B82zIiVjsYLg==\"}",
+  "response": {
+    "data": "U2FsdGVkX19uHbxQGaQ9wzG/ypeABZRptH/TPM1pIhiUIuENiz5OGLU7CE2VYi6wkbSyRLNJ5WLoiKGbOkKeEBhxtVvhzx81BMtDOl41gGfW8vTuCHHTJbiI7qlbg4F+K3QmndbCg8lvoU4TorptN6FwouSht3te3Ma6nnWVYQs="
+  }
+}

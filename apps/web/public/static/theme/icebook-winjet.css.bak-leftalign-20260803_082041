@@ -1,0 +1,34 @@
+/* winjet247 — logo size match icebook/source (65px header) */
+.header-top .logo-header img,
+.header-top .logo img,
+header .logo-header img,
+header .logo img,
+.logo-header img,
+a.logo img,
+.navbar-brand img,
+img[src*="01_logo"],
+img[src*="/icons/images/01_logo"] {
+  max-height: 65px !important;
+  height: auto !important;
+  width: auto !important;
+  max-width: 280px !important;
+  object-fit: contain !important;
+}
+
+.login-wrapper img[src*="logo"],
+.main-login img[src*="logo"],
+.logo-login img,
+img.logo-login {
+  max-height: 72px !important;
+  height: auto !important;
+  width: auto !important;
+  object-fit: contain !important;
+}
+
+body:has(.login-wrapper),
+body:has(.main-login),
+body.login,
+.login-page {
+  background: radial-gradient(ellipse at center, #296F91 0%, #0d2430 52%, #000000 100%) !important;
+  min-height: 100vh;
+}

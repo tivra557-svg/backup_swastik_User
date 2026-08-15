@@ -1,0 +1,191 @@
+{
+  "url": "https://bintu.nanocosmos.de/stream/46521945-f648-4b11-af4d-9217cb6b600f/group?profile=player",
+  "method": "GET",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "request_body": null,
+  "response": {
+    "id": "46521945-f648-4b11-af4d-9217cb6b600f",
+    "streamgroup": "46521945-f648-4b11-af4d-9217cb6b600f",
+    "state": "live",
+    "type": "low-latency",
+    "created_at": "2025-08-13T08:47:25.747Z",
+    "ingested_at": "2025-08-13T13:20:08.560Z",
+    "updated_at": "2026-06-19T09:27:16.260Z",
+    "timecode": false,
+    "timecode_interval": 1000,
+    "opcode": null,
+    "processing": [],
+    "webrtc": false,
+    "transcoding": false,
+    "pushUrl": null,
+    "rtmpPlayoutCount": 0,
+    "playout": {
+      "h5live": [
+        {
+          "rtmp": {
+            "url": "rtmp://localhost:1935/splay",
+            "streamname": "Av7gf-tSKz6"
+          },
+          "server": {
+            "webtransport": "https://bintu-h5live-secure.nanocosmos.de:443/h5live/authstream/stream.mp4",
+            "websocket": "wss://bintu-h5live-secure.nanocosmos.de:443/h5live/authstream/stream.mp4",
+            "progressive": "https://bintu-h5live-secure.nanocosmos.de:443/h5live/authhttp/stream.mp4",
+            "hls": "https://bintu-h5live-secure.nanocosmos.de:443/h5live/authhttp/playlist.m3u8"
+          },
+          "type": "live",
+          "id": "46521945-f648-4b11-af4d-9217cb6b600f",
+          "pushUrl": null,
+          "opcode": null,
+          "processing": [],
+          "tags": [],
+          "index": 0
+        },
+        {
+          "rtmp": {
+            "url": "rtmp://localhost:1935/splay",
+            "streamname": "Av7gf-WidZ1"
+          },
+          "server": {
+            "webtransport": "https://bintu-h5live-secure.nanocosmos.de:443/h5live/authstream/stream.mp4",
+            "websocket": "wss://bintu-h5live-secure.nanocosmos.de:443/h5live/authstream/stream.mp4",
+            "progressive": "https://bintu-h5live-secure.nanocosmos.de:443/h5live/authhttp/stream.mp4",
+            "hls": "https://bintu-h5live-secure.nanocosmos.de:443/h5live/authhttp/playlist.m3u8"
+          },
+          "type": "live",
+          "id": "dc6adec8-9ff3-4a30-a9e9-3a6a9f6f5f92",
+          "info": {
+            "bitrate": 1200,
+            "fps": 25,
+            "width": 1280,
+            "height": 720
+          },
+          "pushUrl": null,
+          "opcode": null,
+          "processing": [],
+          "tags": [],
+          "index": 1
+        },
+        {
+          "rtmp": {
+            "url": "rtmp://localhost:1935/splay",
+            "streamname": "Av7gf-k3MrX"
+          },
+          "server": {
+            "webtransport": "https://bintu-h5live-secure.nanocosmos.de:443/h5live/authstream/stream.mp4",
+            "websocket": "wss://bintu-h5live-secure.nanocosmos.de:443/h5live/authstream/stream.mp4",
+            "progressive": "https://bintu-h5live-secure.nanocosmos.de:443/h5live/authhttp/stream.mp4",
+            "hls": "https://bintu-h5live-secure.nanocosmos.de:443/h5live/authhttp/playlist.m3u8"
+          },
+          "type": "live",
+          "id": "93651e13-5a3a-49b2-890e-12105a7fb2e9",
+          "info": {
+            "bitrate": 800,
+            "fps": 25,
+            "width": 852,
+            "height": 480
+          },
+          "pushUrl": null,
+          "opcode": null,
+          "processing": [],
+          "tags": [],
+          "index": 2
+        },
+        {
+          "rtmp": {
+            "url": "rtmp://localhost:1935/splay",
+            "streamname": "Av7gf-S6ZPb"
+          },
+          "server": {
+            "webtransport": "https://bintu-h5live-secure.nanocosmos.de:443/h5live/authstream/stream.mp4",
+            "websocket": "wss://bintu-h5live-secure.nanocosmos.de:443/h5live/authstream/stream.mp4",
+            "progressive": "https://bintu-h5live-secure.nanocosmos.de:443/h5live/authhttp/stream.mp4",
+            "hls": "https://bintu-h5live-secure.nanocosmos.de:443/h5live/authhttp/playlist.m3u8"
+          },
+          "type": "live",
+          "id": "360c82e0-0d78-44eb-a5f8-fc82796dbc26",
+          "info": {
+            "bitrate": 400,
+            "fps": 25,
+            "width": 640,
+            "height": 360
+          },
+          "pushUrl": null,
+          "opcode": null,
+          "processing": [],
+          "tags": [],
+          "index": 3
+        }
+      ],
+      "rtmp": [
+        {
+          "url": "rtmp://bintu-splay.nanocosmos.de:1935/splay",
+          "streamname": "Av7gf-tSKz6",
+          "type": "live",
+          "id": "46521945-f648-4b11-af4d-9217cb6b600f",
+          "pushUrl": null,
+          "opcode": null,
+          "processing": [],
+          "tags": [],
+          "index": 0
+        },
+        {
+          "url": "rtmp://bintu-splay.nanocosmos.de:1935/splay",
+          "streamname": "Av7gf-WidZ1",
+          "type": "live",
+          "id": "dc6adec8-9ff3-4a30-a9e9-3a6a9f6f5f92",
+          "info": {
+            "bitrate": 1200,
+            "fps": 25,
+            "width": 1280,
+            "height": 720
+          },
+          "pushUrl": null,
+          "opcode": null,
+          "processing": [],
+          "tags": [],
+          "index": 1
+        },
+        {
+          "url": "rtmp://bintu-splay.nanocosmos.de:1935/splay",
+          "streamname": "Av7gf-k3MrX",
+          "type": "live",
+          "id": "93651e13-5a3a-49b2-890e-12105a7fb2e9",
+          "info": {
+            "bitrate": 800,
+            "fps": 25,
+            "width": 852,
+            "height": 480
+          },
+          "pushUrl": null,
+          "opcode": null,
+          "processing": [],
+          "tags": [],
+          "index": 2
+        },
+        {
+          "url": "rtmp://bintu-splay.nanocosmos.de:1935/splay",
+          "streamname": "Av7gf-S6ZPb",
+          "type": "live",
+          "id": "360c82e0-0d78-44eb-a5f8-fc82796dbc26",
+          "info": {
+            "bitrate": 400,
+            "fps": 25,
+            "width": 640,
+            "height": 360
+          },
+          "pushUrl": null,
+          "opcode": null,
+          "processing": [],
+          "tags": [],
+          "index": 3
+        }
+      ],
+      "web": [],
+      "hls": [],
+      "thumbnails": [],
+      "replay": [],
+      "motionclip": []
+    }
+  }
+}

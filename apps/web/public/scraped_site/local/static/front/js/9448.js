@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkfront=self.webpackChunkfront||[]).push([[9448],{89448:(e,n,r)=>{r.r(n),r.d(n,{default:()=>u});var t=r(96540);function u(e){return e.cards,t.createElement(t.Fragment,null)}}}]);

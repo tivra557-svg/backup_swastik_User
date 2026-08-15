@@ -1,0 +1,37 @@
+/* allpanal parity — login uses style.css vars (linear primary→secondary). Logo sizing + desktop width only. */
+.login-wrapper img[src*="logo"],
+.main-login img[src*="logo"],
+.logo-login img,
+img.logo-login {
+  max-height: 72px;
+  height: auto;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Stable login typography — avoid FOUC / zoom-looking text after sign-out refresh */
+.login-page,
+.login-page body,
+body:has(.login-page),
+body:has(.login-wrapper),
+body:has(.main-login) {
+  font-family: "Roboto Condensed", "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+  font-size: 16px !important;
+  line-height: 1.4 !important;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+.login-page .login-form .login-title {
+  font-size: 22px !important;
+  font-weight: 700;
+}
+.login-page .login-form .form-control,
+.login-page .login-form input {
+  font-size: 14px !important;
+}
+.login-page .login-form .btn {
+  font-size: 14px !important;
+}
+
+/* WINJET_DESKTOP_WIDTH_FIX */
+@media (min-width:992px){html,body,#root,.wrapper,.main-container{width:100%!important;max-width:none!important;}}

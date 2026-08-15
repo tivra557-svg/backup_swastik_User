@@ -1,0 +1,10 @@
+{
+  "route": "https://stoneexch99.com/current-bet",
+  "label": "userdata",
+  "url": "https://stoneexch99.com/api/front/userdata",
+  "method": "POST",
+  "scraped_at": "2026-06-25 23:52:45",
+  "response": {
+    "data": "U2FsdGVkX185/hbMns0U2Q+77/VHYxzdErX8JFadaO0vPIaSVW2O1wMb6pvY9d42eooie1E6+0pVA+Xe01HhLxp0w5yOH9SGtYUFDRlPbHrkE693x6Z+kDoLXr8ZewjARjuLRiy0n6z4TXNaiGmlQnuadroabB1MuAFdbEkD0nzreds6a3EbERdYMFneVQrW6qSagQDcEqXhSdwNtgfP0A=="
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "url": "https://stoneexch99.com/api/front/login",
+  "method": "POST",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "request_body": "{\"data\":\"U2FsdGVkX18UD1HRRt73tLoaaSp1bZ2zSgsj9ArDEujZHyd9Gx8m4mhFjbnHaLQ9I3hRZsGw7loHtb5ZgEudcg==\"}",
+  "response": {
+    "data": "U2FsdGVkX1+yAWVUXbHGia3bQHu+haNckfcXPc6BKTgVhEk4njZe7sbj+gKnAu9RpvwTl/4a9k6/gI36W7UblwdmiSl0sB/loZa32dqq/o7N51zAOvGtQf0vxdPTyWCzHC8993ejUnJe8Em8Jdtz5e4nB2jRNtCrMTJfXfw0xmy/7V6xxQa3tdZhoZEuv3MC3q3oqtmiu36nvD9DWhnU5/cbOHQhUpqdroW4/7IoZtwRZhzU+cgh2B6rXvlaH1DUrjERRmGTw3N+CD7VZS3PsA=="
+  }
+}

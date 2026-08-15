@@ -1,0 +1,10 @@
+{
+  "route": "https://stoneexch99.com/bonus",
+  "label": "userdata",
+  "url": "https://stoneexch99.com/api/front/userdata",
+  "method": "POST",
+  "scraped_at": "2026-06-25 23:52:30",
+  "response": {
+    "data": "U2FsdGVkX19xDlGJvXrjKPzRG6iNovazM6ZQ31/hV7KbQfUUUBr0n9/OtXcb5x1uO9e9xkTIFYtn1DaQONFjhjZhFr5DWoYs+yLUFPQ3V6Zke2JaDU3+N4/NgU+PKIOtEeaIz3ML4wzDaJebhcG0ZZUbkW+EJ6HpqbES5CgmyjQcSzahu0/pO1lPQTGlxSHI2/76fAp1UTOoWWrtoQKwYA=="
+  }
+}

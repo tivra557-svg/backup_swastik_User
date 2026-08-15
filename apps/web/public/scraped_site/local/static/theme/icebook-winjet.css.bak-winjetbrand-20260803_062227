@@ -1,0 +1,40 @@
+/* winjet247 — ICE BOOK (icebook9) post-login + login theme */
+
+/* Logo sizing in black header */
+header .logo img,
+.header .logo img,
+a.navbar-brand img,
+img[src*="01_logo"],
+img[src*="/icons/images/01_logo"] {
+  max-height: 42px !important;
+  width: auto !important;
+  object-fit: contain !important;
+}
+
+/* Login page only: black→teal vignette like icebook login */
+body:has(.login-wrapper) ,
+body:has(.main-login),
+body:has(form[action*="login"]),
+body.login,
+.login-page {
+  background: radial-gradient(ellipse at center, #296F91 0%, #0d2430 52%, #000000 100%) !important;
+  min-height: 100vh;
+}
+
+/* Ensure footer on login stays black */
+.login-footer,
+body:has(.login-wrapper) footer,
+body:has(.main-login) footer {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* Login buttons black like icebook */
+.login-wrapper .btn,
+.main-login .btn,
+.login-page .btn-primary,
+.login-page button[type="submit"] {
+  background-color: #000000 !important;
+  border-color: #000000 !important;
+  color: #fff !important;
+}

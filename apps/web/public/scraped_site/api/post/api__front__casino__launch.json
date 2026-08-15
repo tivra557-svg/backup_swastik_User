@@ -1,0 +1,10 @@
+{
+  "url": "https://stoneexch99.com/api/front/casino/launch",
+  "method": "POST",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "request_body": "{\"data\":\"U2FsdGVkX1/wfnG4sXks3fRwuqvvaE+swBMictbgvNTVAiNFh/TA6mNiHKM+48Otlhv97FyNaynNmMUrct1/yurVddiOY1gl1u4KSoUT3lQ=\"}",
+  "response": {
+    "data": "U2FsdGVkX1+z9Wh5M860D+NQGNFcU8hEXLT/0oMMe2PPRmjPaxqCDTNjFhO9isKMm36qzF4e3iH7PB4wSNwv/vuqkieMBqbAFWFEfncQT2xRUh5k+l93R5C+D4KVBnUS"
+  }
+}

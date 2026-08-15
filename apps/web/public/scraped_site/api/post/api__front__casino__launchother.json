@@ -1,0 +1,10 @@
+{
+  "url": "https://stoneexch99.com/api/front/casino/launchother",
+  "method": "POST",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "request_body": "{\"data\":\"U2FsdGVkX1/iEgCWkb29Q/97OIinvHD6PmznQtLI4Nw=\"}",
+  "response": {
+    "data": "U2FsdGVkX18/6SW/cTsyn5s0L0I1/uSIHQx3TqGeRW3lDxnpatM9BNiMlo9YX46JcKSgIctT/NFMMBbQqlyPhp3CQdlpEg+JTmuuyLj4mcTaWwk22tSUtfOyQuh3cu5+YVSh5HowPgsyRS8J01Gy/kkE4HXSV4yT7eLcWtboHP6UF1wpg0JJOwXB+33W7CssiB28SNj4oF96V37snfJEk/FCkmqD5S9J3qdmGNyzFZQ="
+  }
+}

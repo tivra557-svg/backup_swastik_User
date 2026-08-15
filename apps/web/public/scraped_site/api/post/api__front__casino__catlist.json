@@ -1,0 +1,10 @@
+{
+  "url": "https://stoneexch99.com/api/front/casino/catlist",
+  "method": "POST",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "request_body": "{\"data\":\"U2FsdGVkX18KCLb1pGGH3yLHdLf76t01Ln07MGQ1HsI=\"}",
+  "response": {
+    "data": "U2FsdGVkX18+XyIETKPwy/mOsB5DuTppR7sbJNuMVKWEe2u1xlxqyVGXXAQdrbVKSof1oJJaKRT3KSvcRuSSueqmkPxcuaMFHmPUvu5cUS38TitXNKM3Hif/iMbVF3ipc/oje5DaC4os2bHeNuWZPfKsOAVsbnISE8Z+2UXeltMZvml7K3BafajZNNWGVIJCw50DAPzd+PW1NrCh0ThW3df43S/En5vB4oJWwLBrkiFRhjeZQHNJ2v7E0oE2M/6BB0UqlmtV1uevyCmSGHkbBw=="
+  }
+}

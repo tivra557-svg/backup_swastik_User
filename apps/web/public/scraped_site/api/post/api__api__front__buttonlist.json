@@ -1,0 +1,64 @@
+{
+  "url": "https://stoneexch99.com/api/front/buttonlist",
+  "method": "POST",
+  "status": 200,
+  "request_body": {},
+  "response": {
+    "success": true,
+    "msg": "Success",
+    "status": 200,
+    "data": {
+      "t1": [
+        {
+          "bid": 88346837,
+          "bval": 1000,
+          "btxt": "1k"
+        },
+        {
+          "bid": 88346838,
+          "bval": 2000,
+          "btxt": "2k"
+        },
+        {
+          "bid": 88346839,
+          "bval": 5000,
+          "btxt": "5k"
+        },
+        {
+          "bid": 88346840,
+          "bval": 10000,
+          "btxt": "10k"
+        },
+        {
+          "bid": 88346841,
+          "bval": 20000,
+          "btxt": "20k"
+        },
+        {
+          "bid": 88346842,
+          "bval": 25000,
+          "btxt": "25k"
+        },
+        {
+          "bid": 88346843,
+          "bval": 50000,
+          "btxt": "50k"
+        },
+        {
+          "bid": 88346844,
+          "bval": 75000,
+          "btxt": "75k"
+        }
+      ],
+      "autocon": false,
+      "t2": [
+        {
+          "brate": 1,
+          "bratemin": 1,
+          "bratemul": 1
+        }
+      ]
+    }
+  },
+  "scraped_at": 1783718939
+}

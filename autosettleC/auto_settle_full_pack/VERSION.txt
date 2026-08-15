@@ -1,0 +1,4 @@
+source=winjet247:/var/www/winjet247
+exported_utc=2026-08-08T12:42:32Z
+pack=auto_settle_full_pack
+includes_fixes=frac_over,only_over_delta,oddeven_odds,gtv_scard_scorecard_ui,crex_false_mo_never_again

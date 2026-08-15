@@ -1,0 +1,10 @@
+{
+  "url": "https://stoneexch99.com/api/front/gamedataPrivate?etid=40&gmid=891072363",
+  "method": "POST",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "request_body": "{\"data\":\"U2FsdGVkX19rTczZleG+Z8VQE49xqFF9/zoV7DIuzR0M8/eX/ZyzRo2wd0MKfz+4DTJbaRCj1wzz85RnJIAPMQ==\"}",
+  "response": {
+    "data": "U2FsdGVkX1/6T7sVzCuGK0UBUBqS2ilD3wMaYVqAZ8RvyJLwIl8pbDBlZ9YGibc9bCLmQbrSGoxC9uBV4lY6Z4oi8BvBt4LvrUb+vK+p74cs1YAtOWz+NxfiYJjnHdEnRcWV8xVb5U72cXccdAZch6s+JVWLwRiDRglyoWov3M0vuSNei6KunsWOk/JctRIKCsRW3nlulqtjl7Js82X6p4/4rU9d7W0tQ3TE2JzO3mKQwXuOxDKstkI8uguq4z1LSk6fMw4srHzEdCCzKR3aX/O9ikw8gHaHp4M2P/Cq17+2Dll0RGPYiiJc9evMplGZNyvhohb0xpq3m8wvF93XSFEZOC2lfKNGFWz0EI7ZiFy3qQXd2dZpTZTfWLoabflPl5Wykn7xgWaUayrP1CcPbKsc2dKCmJIhuCfuxMa+H7p0k/FgLhwdqhsc0XbqZNNVGRB7o+BDQDtwfLWQjZ5kl6omwojytsetXYG2uPrg4Pt6/GCv/pIsxxpq83JGh+uqrzw74gn4V7bPysArXBziXwhnY9uePEFbC5SXQ+BDID8uBFcEvQtQ/iF/t3jdVXez+qUXy0lLl4TyPn0Ma9JekaWzr6Y7fzK78wCpUc5W7j75UPfaYcjWk9ev0wHEOSRBxcmQiGMMoub9fslL1dIheY1lDSHhNKNgPlyprbO4yNK8mvWpa294pV115vqw+m/bIshs0yA5FozQhpQjOc8TnCy2usTz/FjNKPHTkhYuUWWWdmsek9I5GrgU8nIdoT/P6FzC3Xp1AguNfL8BiqljjLRELB/zAkz11GudoYEv5DJMl7ol8UJ7mIyjbvEKF4pNN8qr67CHFervabyaUzvpevyzRM+2SrJAp/aIwfNwUk1+/gz5TSTkL4rCZ/ldm4G1TYOVVjJKooK+A5lVfqzlHCw8y1W5OZGCz2e2axapDd8="
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://stoneexch99.com/api/front/userdata",
+  "method": "POST",
+  "status": 200,
+  "request_body": {},
+  "response": {
+    "success": true,
+    "msg": "Success",
+    "status": 200,
+    "data": {
+      "bal": 0,
+      "bcode": "52144393620",
+      "exp": 0,
+      "uname": "Kamalo",
+      "ptype": 1,
+      "isDemoUser": false
+    }
+  },
+  "scraped_at": 1783718944
+}

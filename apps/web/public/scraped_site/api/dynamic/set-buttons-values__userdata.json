@@ -1,0 +1,10 @@
+{
+  "route": "https://stoneexch99.com/set-buttons-values",
+  "label": "userdata",
+  "url": "https://stoneexch99.com/api/front/userdata",
+  "method": "POST",
+  "scraped_at": "2026-06-25 23:53:38",
+  "response": {
+    "data": "U2FsdGVkX19WFseGG124F5+eU3WjU5IVPcTfC+moeQrFjL1f4H3E7WeMloJwfgBmzUMcTbMSt/lb51d8hbrvSVg2Lheu7wwZIgjIxLv+Q3SndM0nYmmwNzidqKt+v8ymTIA/RrXh9KsogKbR9jgo5VdAsPYvt94UXBu4fv+xj4PNcFrD3WAqnlwS+6AljwaEoBepWLrNF/HzmCll3mMzHA=="
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "route": "https://stoneexch99.com/terms-and-conditions",
+  "label": "userdata",
+  "url": "https://stoneexch99.com/api/front/userdata",
+  "method": "POST",
+  "scraped_at": "2026-06-25 23:53:44",
+  "response": {
+    "data": "U2FsdGVkX1+h1K8CHMuVbls9kwKvtb7IPtRlH5Rwh8zDDEZDzswiA8ohEdYQRfQLszgkTRnWGW0J5naG+5YZN6cZqc+w73wajO5DHn+6qgQfR+iXQLUuEbe4BUVOEjr9EPkcLq2Vx5b4P4tIMDYAttH4B2Vx0+daIte/VRWfzehoLBEu1w3irHLfLU3wf9x7JirpVrsA8TJA1etZwiQ8sA=="
+  }
+}

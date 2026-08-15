@@ -1,0 +1,136 @@
+/**
+ * Keep /game-details/:etid/:gmid while gamedetailPrivate is slow/empty.
+ * SPA briefly shows "No Record Found" then navigates to /home on 499/timeout —
+ * block that kick for a short guard window (same idea as casino-route-fix).
+ */
+(function () {
+  "use strict";
+  if (window.__GAME_DETAILS_ROUTE_FIX__) return;
+  window.__GAME_DETAILS_ROUTE_FIX__ = true;
+
+  var HOLD_KEY = "winjet_game_details_path";
+  var GUARD_MS = 45000;
+  var guardUntil = 0;
+
+  function normPath(path) {
+    return (
+      String(path || "")
+        .split("?")[0]
+        .split("#")[0]
+        .replace(/\/+$/, "") || "/"
+    );
+  }
+
+  function gameDetailsPath(path) {
+    var base = normPath(path || location.pathname || "");
+    if (/^\/(?:game-details|gamedetails)\/\d+\/[^/]+$/i.test(base)) return base;
+    return "";
+  }
+
+  function hasSession() {
+    try {
+      if (window.__stoneexchIsLoggedOut && window.__stoneexchIsLoggedOut()) return false;
+      var raw = localStorage.getItem("persist:root");
+      if (raw) {
+        var user = JSON.parse(JSON.parse(raw).user || "{}");
+        if (user.logedIn && (user.token || localStorage.getItem("token"))) return true;
+      }
+      var tok = localStorage.getItem("token") || "";
+      return !!tok && tok.indexOf("local-") !== 0;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function armGuard() {
+    guardUntil = Date.now() + GUARD_MS;
+  }
+
+  function guarding() {
+    return Date.now() < guardUntil;
+  }
+
+  function heldPath() {
+    try {
+      return gameDetailsPath(sessionStorage.getItem(HOLD_KEY) || "");
+    } catch (e) {
+      return "";
+    }
+  }
+
+  function rememberPath(path) {
+    path = gameDetailsPath(path);
+    if (!path || !hasSession()) return;
+    try {
+      sessionStorage.setItem(HOLD_KEY, path);
+    } catch (e) {}
+    armGuard();
+  }
+
+  function shouldBlockNav(url) {
+    if (!guarding() || !hasSession()) return false;
+    var hold = heldPath();
+    if (!hold) return false;
+    // Still on (or restoring) a match page — don't let SPA kick to home.
+    if (!gameDetailsPath(location.pathname) && !hold) return false;
+    var dest = normPath(url);
+    return dest === "/home" || dest === "/" || dest === "/home-page.html";
+  }
+
+  function installNavGuard() {
+    var origPush = history.pushState;
+    var origReplace = history.replaceState;
+    history.pushState = function (state, title, url) {
+      if (url != null && shouldBlockNav(url)) {
+        console.log("[game-details-route] blocked pushState ->", url);
+        return;
+      }
+      return origPush.apply(this, arguments);
+    };
+    history.replaceState = function (state, title, url) {
+      if (url != null && shouldBlockNav(url)) {
+        console.log("[game-details-route] blocked replaceState ->", url);
+        return;
+      }
+      return origReplace.apply(this, arguments);
+    };
+
+    var origAssign = location.assign.bind(location);
+    try {
+      // Soft-block location.replace/assign when possible (may throw in some browsers).
+      var desc = Object.getOwnPropertyDescriptor(Location.prototype, "replace");
+      if (desc && desc.writable !== false) {
+        /* noop — can't reliably override location.replace in all browsers */
+      }
+    } catch (e) {}
+  }
+
+  function restoreIfNeeded() {
+    var hold = heldPath();
+    var here = gameDetailsPath();
+    if (hold && !here && hasSession() && guarding()) {
+      var target = hold + location.search + location.hash;
+      try {
+        history.replaceState(history.state, "", target);
+        window.dispatchEvent(new PopStateEvent("popstate", { state: history.state }));
+      } catch (e) {}
+      return;
+    }
+    if (here) rememberPath(here);
+  }
+
+  installNavGuard();
+
+  var boot = gameDetailsPath();
+  if (boot) rememberPath(boot);
+
+  window.addEventListener("pageshow", restoreIfNeeded);
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", restoreIfNeeded);
+  } else {
+    restoreIfNeeded();
+  }
+  setTimeout(restoreIfNeeded, 100);
+  setTimeout(restoreIfNeeded, 800);
+  setTimeout(restoreIfNeeded, 2000);
+})();
